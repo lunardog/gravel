@@ -1,5 +1,5 @@
 ---
-chapter: 12
+chapter: 11
 title: "Rabbits"
 part: "3: The Humans"
 title_status: final
@@ -12,5 +12,5 @@ beats:
 before: "A cared-for house dog holding in his anger."
 after: "His anger is out, and the humans have seen what he can do."
 ---
-## Chapter 12: Rabbits
+## Chapter 11: Rabbits
 

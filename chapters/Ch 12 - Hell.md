@@ -1,5 +1,5 @@
 ---
-chapter: 13
+chapter: 12
 title: "Hell"
 part: "3: The Humans"
 title_status: final
@@ -14,5 +14,5 @@ beats:
 before: "Trusts that humans are kind and wise."
 after: "A famous ring fighter whose faith in humans is under serious question."
 ---
-## Chapter 13: Hell
+## Chapter 12: Hell
 

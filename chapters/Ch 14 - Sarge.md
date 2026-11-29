@@ -1,5 +1,5 @@
 ---
-chapter: 15
+chapter: 14
 title: "Sarge"
 part: "3: The Humans"
 title_status: final
@@ -15,5 +15,5 @@ open:
 before: "Obeys the humans' ring, fighting their fights."
 after: "Has thrown a fight on purpose; beaten and leashed in the pen where Biscuit died."
 ---
-## Chapter 15: Sarge
+## Chapter 14: Sarge
 
