@@ -7,7 +7,7 @@ Titles: approved ones marked (final); "(for now)" = kept but to revisit; the res
 1. **Cats and Gods** (final): the Temple, the fire, Gravel exposed as a traitor. (Fight: Saba on the roof.)
 2. **Momma** (final): escape in the rain; Saba and Momma argue; Gravel and his squeaky rubber pig.
 3. **Towers** (final): Biscuit tracks them; Sarge's order; the cats' chaos; the run to the Towers (the only chapter where they appear); the war begins.
-4. **Alone** (final): the train tunnels; the biohazard "DO NOT ENTER" signs. Outside, Gravel realizes he's alone and can be himself: he purrs and licks his paws, but also barks at birds and squirrels.
+4. **Gravel** (final): the train tunnels; the biohazard "DO NOT ENTER" signs. He steps off the concrete onto gravel (the title). Outside, Gravel realizes he's alone and can be himself: he purrs and licks his paws, but also barks at birds and squirrels. Tired, he sleeps in a field; maybe his first hunt in the wild; he meets a beast that never comes into the City.
 
 ### Part 2: The Wild (Ch. 5–8)
 5. **Acorn** (final): the pig tribe; Acorn, an adolescent pig, is the one who talks to Gravel the most; they've never seen a dog and take Gravel for a small bear; Gravel jokes that he's a dog ("wolf" in their dialect), a cat, a human (which raises the topic of humans); the spectrum; no reverence for humans, no interest in purity; the legend of the humans (squeaky-pig payoff). Biscuit arrives; Gravel overhears the pigs say they've seen no dogs, just a cat: meant kindly, but it gives Biscuit what he needs. Gravel may get drunk on spoiled fruit with the adult pigs. (Fight: playfight with piglets; Gravel climbs trees and jumps on them from above.)
@@ -15,7 +15,7 @@ Titles: approved ones marked (final); "(for now)" = kept but to revisit; the res
 7. **Rock** (final): trying to fit in; bullied by Stump and his friends, but not defenseless; Gravel watches Rock's confident voice. The stand-off: the dogs find Gravel; the wolf howl; the pack protects him (cats watching from the trees).
 8. **Stump** (final): Stump challenges Rock to a stare fight; Gravel tries to stand up for Rock but Mist stops him; Rock accepts Stump. Next morning, Mist and Stump are gone (paired footprints in the snow). Gravel, heartbroken, leaves and wanders into the mountains.
 ### Midpoint
-9. **Alone Again** (final): Saba in the forest; "hallucination"; the fight over his choice; "leave me alone". Then winter; the bear attack; the Hunter's rifle shot (the BANG).
+9. **Alone** (final): Saba in the forest; "hallucination"; the fight over his choice; "leave me alone". Then winter; the bear attack; the Hunter's rifle shot (the BANG).
 
 ### Part 3: The Humans (Ch. 10–13)
 10. **Heaven** (final): waking up in bandages, cared for by An-na, the Hunter's daughter; Saba's apology; An-na learns Gravel's name as he says it ("Gravur"), and he learns hers. The Hunter gives Gravel a human name. Then: life with the Hunter's family; Gravel catches Stump stealing rabbits and finally lets his anger out, then stops himself and tells Stump to get off his territory and never come back; Stump looks at him with respect. The Hunter's neighbors see the fight and pressure the Hunter to enter Gravel into fights.

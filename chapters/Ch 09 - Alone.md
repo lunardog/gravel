@@ -1,6 +1,6 @@
 ---
 chapter: 9
-title: "Alone Again"
+title: "Alone"
 part: "Midpoint"
 title_status: final
 beats:
@@ -18,5 +18,5 @@ open:
 before: "Heartbroken over Mist."
 after: "Has sent his sister away too: alone by his own words. Saved by a human and unconscious; humans are real."
 ---
-## Chapter 9: Alone Again
+## Chapter 9: Alone
 
