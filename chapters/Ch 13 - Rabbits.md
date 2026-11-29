@@ -1,6 +1,6 @@
 ---
 chapter: 13
-title: "Chicken"
+title: "Rabbits"
 part: "3: The Humans"
 title_status: final
 beats:
@@ -12,5 +12,5 @@ beats:
 before: "A cared-for house dog holding in his anger."
 after: "His anger is out, and the humans have seen what he can do."
 ---
-## Chapter 13: Chicken
+## Chapter 13: Rabbits
 
