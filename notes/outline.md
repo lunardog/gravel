@@ -135,7 +135,7 @@ Notes:
 - After Biscuit's death, Gravel's fights are different, less angry.
 - **Under consideration: a ring fight between Gravel and the Abbess.**
 - **Last fight: Sarge.** Gravel tells Sarge that the Abbess is well, and lets Sarge win. Losing as a form of rebellion against the humans. It's also the first step of Gravel's escape plan: he counts on being left, beaten and leashed, in the pen (the fenced area in the back yard where Biscuit was kept).
-- **The pen:** Biscuit's blood is still there, in the snow. Part 3 ends here (Ch. 16), with the reader wondering why Gravel forfeited. In Ch. 17, the first thing Gravel does is unclip his leash with his thumbs at the back of his head: more a moral effort than a physical one (the obedience instinct is the real leash). From there he can climb out.
+- **The pen:** Biscuit's blood is still there, in the snow. Part 3 ends here (Ch. 16), with the reader wondering why Gravel forfeited. In Ch. 17 (after Saba finds him, for now), Gravel unclips his leash with his thumbs at the back of his head: more a moral effort than a physical one (the obedience instinct is the real leash). From there he can climb out.
 
 ### Late story
 - Some dog and cat characters meet in the Human town (beyond the mountains) and see the darkest sides of humanity there (e.g. the dog fights behind the tavern, Biscuit's death).
@@ -168,6 +168,7 @@ Notes:
 ### Gaps to fill (open)
 - Ch. 17 is still fuzzy (title and shape), including the details of the quiet escape plan.
 - Exact timing of Saba's arrival in the pen (before Gravel unclips his leash, for now).
+- Where the reader learns why Gravel threw the fight with Sarge (withheld in Ch. 16).
 - The Gravel vs. Abbess fight: whether it happens now that they share an owner; who wins; how it changes her.
 - The human name the Hunter gives Gravel (left open; unpronounceable for Gravel).
 - What Saba and Momma argue about at Momma's place.
