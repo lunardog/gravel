@@ -8,12 +8,12 @@ beats:
   - "Gravel's fights are different now, less angry"
   - "Last fight: Sarge. Gravel tells him the Abbess is well and lets him win: losing as rebellion, and step one of the escape plan"
   - "Beaten and left leashed in the pen, as planned; Biscuit's blood is still there"
-  - "He unclips his leash with his thumbs (a moral effort more than a physical one); from there he can climb out"
+  - "End of Part 3: Gravel in the pen, Biscuit's blood in the snow. The reader should be asking: why did he forfeit that fight?"
 open:
   - "Possible ring fight with the Abbess"
   - "Timing of the Sarge fight may change"
 before: "Obeys the humans' ring, fighting their fights."
-after: "Has thrown a fight on purpose and unclipped his own leash: the obedience instinct is broken."
+after: "Has thrown a fight on purpose; beaten and leashed in the pen where Biscuit died."
 ---
 ## Chapter 16: Sarge
 
