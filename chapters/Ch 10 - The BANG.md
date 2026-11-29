@@ -1,5 +1,5 @@
 ---
-chapter: 11
+chapter: 10
 title: "The BANG"
 part: "Midpoint"
 title_status: final
@@ -12,5 +12,5 @@ beats:
 before: "Alone, heartbroken, far from the City."
 after: "Saved by a human and unconscious; humans are real."
 ---
-## Chapter 11: The BANG
+## Chapter 10: The BANG
 

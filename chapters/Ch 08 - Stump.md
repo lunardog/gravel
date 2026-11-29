@@ -1,5 +1,5 @@
 ---
-chapter: 9
+chapter: 8
 title: "Stump"
 part: "2: The Wild"
 title_status: final
@@ -13,5 +13,5 @@ beats:
 before: "Living with the pack, attached to Mist."
 after: "Heartbroken and alone in the mountains."
 ---
-## Chapter 9: Stump
+## Chapter 8: Stump
 

@@ -1,5 +1,5 @@
 ---
-chapter: 18
+chapter: 17
 title: "Unleashed"
 part: "4: The Escape"
 title_status: final
@@ -12,5 +12,5 @@ beats:
 before: "The dogs are held captive and scattered."
 after: "Dogs, cats and wolves together, following Gravel."
 ---
-## Chapter 18: Unleashed
+## Chapter 17: Unleashed
 

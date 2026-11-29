@@ -1,6 +1,6 @@
 # Gravel Runs: outline
 
-## Chapter plan (20 chapters; midpoint = Ch. 11)
+## Chapter plan (19 chapters; midpoint = Ch. 10)
 Titles: approved ones marked (final); "(for now)" = kept but to revisit; the rest are placeholders.
 
 ### Part 1: The City (Ch. 1–4)
@@ -9,70 +9,69 @@ Titles: approved ones marked (final); "(for now)" = kept but to revisit; the res
 3. **Towers** (final): Biscuit tracks them; Sarge's order; the cats' chaos; the run to the Towers (the only chapter where they appear); the war begins.
 4. **Alone** (final): the train tunnels; the biohazard "DO NOT ENTER" signs. Outside, Gravel realizes he's alone and can be himself: he purrs and licks his paws, but also barks at birds and squirrels.
 
-### Part 2: The Wild (Ch. 5–10)
+### Part 2: The Wild (Ch. 5–9)
 5. **Acorn** (final): the pig tribe; Acorn, an adolescent pig, is the one who talks to Gravel the most; they've never seen a dog and take Gravel for a small bear; Gravel jokes that he's a dog ("wolf" in their dialect), a cat, a human (which raises the topic of humans); the spectrum; no reverence for humans, no interest in purity; the legend of the humans (squeaky-pig payoff). Biscuit arrives; Gravel overhears the pigs say they've seen no dogs, just a cat: meant kindly, but it gives Biscuit what he needs. Gravel may get drunk on spoiled fruit with the adult pigs. (Fight: playfight with piglets; Gravel climbs trees and jumps on them from above.)
 6. **Mist** (final): the shared rabbit hunt; the fresh human trap.
-7. **Rock** (final): trying to fit in; bullied by Stump and his friends, but not defenseless; Gravel watches Rock's confident voice.
-8. **Stand-off** (for now; author dislikes it): the dogs find Gravel; the wolf howl; the pack protects him (cats watching from the trees).
-9. **Stump** (final): Stump challenges Rock to a stare fight; Gravel tries to stand up for Rock but Mist stops him; Rock accepts Stump. Next morning, Mist and Stump are gone (paired footprints in the snow). Gravel, heartbroken, leaves and wanders into the mountains.
-10. **Alone Again** (final): Saba in the forest; "hallucination"; the fight over his choice; "leave me alone".
+7. **Rock** (final): trying to fit in; bullied by Stump and his friends, but not defenseless; Gravel watches Rock's confident voice. The stand-off: the dogs find Gravel; the wolf howl; the pack protects him (cats watching from the trees).
+8. **Stump** (final): Stump challenges Rock to a stare fight; Gravel tries to stand up for Rock but Mist stops him; Rock accepts Stump. Next morning, Mist and Stump are gone (paired footprints in the snow). Gravel, heartbroken, leaves and wanders into the mountains.
+9. **Alone Again** (final): Saba in the forest; "hallucination"; the fight over his choice; "leave me alone".
 
 ### Midpoint
-11. **The BANG** (final): winter; the bear attack; the Hunter's rifle shot.
+10. **The BANG** (final): winter; the bear attack; the Hunter's rifle shot.
 
-### Part 3: The Humans (Ch. 12–16)
-12. **Heaven** (final): waking up in bandages, cared for by An-na, the Hunter's daughter; Saba's apology; An-na learns Gravel's name as he says it ("Gravur"), and he learns hers. The Hunter gives Gravel a human name.
-13. **Rabbits** (final): life with the Hunter's family; Gravel catches Stump stealing rabbits and finally lets his anger out, then stops himself and tells Stump to get off his territory and never come back; Stump looks at him with respect. The Hunter's neighbors see the fight and pressure the Hunter to enter Gravel into fights.
-14. **Hell** (final): the Hunter takes Gravel to the tavern ring. First fight: Biscuit, changed and aggressive; the crowd makes Gravel aggressive too; Biscuit breaks a paw. Gravel naively believes Biscuit's owner will nurse him back to health. Gravel keeps winning, becomes famous in the Town; the Hunter makes money. Gravel starts understanding how humans think and picks up some words from context; his faith in their kindness and intelligence is shaken.
-15. **Gamble** (final): an uneven (rigged) gamble; Gravel lands with a new owner, the Butcher, far less kind than the Hunter, in the cages with the Abbess; she gets him up to speed (how the dogs arrived and were caged). The Abbess's confession (nearby cages): he is the proud believer, she the one who has lost her faith. The Butcher also owns Biscuit: since losing to Gravel, Biscuit has been kept leashed in the pen (a fenced area in the Butcher's back yard), and Gravel has seen him there. The Butcher shoots Biscuit in the pen for being useless in the ring; Gravel hears the yelp and a BANG. He loses his naivety.
-16. **Sarge** (final): Gravel's fights are different now, less angry; his last fight is with Sarge: he tells Sarge the Abbess is well and lets Sarge win. Losing as rebellion against the humans, and the first step of the escape plan: he's beaten and left leashed in the pen, as he planned. Biscuit's blood is still there, in the snow. End of Part 3: the reader should be asking why he forfeited the fight. Gravel narrates that he knows what he needs to do, but doesn't explain why.
+### Part 3: The Humans (Ch. 11–15)
+11. **Heaven** (final): waking up in bandages, cared for by An-na, the Hunter's daughter; Saba's apology; An-na learns Gravel's name as he says it ("Gravur"), and he learns hers. The Hunter gives Gravel a human name.
+12. **Rabbits** (final): life with the Hunter's family; Gravel catches Stump stealing rabbits and finally lets his anger out, then stops himself and tells Stump to get off his territory and never come back; Stump looks at him with respect. The Hunter's neighbors see the fight and pressure the Hunter to enter Gravel into fights.
+13. **Hell** (final): the Hunter takes Gravel to the tavern ring. First fight: Biscuit, changed and aggressive; the crowd makes Gravel aggressive too; Biscuit breaks a paw. Gravel naively believes Biscuit's owner will nurse him back to health. Gravel keeps winning, becomes famous in the Town; the Hunter makes money. Gravel starts understanding how humans think and picks up some words from context; his faith in their kindness and intelligence is shaken.
+14. **Gamble** (final): an uneven (rigged) gamble; Gravel lands with a new owner, the Butcher, far less kind than the Hunter, in the cages with the Abbess; she gets him up to speed (how the dogs arrived and were caged). The Abbess's confession (nearby cages): he is the proud believer, she the one who has lost her faith. The Butcher also owns Biscuit: since losing to Gravel, Biscuit has been kept leashed in the pen (a fenced area in the Butcher's back yard), and Gravel has seen him there. The Butcher shoots Biscuit in the pen for being useless in the ring; Gravel hears the yelp and a BANG. He loses his naivety.
+15. **Sarge** (final): Gravel's fights are different now, less angry; his last fight is with Sarge: he tells Sarge the Abbess is well and lets Sarge win. Losing as rebellion against the humans, and the first step of the escape plan: he's beaten and left leashed in the pen, as he planned. Biscuit's blood is still there, in the snow. End of Part 3: the reader should be asking why he forfeited the fight. Gravel narrates that he knows what he needs to do, but doesn't explain why.
 
-### Part 4: The Escape (Ch. 17–20)
-17. **Unholy** (final; content still fuzzy for the author): in the pen, Saba finds him (for now before he unclips his leash; may move to during or after); the conscious reunion; Gravel unclips his leash with his thumbs (at the back of his head), a moral effort more than a physical one, and can climb out; cats in the Town; news of the cold war. Gravel enlists the cats' help for the escape and takes on a leadership role. The wolf call: Mist and Stump are near the Town and relay the howl to Rock's pack in the mountains (made early, since the pack needs time to arrive).
-18. **Unleashed** (final): the quiet escape begins. Depending on the owner, dogs are caged, leashed, or both; the cats (who know where each dog is held) free them with their thumbs. The freed dogs follow Gravel; Sarge follows to be reunited with the Abbess, which Gravel can help with. The wolves (and Stump) arrive; Mist reappears.
-19. **Unhinged** (final): the Abbess enters the Butcher's living area, makes a lot of noise, and on purpose knocks over a lantern and alcohol bottles, starting a fire. It wrecks Gravel's quiet plan: they must hurry while the townsfolk are out in the streets, some armed. The Abbess attacks the Butcher and is shot. The escape runs past the Hunter's place on the outskirts; the Hunter, outside because of the noise, sees dogs, cats and wolves running at him and aims his rifle at Gravel. An-na wakes up, comes out, sees it and freezes. Pushed to the edge by the Abbess's death, Sarge attacks the Hunter and An-na. Gravel stops Sarge with a commanding "STOP" in dog language, then says "An-na" in human language, turning the Hunter's attention to his daughter behind him; the Hunter doesn't shoot. Gravel looks back and sees Mist looking at him with admiration: eye contact, a tail wag, "goodbye" in wolf language, and off he goes. He lets her go. The wolves stand in the townsfolk's way so the dogs and cats can disappear into the forest; nobody chases them.
-20. **United** (final): back to the City together (Gravel in front, Sarge at the back); mourning. Not much plot: Gravel has had his development and returns to a divided City, but he has found where he belongs, and his new pack reunites dogs and cats. The war doesn't end on the page: without the Abbess, the dogs will soon tire of the cold war, Sarge will lead the Patrol into peacekeeping, and the cats can return to the neutral zone.
+### Part 4: The Escape (Ch. 16–19)
+16. **Unholy** (final; content still fuzzy for the author): in the pen, Saba finds him (for now before he unclips his leash; may move to during or after); the conscious reunion; Gravel unclips his leash with his thumbs (at the back of his head), a moral effort more than a physical one, and can climb out; cats in the Town; news of the cold war. Gravel enlists the cats' help for the escape and takes on a leadership role. The wolf call: Mist and Stump are near the Town and relay the howl to Rock's pack in the mountains (made early, since the pack needs time to arrive).
+17. **Unleashed** (final): the quiet escape begins. Depending on the owner, dogs are caged, leashed, or both; the cats (who know where each dog is held) free them with their thumbs. The freed dogs follow Gravel; Sarge follows to be reunited with the Abbess, which Gravel can help with. The wolves (and Stump) arrive; Mist reappears.
+18. **Unhinged** (final): the Abbess enters the Butcher's living area, makes a lot of noise, and on purpose knocks over a lantern and alcohol bottles, starting a fire. It wrecks Gravel's quiet plan: they must hurry while the townsfolk are out in the streets, some armed. The Abbess attacks the Butcher and is shot. The escape runs past the Hunter's place on the outskirts; the Hunter, outside because of the noise, sees dogs, cats and wolves running at him and aims his rifle at Gravel. An-na wakes up, comes out, sees it and freezes. Pushed to the edge by the Abbess's death, Sarge attacks the Hunter and An-na. Gravel stops Sarge with a commanding "STOP" in dog language, then says "An-na" in human language, turning the Hunter's attention to his daughter behind him; the Hunter doesn't shoot. Gravel looks back and sees Mist looking at him with admiration: eye contact, a tail wag, "goodbye" in wolf language, and off he goes. He lets her go. The wolves stand in the townsfolk's way so the dogs and cats can disappear into the forest; nobody chases them.
+19. **United** (final): back to the City together (Gravel in front, Sarge at the back); mourning. Not much plot: Gravel has had his development and returns to a divided City, but he has found where he belongs, and his new pack reunites dogs and cats. The war doesn't end on the page: without the Abbess, the dogs will soon tire of the cold war, Sarge will lead the Patrol into peacekeeping, and the cats can return to the neutral zone.
 
 Notes:
 - Part names ("The City", "The Wild", "The Humans", "The Escape") are working labels.
-- With 20 chapters the midpoint (Ch. 11) lands slightly past center: 10 chapters before it, 9 after.
-- Ch. 12 "Heaven" and Ch. 14 "Hell" pair up: the humans' home feels like heaven to Gravel, the humans' ring like hell.
-- Two BANGs: the Hunter's rifle shot that saves Gravel at the midpoint (Ch. 11) and the gunshot that kills Biscuit (Ch. 15). The same sound, first salvation, then the end of his naivety.
-- Two fires: in Ch. 1 the Abbess spreads the fire to the library to protect her faith from the truth; in Ch. 19 she starts a fire in rebellion against the same Gods. Bookends her arc (the reader can connect them after her confession in Ch. 15).
-- The wolves protect Gravel from the dogs at the stand-off (Ch. 8) and protect the dogs from the humans at the escape (Ch. 19).
+- With 19 chapters the midpoint (Ch. 10) lands at the exact center: 9 chapters before it, 9 after.
+- Ch. 11 "Heaven" and Ch. 13 "Hell" pair up: the humans' home feels like heaven to Gravel, the humans' ring like hell.
+- Two BANGs: the Hunter's rifle shot that saves Gravel at the midpoint (Ch. 10) and the gunshot that kills Biscuit (Ch. 14). The same sound, first salvation, then the end of his naivety.
+- Two fires: in Ch. 1 the Abbess spreads the fire to the library to protect her faith from the truth; in Ch. 18 she starts a fire in rebellion against the same Gods. Bookends her arc (the reader can connect them after her confession in Ch. 14).
+- The wolves protect Gravel from the dogs at the stand-off (Ch. 7) and protect the dogs from the humans at the escape (Ch. 18).
 - Gravel cost the Butcher his dog (and likely money) in the first ring fight; possibly part of why he rigs the gamble (optional).
-- Off-page events Gravel can't witness (Biscuit's trip back to the City, the Abbess setting out, Agadir's spying, the dogs' arrival in the Town, the cold war in the City) are learned later (the Abbess in Ch. 15, the cats in Ch. 17) or never. Biscuit's visit to the pigs is on-page: Gravel overhears it (Ch. 5).
+- Off-page events Gravel can't witness (Biscuit's trip back to the City, the Abbess setting out, Agadir's spying, the dogs' arrival in the Town, the cold war in the City) are learned later (the Abbess in Ch. 14, the cats in Ch. 16) or never. Biscuit's visit to the pigs is on-page: Gravel overhears it (Ch. 5).
 - Timing of the Sarge fight, the reunion and the wolf call may still change (author's note).
 
 ### Gravel's view of humans (gradual fall from the pedestal)
 1. Ch. 1: humans are the Gods, "all-powerful and kind"; awe at their statues and murals.
 2. Ch. 4: the biohazard signs: the Gods' warning points the wrong way.
 3. Ch. 5: the pigs don't revere humans at all, and don't care about purity the way dogs do.
-4. Ch. 12: An-na picks up the vocal part of Gravel's language and learns his name the way he says it ("Gravur"); he learns hers. The bond puts them a little more on equal footing.
-5. Ch. 14: in the ring, Gravel starts to understand how humans think and picks up some words from context. His faith in their kindness and intelligence is under serious question.
-6. Ch. 15: the Butcher, far less kind than the Hunter, kills Biscuit for being useless in the ring.
-7. Ch. 16: Gravel throws the fight with Sarge, rebelling against the humans. Ch. 17: he unclips his own leash in the pen.
-8. Ch. 19: the Abbess dies rebelling against the Butcher. Gravel reaches the Hunter with a human word, "An-na".
+4. Ch. 11: An-na picks up the vocal part of Gravel's language and learns his name the way he says it ("Gravur"); he learns hers. The bond puts them a little more on equal footing.
+5. Ch. 13: in the ring, Gravel starts to understand how humans think and picks up some words from context. His faith in their kindness and intelligence is under serious question.
+6. Ch. 14: the Butcher, far less kind than the Hunter, kills Biscuit for being useless in the ring.
+7. Ch. 15: Gravel throws the fight with Sarge, rebelling against the humans. Ch. 16: he unclips his own leash in the pen.
+8. Ch. 18: the Abbess dies rebelling against the Butcher. Gravel reaches the Hunter with a human word, "An-na".
 9. Overall: Gravel is the first dog to shed his reverence for humans.
 
 ### Gravel's identity (forming)
 - Ch. 4: alone outside the City, he can be himself: purring and paw-licking, but also barking at birds and squirrels.
 - Ch. 5: with the pigs (who take him for a small bear) he jokes about being a dog, a cat, a human.
-- Ch. 17: he takes on a leadership role, enlisting the cats for the escape.
-- Ch. 19: his quiet plan is wrecked by the Abbess's fire; he leads through the chaos.
-- Ch. 20: he has found where he belongs: a new pack of dogs and cats.
+- Ch. 16: he takes on a leadership role, enlisting the cats for the escape.
+- Ch. 18: his quiet plan is wrecked by the Abbess's fire; he leads through the chaos.
+- Ch. 19: he has found where he belongs: a new pack of dogs and cats.
 
 ### Fight progression (so Gravel's skill in the ring is no surprise)
 1. Ch. 1: Saba on the Temple roof (pounce from behind; she claws his nose and gets away).
 2. Ch. 5: playfight with piglets; cat tricks (climbing trees, jumping from above).
 3. Ch. 7: Stump's bullying; Gravel isn't defenseless. He also watches Rock's confident voice (feeds his commanding-voice arc).
-4. Ch. 9: Stump vs. Rock, a stare fight won by holding ground, not by fighting. Gravel misreads it and tries to step in; Mist stops him.
-5. Ch. 11: the bear (he loses).
-6. Ch. 13: Stump at the rabbit hutch; Gravel releases his pent-up anger, then stops and sends Stump away ("get off my territory and never come back"); Stump looks at him with respect. Seen by the Hunter's neighbors.
-7. Ch. 14: first ring fight, vs. Biscuit. The crowd makes Gravel aggressive; Biscuit breaks a paw. Ring rule: dogs fight until one can't continue. More wins follow; Gravel becomes famous.
-8. Ch. 15–16: after Biscuit is shot, Gravel's fights are different, less angry. (Possibly a fight with the Abbess; under consideration.)
-9. Ch. 16: last ring fight, vs. Sarge. Gravel tells him the Abbess is well and lets him win: losing as rebellion. Beaten and left leashed in the pen, as planned. (Telling Sarge the Abbess is well also plants the hook that gets Sarge to follow him in Ch. 18.)
-10. Ch. 19: a fight won without fighting (what he saw Stump do to Rock): "STOP" in dog language stops Sarge; "An-na" in human language stops the Hunter.
+4. Ch. 8: Stump vs. Rock, a stare fight won by holding ground, not by fighting. Gravel misreads it and tries to step in; Mist stops him.
+5. Ch. 10: the bear (he loses).
+6. Ch. 12: Stump at the rabbit hutch; Gravel releases his pent-up anger, then stops and sends Stump away ("get off my territory and never come back"); Stump looks at him with respect. Seen by the Hunter's neighbors.
+7. Ch. 13: first ring fight, vs. Biscuit. The crowd makes Gravel aggressive; Biscuit breaks a paw. Ring rule: dogs fight until one can't continue. More wins follow; Gravel becomes famous.
+8. Ch. 14–15: after Biscuit is shot, Gravel's fights are different, less angry. (Possibly a fight with the Abbess; under consideration.)
+9. Ch. 15: last ring fight, vs. Sarge. Gravel tells him the Abbess is well and lets him win: losing as rebellion. Beaten and left leashed in the pen, as planned. (Telling Sarge the Abbess is well also plants the hook that gets Sarge to follow him in Ch. 17.)
+10. Ch. 18: a fight won without fighting (what he saw Stump do to Rock): "STOP" in dog language stops Sarge; "An-na" in human language stops the Hunter.
 
 ## Story framework (author-decided anchors)
 
@@ -136,7 +135,7 @@ Notes:
 - After Biscuit's death, Gravel's fights are different, less angry.
 - **Under consideration: a ring fight between Gravel and the Abbess.**
 - **Last fight: Sarge.** Gravel tells Sarge that the Abbess is well, and lets Sarge win. Losing as a form of rebellion against the humans. It's also the first step of Gravel's escape plan: he counts on being left, beaten and leashed, in the pen (the fenced area in the back yard where Biscuit was kept).
-- **The pen:** Biscuit's blood is still there, in the snow. Part 3 ends here (Ch. 16), with the reader wondering why Gravel forfeited. In Ch. 17 (after Saba finds him, for now), Gravel unclips his leash with his thumbs at the back of his head: more a moral effort than a physical one (the obedience instinct is the real leash). From there he can climb out.
+- **The pen:** Biscuit's blood is still there, in the snow. Part 3 ends here (Ch. 15), with the reader wondering why Gravel forfeited. In Ch. 16 (after Saba finds him, for now), Gravel unclips his leash with his thumbs at the back of his head: more a moral effort than a physical one (the obedience instinct is the real leash). From there he can climb out.
 
 ### Late story
 - Some dog and cat characters meet in the Human town (beyond the mountains) and see the darkest sides of humanity there (e.g. the dog fights behind the tavern, Biscuit's death).
@@ -151,14 +150,14 @@ Notes:
 - **The Abbess's fire:** the Abbess makes a lot of noise, enters the Butcher's living area, and on purpose knocks over a lantern and alcohol bottles, starting a fire (parallel to the library fire in Ch. 1). This wrecks Gravel's quiet plan: they have to hurry while the townsfolk are out in the streets, some with weapons.
 - The wolves arrive and support Gravel, Stump included (he holds no grudge against Gravel); Mist appears again.
 - Gravel leads the escape from the Town and the return to the City. He's the first dog to overcome the instinctive reverence for humans.
-- **Unhinged (Ch. 19):** both the Abbess and Sarge act out of extreme anger and hurt.
+- **Unhinged (Ch. 18):** both the Abbess and Sarge act out of extreme anger and hurt.
   - **The Abbess's death:** during the escape, she finally rebels against her Gods and attacks the Butcher, but is shot. Sarge, who loved her, is devastated.
   - **At the Hunter's place:** the escape runs past it, on the outskirts. The Hunter is outside because of the noise, sees a pack of dogs, cats and wolves running toward him, and aims his rifle at Gravel. An-na wakes up, comes outside, sees her father aiming at Gravel, and freezes.
   - **Then, pushed to the edge by the Abbess's death,** Sarge attacks the Hunter and An-na. Gravel stops Sarge with a commanding "STOP" in dog language. Then he says "An-na" in human language, turning the Hunter's attention to his daughter behind him. The Hunter doesn't shoot: Gravel's voice really has an effect on him.
     - A total flip of the scene at Momma's place, where Sarge gives Gravel orders and Gravel can't resist.
-    - Also pays off Gravel's shaky "most commanding voice I could muster" ("Freeze!") on the Temple roof in Ch. 1, Rock's voice he studied in the pack, Stump holding his ground against Rock, the human words he picked up in the ring, and learning An-na's name in Ch. 12. (He can't say the Hunter's human name for him, but he can say "An-na".)
+    - Also pays off Gravel's shaky "most commanding voice I could muster" ("Freeze!") on the Temple roof in Ch. 1, Rock's voice he studied in the pack, Stump holding his ground against Rock, the human words he picked up in the ring, and learning An-na's name in Ch. 11. (He can't say the Hunter's human name for him, but he can say "An-na".)
     - Possibly the first time the Hunter learns the bond between An-na and Gravel goes both ways.
-- **Mist:** after the stand-off with Sarge and the Hunter, Gravel looks back and sees Mist looking at him with admiration. By then he is over her; she chose the other. He lets her go emotionally: eye contact, a tail wag, "goodbye" in wolf language, and off he goes. (Echo of Ch. 9: there, eye contact was a challenge; here, a farewell.)
+- **Mist:** after the stand-off with Sarge and the Hunter, Gravel looks back and sees Mist looking at him with admiration. By then he is over her; she chose the other. He lets her go emotionally: eye contact, a tail wag, "goodbye" in wolf language, and off he goes. (Echo of Ch. 8: there, eye contact was a challenge; here, a farewell.)
 - **No pursuit:** the wolf pack stands in the townsfolk's way, making sure the dogs and cats can disappear into the forest. Nobody chases them.
 
 ### Ending
@@ -167,14 +166,13 @@ Notes:
 - The Cat–Dog war doesn't end on the page. Without the Abbess, the dogs will soon tire of the cold war; Sarge will lead the Patrol into peacekeeping; the cats can return to the neutral zone.
 
 ### Gaps to fill (open)
-- Ch. 17 is still fuzzy (shape), including the details of the quiet escape plan.
+- Ch. 16 is still fuzzy (shape), including the details of the quiet escape plan.
 - Exact timing of Saba's arrival in the pen (before Gravel unclips his leash, for now).
-- Where the reader learns why Gravel threw the fight with Sarge (withheld in Ch. 16).
+- Where the reader learns why Gravel threw the fight with Sarge (withheld in Ch. 15).
 - The Gravel vs. Abbess fight: whether it happens now that they share an owner; who wins; how it changes her.
 - The human name the Hunter gives Gravel (left open; unpronounceable for Gravel).
 - What Saba and Momma argue about at Momma's place.
 - After overhearing Biscuit at the pigs, does Gravel leave the pigs right away (he knows he's been tracked)?
-- Titles still to revisit: Ch. 8 "Stand-off".
 
 ### Rejected ideas
 - The humans keep the Abbess for breeding, with Gravel's wins making him a suitable male. Dropped: absurd given her size and age.

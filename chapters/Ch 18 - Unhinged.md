@@ -1,5 +1,5 @@
 ---
-chapter: 19
+chapter: 18
 title: "Unhinged"
 part: "4: The Escape"
 title_status: final
@@ -15,5 +15,5 @@ beats:
 before: "A quiet escape under way; Gravel still unsure of his voice."
 after: "Out of the Town; the Abbess is dead; Gravel has stopped a dog and a human with his voice and let Mist go."
 ---
-## Chapter 19: Unhinged
+## Chapter 18: Unhinged
 

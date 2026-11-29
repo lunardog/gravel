@@ -1,5 +1,5 @@
 ---
-chapter: 17
+chapter: 16
 title: "Unholy"
 part: "4: The Escape"
 title_status: final
@@ -11,12 +11,12 @@ beats:
   - "Gravel enlists the cats for a quiet escape and takes on a leadership role"
   - "The wolf call: Mist and Stump, near the Town, relay his howl to Rock's pack in the mountains (made early: the pack needs time)"
 open:
-  - "Where the reader learns why Gravel threw the fight (withheld in Ch. 16)"
+  - "Where the reader learns why Gravel threw the fight (withheld in Ch. 15)"
   - "Shape still fuzzy"
   - "Details of the quiet escape plan"
   - "Saba's arrival: before he unclips his leash (for now), during, or after"
 before: "Beaten and leashed in the pen where Biscuit died."
 after: "Reunited with his family for real, leading a plan, with the wolves on their way."
 ---
-## Chapter 17: Unholy
+## Chapter 16: Unholy
 

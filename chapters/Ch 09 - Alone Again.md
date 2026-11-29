@@ -1,5 +1,5 @@
 ---
-chapter: 10
+chapter: 9
 title: "Alone Again"
 part: "2: The Wild"
 title_status: final
@@ -13,5 +13,5 @@ open:
 before: "Heartbroken over Mist."
 after: "Has sent his sister away too: alone by his own words."
 ---
-## Chapter 10: Alone Again
+## Chapter 9: Alone Again
 

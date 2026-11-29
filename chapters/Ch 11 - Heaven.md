@@ -1,5 +1,5 @@
 ---
-chapter: 12
+chapter: 11
 title: "Heaven"
 part: "3: The Humans"
 title_status: final
@@ -15,5 +15,5 @@ open:
 before: "Near death; estranged from Saba; humans are the distant Gods."
 after: "Living with humans; Saba has accepted him (though he thinks it's heaven); a two-way bond with An-na puts them a little more on equal footing."
 ---
-## Chapter 12: Heaven
+## Chapter 11: Heaven
 
