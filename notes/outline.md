@@ -10,7 +10,7 @@ Titles: approved ones marked (final); "(for now)" = kept but to revisit; the res
 4. **Alone** (final): the train tunnels; the biohazard "DO NOT ENTER" signs. Outside, Gravel realizes he's alone and can be himself: he purrs and licks his paws, but also barks at birds and squirrels.
 
 ### Part 2: The Wild (Ch. 5–10)
-5. **The Pigs** (final): the pig tribe; they've never seen a dog and take Gravel for a small bear; Gravel jokes that he's a dog ("wolf" in their dialect), a cat, a human (which raises the topic of humans); the spectrum; no reverence for humans, no interest in purity; the legend of the humans (squeaky-pig payoff). Biscuit arrives; Gravel overhears the pigs say they've seen no dogs, just a cat: meant kindly, but it gives Biscuit what he needs. Gravel may get drunk on spoiled fruit with the adult pigs. (Fight: playfight with piglets; Gravel climbs trees and jumps on them from above.)
+5. **Acorn** (final): the pig tribe; Acorn, an adolescent pig, is the one who talks to Gravel the most; they've never seen a dog and take Gravel for a small bear; Gravel jokes that he's a dog ("wolf" in their dialect), a cat, a human (which raises the topic of humans); the spectrum; no reverence for humans, no interest in purity; the legend of the humans (squeaky-pig payoff). Biscuit arrives; Gravel overhears the pigs say they've seen no dogs, just a cat: meant kindly, but it gives Biscuit what he needs. Gravel may get drunk on spoiled fruit with the adult pigs. (Fight: playfight with piglets; Gravel climbs trees and jumps on them from above.)
 6. **Mist** (final): the shared rabbit hunt; the fresh human trap.
 7. **Rock** (final): trying to fit in; bullied by Stump and his friends, but not defenseless; Gravel watches Rock's confident voice.
 8. **Stand-off** (for now; author dislikes it): the dogs find Gravel; the wolf howl; the pack protects him (cats watching from the trees).
@@ -86,7 +86,7 @@ Notes:
 - **At the city limits:** Gravel sees "DO NOT ENTER" signs facing outward, with biohazard pictograms. He finds them confusing, because to him the City is safe and the outside is dangerous. (Hint of the virus backstory; the backstory itself stays private.)
 - **Alone outside the City:** Gravel realizes he's alone and can be himself. He starts purring and licking his paws, but also barks at birds and squirrels.
 - Saba stays in the City.
-- Gravel meets a pig tribe (mix of domesticated and wild pigs). They don't treat the Gift as a hierarchy, and see humans as just another species. They don't revere humans at all, and don't care about genetic purity the way dogs do. (Comic payoff of the squeaky rubber pig.) Gravel playfights with some piglets and confuses them by climbing trees and jumping on them from above.
+- Gravel meets a pig tribe (mix of domesticated and wild pigs). **Acorn**, an adolescent pig, is the one who talks to him the most. They don't treat the Gift as a hierarchy, and see humans as just another species. They don't revere humans at all, and don't care about genetic purity the way dogs do. (Comic payoff of the squeaky rubber pig.) Gravel playfights with some piglets and confuses them by climbing trees and jumping on them from above.
   - The pigs have never seen a dog and think Gravel is a small bear.
   - Gravel may get drunk on spoiled fruit with the adult pigs.
   - Gravel jokes about what he is: a dog (the pigs' word for it is their word for "wolf"), a cat (the pigs laugh at his antics), a human (which raises the topic of humans). This reflects his forming identity.
