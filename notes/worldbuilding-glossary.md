@@ -40,7 +40,7 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 - **Beast**: an animal without the Gift (no human-like intelligence or anatomy features such as thumbs). Rats, birds, squirrels are beasts as a species ("pure beasts").
 - Cats and dogs are the chosen species, but individual pups and kittens can be born without the Gift's features ("less gifted").
 - So there is a **species line** (chosen vs. beast species) and a **hierarchy between individuals**.
-- **The animal hierarchy**: dogs' belief. Pure beasts at the bottom, leaders at the top. The Gods (humans) are the embodiment of the ideal, above and beyond the hierarchy. The idea gradually dissolves over the book.
+- **The animal hierarchy**: dogs' belief; semi-imaginary. Pure beasts at the bottom; dogs and cats compete for the top spot (left unsaid in Ch. 1). The Gods (humans) are the embodiment of the ideal, above and beyond the hierarchy. The idea gradually dissolves over the book.
 - Don't invent a special word for it (no "theriomorph" / "therio").
 - The Gift shows as opposable thumbs on the front paws.
 - Use **"the Gift"** (not "the spark").
