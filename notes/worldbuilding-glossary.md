@@ -60,7 +60,7 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 
 ## Slurs
 - **Vermin**: dogs' slur for cats (used by the Abbess, Ch. 1).
-- **Beast** (for a gifted species' individual): a slur for a less gifted dog or cat. The Abbess uses it (Ch. 1: "he's no beast"). Gravel has to struggle with the word when he meets the pigs.
+- **Beast**: neutral when said of a beast species (like "bitch" for a female dog), a slur when said of a less gifted dog or cat. The Abbess uses it as a slur (Ch. 1: "he's no beast"). Gravel has to struggle with the word when he meets the pigs: his first idea is to hunt a piglet, taking it for a beast (neutral use), but he notices the piglets speak a strange dialect and some have thumbs, which confuses him immensely.
 
 ## Guard / Patrol slang
 - Gravel uses American cop-show slang to sound official: "perps", "suspect", "Freeze!".
