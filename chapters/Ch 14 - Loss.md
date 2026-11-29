@@ -1,6 +1,6 @@
 ---
 chapter: 14
-title: "Sarge"
+title: "Loss"
 part: "3: The Humans"
 title_status: final
 beats:
@@ -15,5 +15,5 @@ open:
 before: "Obeys the humans' ring, fighting their fights."
 after: "Has thrown a fight on purpose; beaten and leashed in the pen where Biscuit died."
 ---
-## Chapter 14: Sarge
+## Chapter 14: Loss
 
