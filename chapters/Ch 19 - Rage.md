@@ -4,9 +4,9 @@ title: "Rage"
 part: "4: The Escape"
 title_status: final
 beats:
-  - "The Abbess enters the new owner's living area, makes noise, and on purpose knocks over a lantern and alcohol bottles, starting a fire"
+  - "The Abbess enters the Butcher's living area, makes noise, and on purpose knocks over a lantern and alcohol bottles, starting a fire"
   - "The quiet plan is wrecked; they must hurry while the townsfolk are out in the streets, some armed"
-  - "The Abbess attacks the new owner and is shot; Sarge is devastated"
+  - "The Abbess attacks the Butcher and is shot; Sarge is devastated"
   - "The escape runs past the Hunter's place; the Hunter aims his rifle at Gravel; An-na comes out and freezes"
   - "Sarge attacks the Hunter and An-na; Gravel stops him with a commanding \"STOP\" in dog language"
   - "Gravel says \"An-na\" in human language; the Hunter turns to his daughter and doesn't shoot"

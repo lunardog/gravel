@@ -11,7 +11,7 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 - **City limits**: marked by "DO NOT ENTER" signs facing outward, with biohazard pictograms (left over from the virus).
 - **The Forest and the Mountains**: outside the City.
 - **The Human town**: a post-apocalyptic town where humans survive, beyond the mountains. The Hunter lives on its outskirts.
-- **The pen**: a fenced area in the new owner's back yard where a dog is kept leashed (Biscuit after losing to Gravel; later Gravel). Climbable for Gravel.
+- **The pen**: a fenced area in the Butcher's back yard where a dog is kept leashed (Biscuit after losing to Gravel; later Gravel). Climbable for Gravel.
 
 ## Backstory (author's private notes; not revealed in the book)
 - A virus killed most humans. As a side effect, it transferred genes to the animals closest to humans. That is the real origin of the Gift.
