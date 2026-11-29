@@ -36,18 +36,19 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 - The cats don't parade into the Town like the dogs do. They spread out and act cute, and humans just feed them. Hardly anyone notices their thumbs; anyone who does finds them extra cute.
 - Freeing the caged dogs takes many thumbed paws, which is why Gravel needs the cats.
 
-## Theriomorphism
-- **Theriomorph / therio / beast**: an animal without the Gift (no human-like intelligence or anatomy features such as thumbs). Rats, birds, squirrels are theriomorphs as a species.
-- Cats and dogs are the chosen species, but individual pups and kittens can be born without the Gift's features. Such individuals are also called therio.
-- So there is a **species line** (chosen vs. beast species) and a **spectrum between individuals**.
-- **Theriomorph ladder** (religious term) = **theriomorphism spectrum** (scientific term). Synonyms; Gods at the top, pure beasts at the bottom.
+## The Gift
+- **Beast**: an animal without the Gift (no human-like intelligence or anatomy features such as thumbs). Rats, birds, squirrels are beasts as a species ("pure beasts").
+- Cats and dogs are the chosen species, but individual pups and kittens can be born without the Gift's features ("less gifted").
+- So there is a **species line** (chosen vs. beast species) and a **hierarchy between individuals**.
+- **The animal hierarchy**: dogs' belief. Pure beasts at the bottom, leaders at the top. The Gods (humans) are the embodiment of the ideal, above and beyond the hierarchy. The idea gradually dissolves over the book.
+- Don't invent a special word for it (no "theriomorph" / "therio").
 - The Gift shows as opposable thumbs on the front paws.
 - Use **"the Gift"** (not "the spark").
 - In City dogs' belief, only dogs and cats are chosen. The pig tribe outside the City shows this isn't the whole truth (see below).
 
 ## Other species outside the City
 - **Wolves**: do not have the Gift. Live in nomadic packs. Their "language" is mostly scent and body language (eye contact, tail), plus howls that can be relayed between wolves over long distances.
-- **The pig tribe**: a mix of domesticated and wild pigs. They accept that theriomorphism is a spectrum: gifted and beast siblings play together, and smart pigs interbreed with beast-pigs. They know about humans and see them as just another species, like wolves and bears. Gravel meets them before the wolves.
+- **The pig tribe**: a mix of domesticated and wild pigs. They don't treat the Gift as a hierarchy: gifted and less gifted siblings play together, and smart pigs interbreed with beast-pigs. They know about humans and see them as just another species, like wolves and bears. Gravel meets them before the wolves.
 
 ## Anatomy of gifted dogs and cats
 - Can stand on rear paws for a couple of minutes, but walk on all fours when possible.
@@ -59,6 +60,7 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 
 ## Slurs
 - **Vermin**: dogs' slur for cats (used by the Abbess, Ch. 1).
+- **Beast** (for a gifted species' individual): a slur for a less gifted dog or cat. The Abbess uses it (Ch. 1: "he's no beast"). Gravel has to struggle with the word when he meets the pigs.
 
 ## Guard / Patrol slang
 - Gravel uses American cop-show slang to sound official: "perps", "suspect", "Freeze!".

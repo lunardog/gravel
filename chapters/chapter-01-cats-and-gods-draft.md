@@ -48,11 +48,11 @@ Sarge was praising me. My nostrils and eyes widened and I allowed my tail to do 
 
 I raised my front paws, trying really hard not to lose balance, standing on my rear paws. As instructed by Sarge, I presented my thumbs and wiggled them.
 
-You see, dogs believe that before the Gods disappeared, they selected some animals and gave them the Gift, a piece of themselves. Dogs and cats are the chosen species. Others, like rats, birds and squirrels are not. We call them "theriomorphs" or "beasts". The thing is, some dogs or cats have more of the Gift than others. If you have less of it, you may have trouble catching up to other dogs in the Academy, walking upright on your rear paws, adapting to society and such. We say that those dogs are lower on the theriomorph ladder, with the Gods on the top and pure beasts at the bottom of it.
+You see, dogs believe that before the Gods disappeared, they selected some animals and gave them the Gift, a piece of themselves. Dogs and cats are the chosen species. Others, like rats, birds and squirrels are not. We call them "beasts". The thing is, some dogs or cats have more of the Gift than others. If you have less of it, you may have trouble catching up to other dogs in the Academy, walking upright on your rear paws, adapting to society and such. We say that those dogs are lower in the animal hierarchy, with the leaders at the top and pure beasts at the bottom. The Gods are above and beyond all of it.
 
-When a puppy is born, you can usually tell if it's therio or not by looking at the paws. The Gift manifests itself as that claw on the inner side of each of the front paws, the one that moves separately from the others, the thumb. Theriomorph pups, much like pure beasts, don't have thumbs. And I hate to brag, but I was born with really nice opposable thumbs on my paws. No, that's not true. I love to brag about my thumbs and I was more than happy to show them to the Abbess.
+When a puppy is born, you can usually tell if it's gifted or not by looking at the paws. The Gift manifests itself as that claw on the inner side of each of the front paws, the one that moves separately from the others, the thumb. Less gifted pups, much like the beasts, don't have thumbs. And I hate to brag, but I was born with really nice opposable thumbs on my paws. No, that's not true. I love to brag about my thumbs and I was more than happy to show them to the Abbess.
 
-"Mmmmm... Not bad," she sounded pleased. "He's got good blood, I'll give you that. May not be pure, but he's no therio. Do your mommy and daddy have such good thumbs, pup?"
+"Mmmmm... Not bad," she sounded pleased. "He's got good blood, I'll give you that. May not be pure, but he's no beast. Do your mommy and daddy have such good thumbs, pup?"
 
 The question hit me like pigeon droppings on a sunny day. My ears drooped. Why did she have to ask that particular question, why so soon?
 
@@ -174,7 +174,7 @@ What was Saba doing in the Temple?
 
 "You're such a dog, Gravel," she meowed mockingly. "Loyal and stupid. Doing what you're told for some scraps of someone's dinner. You didn't use to be like that. I mean, I didn't recognize you at first. Since when do you speak with a canine accent?"
 
-Since I left home and had to cover my cat scent, that's since when. Since any hint of feline dialect got me bullied in the streets. It took me months of mumbling to myself to get comfortable enough with canine dialect to raise my voice, but by then the consensus at the Academy was that I was low on the theriomorphism spectrum and could barely speak Interzoa.
+Since I left home and had to cover my cat scent, that's since when. Since any hint of feline dialect got me bullied in the streets. It took me months of mumbling to myself to get comfortable enough with canine dialect to raise my voice, but by then the consensus at the Academy was that I was low in the animal hierarchy and could barely speak Interzoa.
 
 "I am a dog!" I barked back. "What about you? Since when do you desecrate temples? What did the Gods do to you anyway?"
 

@@ -86,7 +86,7 @@ Notes:
 - **At the city limits:** Gravel sees "DO NOT ENTER" signs facing outward, with biohazard pictograms. He finds them confusing, because to him the City is safe and the outside is dangerous. (Hint of the virus backstory; the backstory itself stays private.)
 - **Alone outside the City:** Gravel realizes he's alone and can be himself. He starts purring and licking his paws, but also barks at birds and squirrels.
 - Saba stays in the City.
-- Gravel meets a pig tribe (mix of domesticated and wild pigs). They accept the theriomorphism spectrum and see humans as just another species. They don't revere humans at all, and don't care about genetic purity the way dogs do. (Comic payoff of the squeaky rubber pig.) Gravel playfights with some piglets and confuses them by climbing trees and jumping on them from above.
+- Gravel meets a pig tribe (mix of domesticated and wild pigs). They don't treat the Gift as a hierarchy, and see humans as just another species. They don't revere humans at all, and don't care about genetic purity the way dogs do. (Comic payoff of the squeaky rubber pig.) Gravel playfights with some piglets and confuses them by climbing trees and jumping on them from above.
   - The pigs have never seen a dog and think Gravel is a small bear.
   - Gravel jokes about what he is: a dog (the pigs' word for it is their word for "wolf"), a cat (the pigs laugh at his antics), a human (which raises the topic of humans). This reflects his forming identity.
 - **Human survival reveal:** the pigs tell a legend of a Human settlement. Gravel hears it from them.

@@ -5,7 +5,7 @@
 - Not always a reliable narrator: his mind isn't always sane (hallucinations), so some events may stay unexplained.
 - Born with good opposable thumbs; proud of them.
 - **Birth parents:** a Poodle mother and a Terrier father, friends and neighbors of Momma. They chose his name, Gravel. Both died of a dog flu one cold winter, when he was too little to remember (matches what he tells the Abbess in Ch. 1).
-- Adopted and raised by cats (Momma, Saba and other siblings). Secret from all dogs. Learned the canine dialect after moving out; the Academy thought he was low on the theriomorphism spectrum.
+- Adopted and raised by cats (Momma, Saba and other siblings). Secret from all dogs. Learned the canine dialect after moving out; the Academy thought he was low in the animal hierarchy.
 - Left home and chose a dog's life because he was attracted to female dogs, not female cats. An old point of disagreement with Saba.
 - Bilingual (feline and canine dialects), which helps him pick up the simple "language" of wolves quickly. In the Town he also starts picking up some human words from context.
 - Top of his Academy class in guarding. Hired as night guard of the Temple ("Guardian of the Temple" in his head; later "the Last Guardian").
