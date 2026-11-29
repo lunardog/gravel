@@ -1,3 +1,28 @@
+---
+chapter: 1
+title: "Cats and Gods"
+part: "1: The City"
+title_status: final
+beats:
+  - "(written) Gravel hired as night guard of the Temple: interview with the Abbess, Sarge (Azan) present"
+  - "(written) Stormy night: statues defaced with cat whiskers; Gravel follows the cats' scent through the air vents to the roof"
+  - "(written) Howls to alert the city patrol; answers from the south and east"
+  - "(written) Pounces on the last cat (fight: Saba on the roof); she falls through the glass dome and he saves her: it's Saba. Meets Agadir"
+  - "(written) Reveal: Gravel was raised by cats (secret)"
+  - "(written) Argument about the Gods/humans; Gravel lets Saba go"
+  - "Lightning strikes the tree; the Temple catches fire; Saba's escape route is cut off (Agadir and the other cats have already escaped)"
+  - "Patrol dogs raise a fire alarm; Sarge comes to the scene"
+  - "Gravel and Saba go back through the air vent to the toy shop; Saba climbs down by herself"
+  - "Gravel wraps Saba in a coat off a mannequin and carries the bundle in his teeth to the main entrance"
+  - "He passes Sarge and Biscuit running in and out with artifacts"
+  - "Dogs ordered to evacuate; Gravel and Saba are the last ones out; the Temple is heavily burned (the rain comes too late)"
+  - "Dogs cheer Gravel as the one whose howling alerted them"
+  - "Biscuit pulls the coat; Saba rolls out; Gravel's breath betrays him in front of the Abbess"
+  - "Cliffhanger: Gravel and Saba surrounded by dogs who realize Gravel is a traitor"
+  - "Off-page secret: the Abbess spreads the fire to the library (south wing)"
+before: "Newly hired night guard, devout, sees humans as the Gods (all-powerful and kind). His cat family is a secret."
+after: "Secret exposed in front of the Abbess; branded a traitor. The Temple is burning (in ruins by morning: he is the Last Guardian)."
+---
 # Gravel Runs
 
 ## Chapter 1: Cats and Gods
