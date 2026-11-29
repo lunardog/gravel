@@ -4,7 +4,6 @@ title: "Sarge"
 part: "3: The Humans"
 title_status: final
 beats:
-  - "The Abbess's confession (nearby cages): she spread the fire to the library herself"
   - "Gravel's fights are different now, less angry"
   - "Last fight: Sarge. Gravel tells him the Abbess is well and lets him win: losing as rebellion, and step one of the escape plan"
   - "Beaten and left leashed in the pen, as planned; Biscuit's blood is still there"
