@@ -7,7 +7,7 @@ Titles: approved ones marked (final); "(for now)" = kept but to revisit; the res
 1. **Cats and Gods** (final): the Temple, the fire, Gravel exposed as a traitor. (Fight: Saba on the roof.)
 2. **Momma** (final): escape in the rain; Saba and Momma argue; Gravel and his squeaky rubber pig.
 3. **Towers** (final): Biscuit tracks them; Sarge's order; the cats' chaos; the run to the Towers (the only chapter where they appear); the war begins.
-4. **The Wild** (final): the train tunnels; the biohazard "DO NOT ENTER" signs. Outside, Gravel realizes he's alone and can be himself: he purrs and licks his paws, but also barks at birds and squirrels.
+4. **Alone** (final): the train tunnels; the biohazard "DO NOT ENTER" signs. Outside, Gravel realizes he's alone and can be himself: he purrs and licks his paws, but also barks at birds and squirrels.
 
 ### Part 2: The Wild (Ch. 5–10)
 5. **The Pigs** (final): the pig tribe; they've never seen a dog and take Gravel for a small bear; Gravel jokes that he's a dog ("wolf" in their dialect), a cat, a human (which raises the topic of humans); the spectrum; no reverence for humans, no interest in purity; the legend of the humans (squeaky-pig payoff). Biscuit arrives; Gravel overhears the pigs say they've seen no dogs, just a cat: meant kindly, but it gives Biscuit what he needs. Gravel may get drunk on spoiled fruit with the adult pigs. (Fight: playfight with piglets; Gravel climbs trees and jumps on them from above.)
@@ -34,7 +34,7 @@ Titles: approved ones marked (final); "(for now)" = kept but to revisit; the res
 20. **Return** (final): back to the City together (Gravel in front, Sarge at the back); mourning. Not much plot: Gravel has had his development and returns to a divided City, but he has found where he belongs, and his new pack reunites dogs and cats. The war doesn't end on the page: without the Abbess, the dogs will soon tire of the cold war, Sarge will lead the Patrol into peacekeeping, and the cats can return to the neutral zone.
 
 Notes:
-- Part names ("The City", "The Wild", "The Humans", "The Escape") are working labels. Ch. 4 is now titled "The Wild" but sits in Part 1 (to settle).
+- Part names ("The City", "The Wild", "The Humans", "The Escape") are working labels.
 - With 20 chapters the midpoint (Ch. 11) lands slightly past center: 10 chapters before it, 9 after.
 - Ch. 12 "Heaven" and Ch. 14 "Hell" pair up: the humans' home feels like heaven to Gravel, the humans' ring like hell.
 - Two BANGs: the Hunter's rifle shot that saves Gravel at the midpoint (Ch. 11) and the gunshot that kills Biscuit (Ch. 15). The same sound, first salvation, then the end of his naivety.
