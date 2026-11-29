@@ -27,7 +27,7 @@ His voice changes with each part. Changes are smooth, except one sudden break (B
 - Uses humor, especially to avoid narrating what he doesn't want to admit, even to himself.
 - Part 1 ends as he takes his first steps out of his fears (Ch. 4: alone outside the City, purring, licking his paws, barking at birds). This carries on into Part 2.
 
-**Part 2 (Ch. 5–9): nothing left to hide; the angsty teen**
+**Part 2 (Ch. 5–8) and the Midpoint (Ch. 9): nothing left to hide; the angsty teen**
 - Talks about himself as a kitten or a puppy. With no dogs or cats watching, he's more honest about his instincts and habits, but less exact in how he puts things.
 - Takes on the mannerisms of whoever he lives with: feline and canine at first, then swine and lupine. In the narration he starts calling his paws "hooves" (with the pigs), and pictures himself as pack leader instead of Rock (with the wolves).
 - With the pigs he's a kid: playing with the piglets, maybe getting drunk on spoiled fruit with the adult pigs. Biscuit's arrival pulls him back down to reality.

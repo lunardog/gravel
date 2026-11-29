@@ -1,6 +1,6 @@
 # Gravel Runs: outline
 
-## Chapter plan (17 chapters; midpoint = the BANG, at the end of Ch. 9)
+## Chapter plan (17 chapters; midpoint = Ch. 9)
 Titles: approved ones marked (final); "(for now)" = kept but to revisit; the rest are placeholders.
 
 ### Part 1: The City (Ch. 1–4)
@@ -9,12 +9,13 @@ Titles: approved ones marked (final); "(for now)" = kept but to revisit; the res
 3. **Towers** (final): Biscuit tracks them; Sarge's order; the cats' chaos; the run to the Towers (the only chapter where they appear); the war begins.
 4. **Alone** (final): the train tunnels; the biohazard "DO NOT ENTER" signs. Outside, Gravel realizes he's alone and can be himself: he purrs and licks his paws, but also barks at birds and squirrels.
 
-### Part 2: The Wild (Ch. 5–9, ending with the midpoint)
+### Part 2: The Wild (Ch. 5–8)
 5. **Acorn** (final): the pig tribe; Acorn, an adolescent pig, is the one who talks to Gravel the most; they've never seen a dog and take Gravel for a small bear; Gravel jokes that he's a dog ("wolf" in their dialect), a cat, a human (which raises the topic of humans); the spectrum; no reverence for humans, no interest in purity; the legend of the humans (squeaky-pig payoff). Biscuit arrives; Gravel overhears the pigs say they've seen no dogs, just a cat: meant kindly, but it gives Biscuit what he needs. Gravel may get drunk on spoiled fruit with the adult pigs. (Fight: playfight with piglets; Gravel climbs trees and jumps on them from above.)
 6. **Mist** (final): the shared rabbit hunt; the fresh human trap.
 7. **Rock** (final): trying to fit in; bullied by Stump and his friends, but not defenseless; Gravel watches Rock's confident voice. The stand-off: the dogs find Gravel; the wolf howl; the pack protects him (cats watching from the trees).
 8. **Stump** (final): Stump challenges Rock to a stare fight; Gravel tries to stand up for Rock but Mist stops him; Rock accepts Stump. Next morning, Mist and Stump are gone (paired footprints in the snow). Gravel, heartbroken, leaves and wanders into the mountains.
-9. **Alone Again** (final): Saba in the forest; "hallucination"; the fight over his choice; "leave me alone". Midpoint (end of the chapter): winter; the bear attack; the Hunter's rifle shot (the BANG).
+### Midpoint
+9. **Alone Again** (final): Saba in the forest; "hallucination"; the fight over his choice; "leave me alone". Then winter; the bear attack; the Hunter's rifle shot (the BANG).
 
 ### Part 3: The Humans (Ch. 10–13)
 10. **Heaven** (final): waking up in bandages, cared for by An-na, the Hunter's daughter; Saba's apology; An-na learns Gravel's name as he says it ("Gravur"), and he learns hers. The Hunter gives Gravel a human name. Then: life with the Hunter's family; Gravel catches Stump stealing rabbits and finally lets his anger out, then stops himself and tells Stump to get off his territory and never come back; Stump looks at him with respect. The Hunter's neighbors see the fight and pressure the Hunter to enter Gravel into fights.
@@ -30,7 +31,7 @@ Titles: approved ones marked (final); "(for now)" = kept but to revisit; the res
 
 Notes:
 - Part names ("The City", "The Wild", "The Humans", "The Escape") are working labels.
-- With 17 chapters the midpoint (the BANG, at the end of Ch. 9) lands slightly past center: 9 chapters before it, 8 after.
+- With 17 chapters the midpoint (Ch. 9) is the exact center: 8 chapters before it, 8 after.
 - Ch. 10 "Heaven" and Ch. 11 "Hell" pair up, back to back: the humans' home feels like heaven to Gravel, the humans' ring like hell.
 - Two BANGs: the Hunter's rifle shot that saves Gravel at the midpoint (Ch. 9) and the gunshot that kills Biscuit (Ch. 12). The same sound, first salvation, then the end of his naivety.
 - Two fires: in Ch. 1 the Abbess spreads the fire to the library to protect her faith from the truth; in Ch. 16 she starts a fire in rebellion against the same Gods. Bookends her arc (the reader can connect them after her confession in Ch. 12).
@@ -101,11 +102,11 @@ Notes:
 - **Stump's challenge:** Stump wants to take Mist and start a new pack; Rock doesn't approve. Stump challenges Rock to a stare fight. Gravel, not understanding the context, tries to stand up for Rock, but Mist stops him. Seeing Stump hold his ground, Rock accepts him.
 - **Next morning, Mist and Stump are gone:** pairs of footprints in the snow. A character-building heartbreak for Gravel.
 - Gravel leaves the wolf pack and wanders into the mountains alone.
+
+### Midpoint (Ch. 9)
 - Saba stumbles on Gravel in the forest, before the bear attack. Heartbroken Gravel thinks she's a hallucination.
   - Thinking he's talking to a hallucination, Gravel brings up an old disagreement: why he left home and chose a dog's life. His reason: he was attracted to female dogs, not female cats.
   - Saba can't accept this. Gravel, heartbroken and filled with rage, tells her to go away and leave him alone. They part.
-
-### Midpoint
 - Gravel, heartbroken (over Mist and the fight with Saba) and alone (by his own words), is in the forest in winter, far outside the City.
 - A bear attacks him. As he thinks he's about to die, he hears a loud BANG! (the Hunter's rifle) and loses consciousness. This is the first time humans appear in person.
 

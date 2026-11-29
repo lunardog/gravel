@@ -1,14 +1,14 @@
 ---
 chapter: 9
 title: "Alone Again"
-part: "2: The Wild"
+part: "Midpoint"
 title_status: final
 beats:
   - "Saba stumbles on Gravel in the forest; he thinks she's a hallucination"
   - "He brings up the old disagreement: he left home for a dog's life because he's attracted to female dogs, not female cats"
   - "Saba can't accept it"
   - "Heartbroken and raging, he tells her to go away and leave him alone; they part"
-  - "Midpoint: winter, in the forest far outside the City"
+  - "Winter, in the forest far outside the City"
   - "A bear attacks Gravel (he loses)"
   - "As he thinks he's about to die: a loud BANG (the Hunter's rifle); he loses consciousness"
   - "First time humans appear in person"
