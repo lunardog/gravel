@@ -1,6 +1,6 @@
 ---
 chapter: 12
-title: "Gamble"
+title: "Faith"
 part: "3: The Humans"
 title_status: final
 beats:
@@ -15,5 +15,5 @@ open:
 before: "The Hunter's dog, still half-believing in human kindness."
 after: "Owned by a cruel human; Biscuit is dead; his naivety is gone."
 ---
-## Chapter 12: Gamble
+## Chapter 12: Faith
 

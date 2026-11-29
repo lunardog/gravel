@@ -1,6 +1,6 @@
 ---
 chapter: 13
-title: "Loss"
+title: "Blood"
 part: "3: The Humans"
 title_status: final
 beats:
@@ -15,5 +15,5 @@ open:
 before: "Obeys the humans' ring, fighting their fights."
 after: "Has thrown a fight on purpose; beaten and leashed in the pen where Biscuit died."
 ---
-## Chapter 13: Loss
+## Chapter 13: Blood
 
