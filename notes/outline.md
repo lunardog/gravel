@@ -28,10 +28,10 @@ Titles: approved ones marked (final); "(for now)" = kept but to revisit; the res
 16. **Sarge** (final): Gravel's fights are different now, less angry; his last fight is with Sarge: he tells Sarge the Abbess is well and lets Sarge win. Losing as rebellion against the humans, and the first step of the escape plan: he's beaten and left leashed in the pen, as he planned. Biscuit's blood is still there, in the snow. End of Part 3: the reader should be asking why he forfeited the fight. Gravel narrates that he knows what he needs to do, but doesn't explain why.
 
 ### Part 4: The Escape (Ch. 17–20)
-17. **Reunion** (placeholder; still fuzzy for the author): in the pen, Saba finds him (for now before he unclips his leash; may move to during or after); the conscious reunion; Gravel unclips his leash with his thumbs (at the back of his head), a moral effort more than a physical one, and can climb out; cats in the Town; news of the cold war. Gravel enlists the cats' help for the escape and takes on a leadership role. The wolf call: Mist and Stump are near the Town and relay the howl to Rock's pack in the mountains (made early, since the pack needs time to arrive).
+17. **Unholy** (final; content still fuzzy for the author): in the pen, Saba finds him (for now before he unclips his leash; may move to during or after); the conscious reunion; Gravel unclips his leash with his thumbs (at the back of his head), a moral effort more than a physical one, and can climb out; cats in the Town; news of the cold war. Gravel enlists the cats' help for the escape and takes on a leadership role. The wolf call: Mist and Stump are near the Town and relay the howl to Rock's pack in the mountains (made early, since the pack needs time to arrive).
 18. **Unleashed** (final): the quiet escape begins. Depending on the owner, dogs are caged, leashed, or both; the cats (who know where each dog is held) free them with their thumbs. The freed dogs follow Gravel; Sarge follows to be reunited with the Abbess, which Gravel can help with. The wolves (and Stump) arrive; Mist reappears.
-19. **Rage** (final): the Abbess enters the Butcher's living area, makes a lot of noise, and on purpose knocks over a lantern and alcohol bottles, starting a fire. It wrecks Gravel's quiet plan: they must hurry while the townsfolk are out in the streets, some armed. The Abbess attacks the Butcher and is shot. The escape runs past the Hunter's place on the outskirts; the Hunter, outside because of the noise, sees dogs, cats and wolves running at him and aims his rifle at Gravel. An-na wakes up, comes out, sees it and freezes. Pushed to the edge by the Abbess's death, Sarge attacks the Hunter and An-na. Gravel stops Sarge with a commanding "STOP" in dog language, then says "An-na" in human language, turning the Hunter's attention to his daughter behind him; the Hunter doesn't shoot. Gravel looks back and sees Mist looking at him with admiration: eye contact, a tail wag, "goodbye" in wolf language, and off he goes. He lets her go. The wolves stand in the townsfolk's way so the dogs and cats can disappear into the forest; nobody chases them.
-20. **Return** (final): back to the City together (Gravel in front, Sarge at the back); mourning. Not much plot: Gravel has had his development and returns to a divided City, but he has found where he belongs, and his new pack reunites dogs and cats. The war doesn't end on the page: without the Abbess, the dogs will soon tire of the cold war, Sarge will lead the Patrol into peacekeeping, and the cats can return to the neutral zone.
+19. **Unhinged** (final): the Abbess enters the Butcher's living area, makes a lot of noise, and on purpose knocks over a lantern and alcohol bottles, starting a fire. It wrecks Gravel's quiet plan: they must hurry while the townsfolk are out in the streets, some armed. The Abbess attacks the Butcher and is shot. The escape runs past the Hunter's place on the outskirts; the Hunter, outside because of the noise, sees dogs, cats and wolves running at him and aims his rifle at Gravel. An-na wakes up, comes out, sees it and freezes. Pushed to the edge by the Abbess's death, Sarge attacks the Hunter and An-na. Gravel stops Sarge with a commanding "STOP" in dog language, then says "An-na" in human language, turning the Hunter's attention to his daughter behind him; the Hunter doesn't shoot. Gravel looks back and sees Mist looking at him with admiration: eye contact, a tail wag, "goodbye" in wolf language, and off he goes. He lets her go. The wolves stand in the townsfolk's way so the dogs and cats can disappear into the forest; nobody chases them.
+20. **United** (final): back to the City together (Gravel in front, Sarge at the back); mourning. Not much plot: Gravel has had his development and returns to a divided City, but he has found where he belongs, and his new pack reunites dogs and cats. The war doesn't end on the page: without the Abbess, the dogs will soon tire of the cold war, Sarge will lead the Patrol into peacekeeping, and the cats can return to the neutral zone.
 
 Notes:
 - Part names ("The City", "The Wild", "The Humans", "The Escape") are working labels.
@@ -151,7 +151,7 @@ Notes:
 - **The Abbess's fire:** the Abbess makes a lot of noise, enters the Butcher's living area, and on purpose knocks over a lantern and alcohol bottles, starting a fire (parallel to the library fire in Ch. 1). This wrecks Gravel's quiet plan: they have to hurry while the townsfolk are out in the streets, some with weapons.
 - The wolves arrive and support Gravel, Stump included (he holds no grudge against Gravel); Mist appears again.
 - Gravel leads the escape from the Town and the return to the City. He's the first dog to overcome the instinctive reverence for humans.
-- **Rage (Ch. 19):** both the Abbess and Sarge act out of extreme anger and hurt.
+- **Unhinged (Ch. 19):** both the Abbess and Sarge act out of extreme anger and hurt.
   - **The Abbess's death:** during the escape, she finally rebels against her Gods and attacks the Butcher, but is shot. Sarge, who loved her, is devastated.
   - **At the Hunter's place:** the escape runs past it, on the outskirts. The Hunter is outside because of the noise, sees a pack of dogs, cats and wolves running toward him, and aims his rifle at Gravel. An-na wakes up, comes outside, sees her father aiming at Gravel, and freezes.
   - **Then, pushed to the edge by the Abbess's death,** Sarge attacks the Hunter and An-na. Gravel stops Sarge with a commanding "STOP" in dog language. Then he says "An-na" in human language, turning the Hunter's attention to his daughter behind him. The Hunter doesn't shoot: Gravel's voice really has an effect on him.
@@ -167,14 +167,14 @@ Notes:
 - The Cat–Dog war doesn't end on the page. Without the Abbess, the dogs will soon tire of the cold war; Sarge will lead the Patrol into peacekeeping; the cats can return to the neutral zone.
 
 ### Gaps to fill (open)
-- Ch. 17 is still fuzzy (title and shape), including the details of the quiet escape plan.
+- Ch. 17 is still fuzzy (shape), including the details of the quiet escape plan.
 - Exact timing of Saba's arrival in the pen (before Gravel unclips his leash, for now).
 - Where the reader learns why Gravel threw the fight with Sarge (withheld in Ch. 16).
 - The Gravel vs. Abbess fight: whether it happens now that they share an owner; who wins; how it changes her.
 - The human name the Hunter gives Gravel (left open; unpronounceable for Gravel).
 - What Saba and Momma argue about at Momma's place.
 - After overhearing Biscuit at the pigs, does Gravel leave the pigs right away (he knows he's been tracked)?
-- Titles still to revisit: Ch. 8 "Stand-off", Ch. 17 "Reunion".
+- Titles still to revisit: Ch. 8 "Stand-off".
 
 ### Rejected ideas
 - The humans keep the Abbess for breeding, with Gravel's wins making him a suitable male. Dropped: absurd given her size and age.
