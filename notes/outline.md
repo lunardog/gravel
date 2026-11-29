@@ -4,9 +4,9 @@
 Titles: approved ones marked (final); "(for now)" = kept but to revisit; the rest are placeholders.
 
 ### Part 1: The City (Ch. 1–4)
-1. **Cats and Gods** (final): the Temple, the fire, Gravel exposed as a traitor. (Fight: Saba on the roof.)
-2. **Momma** (final): escape in the rain; Saba and Momma argue; Gravel and his squeaky rubber pig.
-3. **Towers** (final): Biscuit tracks them; Sarge's order; the cats' chaos; the run to the Towers (the only chapter where they appear); the war begins.
+1. **Gods** (final): the Temple, the fire, Gravel exposed as a traitor. (Fight: Saba on the roof.)
+2. **Cats** (final): escape in the rain; Saba and Momma argue; Gravel and his squeaky rubber pig. Biscuit tracks them; Sarge's order; the cats' chaos; the run to the Towers (the only chapter where they appear); the war begins.
+3. **Dogs** (final): the stakes rise. Gravel is the City's most wanted criminal. The dogs blame him (together with the cats) for destroying the Temple; the cats (except those who were on the roof) blame him for starting the war.
 4. **Gravel** (final): the train tunnels; the biohazard "DO NOT ENTER" signs. He steps off the concrete onto gravel (the title). Outside, Gravel realizes he's alone and can be himself: he purrs and licks his paws, but also barks at birds and squirrels. Tired, he sleeps in a field; maybe his first hunt in the wild; he meets a beast that never comes into the City.
 
 ### Part 2: The Wild (Ch. 5–8)
@@ -78,6 +78,7 @@ Notes:
 - Biscuit tracks them by scent to Momma's place. Sarge orders "traitor" Gravel to come out. Gravel finds the order hard to resist.
 - Agadir's crew and Gravel's cat siblings cause chaos and help Gravel escape to Cat Towers (the skyscraper district).
 - A war starts between Cats and Dogs.
+- **Most wanted:** Gravel is the City's most wanted criminal. The dogs blame him, together with the cats, for destroying the Temple. The cats (except those who were on the roof) blame him for starting the war. Neither side will take him in.
 - Gravel is the one the Dogs want: the traitor. He leaves the City on his own (he runs; he isn't exiled), through the underground train tunnels to the outskirts and out of the City.
 - **At the city limits:** Gravel sees "DO NOT ENTER" signs facing outward, with biohazard pictograms. He finds them confusing, because to him the City is safe and the outside is dangerous. (Hint of the virus backstory; the backstory itself stays private.)
 - **Alone outside the City:** Gravel realizes he's alone and can be himself. He starts purring and licking his paws, but also barks at birds and squirrels.
@@ -174,7 +175,7 @@ Notes:
 ### Rejected ideas
 - The humans keep the Abbess for breeding, with Gravel's wins making him a suitable male. Dropped: absurd given her size and age.
 
-## Chapter 1: Cats and Gods
+## Chapter 1: Gods
 Status: draft written up to Saba leaving the roof; expansion planned.
 
 ### Written

@@ -1,6 +1,6 @@
 ---
 chapter: 1
-title: "Cats and Gods"
+title: "Gods"
 part: "1: The City"
 title_status: final
 beats:
@@ -25,7 +25,7 @@ after: "Secret exposed in front of the Abbess; branded a traitor. The Temple is 
 ---
 # Gravel Runs
 
-## Chapter 1: Cats and Gods
+## Chapter 1: Gods
 
 The Gods were furious and wanted me out of the Temple before morning. They frantically rattled the broken panes of glass with gusts of cold, sharp wind, raising dust devils from the ancient artifacts. I wondered if I was about to become the first case of a dog to have died by having his snout smashed on a marble floor in a sneezing accident.
 

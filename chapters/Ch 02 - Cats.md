@@ -1,6 +1,6 @@
 ---
 chapter: 2
-title: "Momma"
+title: "Cats"
 part: "1: The City"
 title_status: final
 beats:
@@ -9,10 +9,15 @@ beats:
   - "Exposition scene: Saba and Momma have a heated discussion"
   - "Gravel plays with his old toy, a squeaky rubber pig (setup for the real pigs)"
   - "By morning the Temple is in ruins"
+  - "Biscuit tracks Gravel and Saba by scent to Momma's place"
+  - "Sarge orders \"traitor\" Gravel to come out; Gravel finds the order hard to resist"
+  - "Agadir's crew and Gravel's cat siblings cause chaos and help him escape"
+  - "The run to the Towers (the only chapter where they appear)"
+  - "The war between Cats and Dogs begins"
 open:
   - "What Saba and Momma argue about"
 before: "Surrounded by dogs at the Temple, exposed as a traitor."
-after: "Hiding at Momma's place with his cat family; the Temple is gone."
+after: "The Temple is gone; the Cat–Dog war has started because of him; he's in the Towers, the one the Dogs want."
 ---
-## Chapter 2: Momma
+## Chapter 2: Cats
 
