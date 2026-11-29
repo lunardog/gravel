@@ -1,5 +1,5 @@
 ---
-chapter: 13
+chapter: 12
 title: "Gamble"
 part: "3: The Humans"
 title_status: final
@@ -15,5 +15,5 @@ open:
 before: "The Hunter's dog, still half-believing in human kindness."
 after: "Owned by a cruel human; Biscuit is dead; his naivety is gone."
 ---
-## Chapter 13: Gamble
+## Chapter 12: Gamble
 

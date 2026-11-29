@@ -1,5 +1,5 @@
 ---
-chapter: 18
+chapter: 17
 title: "United"
 part: "4: The Escape"
 title_status: final
@@ -11,5 +11,5 @@ beats:
 before: "Survivors on the run from the Town."
 after: "Home in a divided City, with a pack of his own that unites dogs and cats."
 ---
-## Chapter 18: United
+## Chapter 17: United
 

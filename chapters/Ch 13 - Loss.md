@@ -1,5 +1,5 @@
 ---
-chapter: 14
+chapter: 13
 title: "Loss"
 part: "3: The Humans"
 title_status: final
@@ -15,5 +15,5 @@ open:
 before: "Obeys the humans' ring, fighting their fights."
 after: "Has thrown a fight on purpose; beaten and leashed in the pen where Biscuit died."
 ---
-## Chapter 14: Loss
+## Chapter 13: Loss
 
