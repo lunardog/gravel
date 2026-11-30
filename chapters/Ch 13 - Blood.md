@@ -3,10 +3,13 @@ chapter: 13
 title: "Blood"
 part: "3: The Humans"
 title_status: final
-beats:
+exposition:
   - "Gravel's fights are different now, less angry"
+rising_action:
   - "Last fight: Sarge. Gravel tells him the Abbess is well and lets him win: losing as rebellion, and step one of the escape plan"
+resolution:
   - "Beaten and left leashed in the pen, as planned; Biscuit's blood is still there"
+setup:
   - "Narration: Gravel says he knows what he needs to do, but doesn't explain why"
   - "End of Part 3: Gravel in the pen, Biscuit's blood in the snow. The reader should be asking: why did he forfeit that fight?"
 open:

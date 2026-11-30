@@ -3,9 +3,10 @@ chapter: 1
 title: "Gods"
 part: "1: The City"
 title_status: final
-beats:
+exposition:
   - "(written) Gravel hired as night guard of the Temple: interview with the Abbess, Sarge (Azan) present"
   - "(written) Stormy night: statues defaced with cat whiskers; Gravel follows the cats' scent through the air vents to the roof"
+rising_action:
   - "(written) Howls to alert the city patrol; answers from the south and east"
   - "(written) Pounces on the last cat (fight: Saba on the roof); she falls through the glass dome and he saves her: it's Saba. Meets Agadir"
   - "(written) Reveal: Gravel was raised by cats (secret)"
@@ -16,8 +17,10 @@ beats:
   - "Gravel wraps Saba in a coat off a mannequin and carries the bundle in his teeth to the main entrance"
   - "He passes Sarge and Biscuit running in and out with artifacts"
   - "Gravel sees an old railway map among the library's writings (Temple Station, a line with many names, one place outside the City he doesn't recognize: the Town); it burns (to be added to the draft)"
+resolution:
   - "Dogs ordered to evacuate; Gravel and Saba are the last ones out; the Temple is heavily burned (the rain comes too late)"
   - "Dogs cheer Gravel as the one whose howling alerted them"
+setup:
   - "Biscuit pulls the coat; Saba rolls out; Gravel's breath betrays him in front of the Abbess"
   - "Cliffhanger: Gravel and Saba surrounded by dogs who realize Gravel is a traitor"
   - "Off-page secret: the Abbess spreads the fire to the library (south wing)"

@@ -3,15 +3,18 @@ chapter: 9
 title: "Alone"
 part: "Midpoint"
 title_status: final
-beats:
+exposition:
   - "Saba, just broken up with Agadir, stumbles on Gravel in the forest; he thinks she's a hallucination"
+rising_action:
   - "He brings up the old disagreement: he left home for a dog's life because he's attracted to female dogs, not female cats"
   - "Saba can't accept it"
   - "Heartbroken and raging, he tells her to go away and leave him alone; they part"
   - "Winter, in the forest far outside the City"
   - "A bear attacks Gravel (he loses)"
+resolution:
   - "As he thinks he's about to die: a loud BANG (the Hunter's rifle); he loses consciousness"
   - "First time humans appear in person"
+setup:
   - "Off-page: the Abbess's party walks into the Town on rear paws, is leashed, caged and made to fight; the cats arrive and move freely"
 before: "Heartbroken over Mist."
 after: "Has sent his sister away too: alone by his own words. Saved by a human and unconscious; humans are real."
