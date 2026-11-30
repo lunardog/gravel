@@ -15,6 +15,7 @@ beats:
   - "Gravel and Saba go back through the air vent to the toy shop; Saba climbs down by herself"
   - "Gravel wraps Saba in a coat off a mannequin and carries the bundle in his teeth to the main entrance"
   - "He passes Sarge and Biscuit running in and out with artifacts"
+  - "Gravel sees an old railway map among the library's writings (Temple Station, a line with many names, one place outside the City he doesn't recognize: the Town); it burns (to be added to the draft)"
   - "Dogs ordered to evacuate; Gravel and Saba are the last ones out; the Temple is heavily burned (the rain comes too late)"
   - "Dogs cheer Gravel as the one whose howling alerted them"
   - "Biscuit pulls the coat; Saba rolls out; Gravel's breath betrays him in front of the Abbess"

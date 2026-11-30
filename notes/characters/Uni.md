@@ -1,3 +1,3 @@
 # Uni
 - Gravel's cat sibling. A minor character (an extra).
-- Joins Agadir's cats on the trip to the Human town.
+- Expelled with Agadir's crew; heads to the Human town with them. One of Gravel's helpers in Part 4.

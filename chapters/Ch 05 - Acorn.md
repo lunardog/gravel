@@ -12,12 +12,14 @@ beats:
   - "The legend of the Human settlement (human survival reveal); squeaky-pig payoff"
   - "Gravel may get drunk on spoiled fruit with the adult pigs"
   - "Fight: playfight with piglets; Gravel climbs trees and jumps on them from above"
-  - "Biscuit arrives; Gravel overhears the pigs say they've seen no dogs, just a cat: meant kindly, but it gives Biscuit what he needs"
+  - "Biscuit and the Dobermans find the pigs; while Gravel is away, the Dobermans hurt or even kill a piglet"
+  - "The adult pigs tell Gravel to go away; he can't stay while the dogs are on his trail"
+  - "The pigs tell him to climb the mountains"
   - "Off-page: Biscuit returns to the City with the news (Gravel is in the Wild; humans aren't extinct); Agadir learns of it"
 open:
-  - "After overhearing Biscuit, does Gravel leave the pigs right away?"
+  - "To be made darker (details later)"
 before: "Believes only dogs and cats are chosen and the Gods are gone."
-after: "Has heard humans may still exist; his identity is loosening. Biscuit has found his trail."
+after: "Has heard humans may still exist; his identity is loosening. Biscuit has found his trail; the pigs paid for sheltering him, and he heads up the mountains."
 ---
 ## Chapter 5: Acorn
 

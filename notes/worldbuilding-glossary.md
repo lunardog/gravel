@@ -3,17 +3,20 @@
 Terms and decisions confirmed by the author. Used for consistency checks.
 
 ## Geography
-- **The City**: where dogs and cats live; the Temple is here.
+- **The City**: where dogs and cats live; the Temple is here. Surrounded by forests and mountains, and reachable only by bridge or tunnel. Once those collapsed (maybe on purpose), it was sealed: no railway or road leads out. (Whether the City is on the coast: open.)
 - **The Towers / Cat Towers**: the same place. The skyscraper district of the City, where cats live. Gravel calls it "the Towers" in Ch. 1; "Cat Towers" also works.
 - **Neutral zones**: before the war, parts of the City where cats and dogs lived side by side (e.g. where Momma lived and Gravel grew up). Use "neutral zone" (not "mixed zone").
 - **The dog zone**: the rest of the City, ruled by dogs and the Patrol.
-- **The underground train tunnels**: run under the City to the outskirts; Gravel's way out of the City.
+- **The underground train tunnels**: run under the City to the outskirts; Gravel's way out of the City, following the railway. Beyond the outskirts, a collapsed tunnel or bridge breaks the line.
+- **Temple Station**: the station by the Temple, in the business district; on the railway map Gravel sees in Ch. 1.
 - **City limits**: marked by "DO NOT ENTER" signs facing outward, with biohazard pictograms (left over from the virus).
 - **The Forest and the Mountains**: outside the City.
-- **The Human town**: a post-apocalyptic town where humans survive, beyond the mountains. The Hunter lives on its outskirts.
+- **The Human town**: a post-apocalyptic town where humans survive, beyond the mountains: a smaller settlement over the range from the City. Its name is on the railway map but stays unclear (Gravel can't read). The Hunter lives on its outskirts.
 - **The pen**: a fenced area in the Butcher's back yard where a dog is kept leashed (Biscuit after losing to Gravel; later Gravel). Climbable for Gravel.
 
 ## Backstory (author's private notes; not revealed in the book)
+- The City was ground zero of the disease. Now cats and dogs rule it.
+- Outside, human civilization survived, though decimated. Undecided: whether the virus was a weapon; whether it lingered in the City so people had to flee; whether the Abbess found this out (in the library's writings).
 - A virus killed most humans. As a side effect, it transferred genes to the animals closest to humans. That is the real origin of the Gift.
 - This fits the species line: dogs, cats and the partly domesticated pigs got it; wild wolves and bears didn't.
 - The survivors are a post-technological society. Humans have no concept of "the Gift".
@@ -22,7 +25,7 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 ## The Cat–Dog war
 - Starts right after Gravel's escape from Momma's place (after Ch. 1).
 - While the expeditions are away, it's a cold war: cats are herded into the Towers, the neutral zones are gone, and dog patrols are more aggressive toward any cat in the dog zone.
-- Gravel doesn't see this himself; Saba, Agadir and his siblings tell him about it in the Town.
+- Gravel doesn't see this himself; Saba and his siblings tell him about it in the Town.
 - Doesn't end on the page. When the book ends, the conditions for peace are in place: without the Abbess the dogs will soon tire of the cold war, Sarge will lead the Patrol into peacekeeping, and the cats can return to the neutral zone.
 
 ## Humans
@@ -34,7 +37,14 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 - In the Town, humans treat dogs and cats differently: dogs are leashed, caged and made to fight; cats are fed and move freely, unnoticed, valued for keeping the rodents down.
 - How dogs are held varies by owner: caged, leashed, or both. None can move freely.
 - The cats don't parade into the Town like the dogs do. They spread out and act cute, and humans just feed them. Hardly anyone notices their thumbs; anyone who does finds them extra cute.
-- Freeing the caged dogs takes many thumbed paws, which is why Gravel needs the cats.
+- Freeing the caged dogs takes many thumbed paws, which is why Gravel needs the cats (Saba and his siblings).
+- The Town's humans don't know where the dogs came from and don't suspect. They know nothing of how the virus affected cats and dogs. Stays unsolved for the whole book (possible thread for book two).
+
+## Cats
+- Not territorial; temperamental. Not organized like dogs; no religion.
+- They fight among themselves but don't hold grudges for long. Drama queens.
+- The Tower cats wouldn't give Gravel asylum; they'd hand him to the dogs.
+- Agadir's crew sticks with him for his charisma and his fun quests (like the Temple). They don't have the attention span to follow anyone through the wild for months.
 
 ## The Gift
 - **Beast**: an animal without the Gift (no human-like intelligence or anatomy features such as thumbs). Rats, birds, squirrels are beasts as a species ("pure beasts").

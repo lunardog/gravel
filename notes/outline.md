@@ -79,33 +79,38 @@ Notes:
 - Agadir's crew and Gravel's cat siblings cause chaos and help Gravel escape to Cat Towers (the skyscraper district).
 - A war starts between Cats and Dogs.
 - **Most wanted:** Gravel is the City's most wanted criminal. The dogs blame him, together with the cats, for destroying the Temple. All cats except Agadir's crew (the roof cats) and his family blame him for starting the war (Saba is in both). Neither side will take him in.
-- Gravel is the one the Dogs want: the traitor. He leaves the City on his own (he runs; he isn't exiled), through the underground train tunnels to the outskirts and out of the City.
+- Gravel is the one the Dogs want: the traitor. He leaves the City on his own (he runs; he isn't exiled), following the railway from the map out from underground, through the train tunnels to the outskirts and out of the City.
+- **Why he goes:** he hopes that even if there are no humans at the other end of the line, there will be cats and dogs who don't know him. He's looking for a tribe.
+- Gravel can't carry items with him on the journey.
 - **At the city limits:** Gravel sees "DO NOT ENTER" signs facing outward, with biohazard pictograms. He finds them confusing, because to him the City is safe and the outside is dangerous. (Hint of the virus backstory; the backstory itself stays private.)
 - **Alone outside the City:** Gravel realizes he's alone and can be himself. He starts purring and licking his paws, but also barks at birds and squirrels.
+- **The line breaks:** a collapsed tunnel or bridge (maybe collapsed on purpose) forces him off the railway. The detour leads him to the pigs.
 - Saba stays in the City.
 - Gravel meets a pig tribe (mix of domesticated and wild pigs). **Acorn**, an adolescent pig, is the one who talks to him the most. They don't treat the Gift as a hierarchy, and see humans as just another species. They don't revere humans at all, and don't care about genetic purity the way dogs do. (Comic payoff of the squeaky rubber pig.) Gravel playfights with some piglets and confuses them by climbing trees and jumping on them from above.
   - The pigs have never seen a dog and think Gravel is a small bear.
   - Gravel may get drunk on spoiled fruit with the adult pigs.
   - Gravel jokes about what he is: a dog (the pigs' word for it is their word for "wolf"), a cat (the pigs laugh at his antics), a human (which raises the topic of humans). This reflects his forming identity.
 - **Human survival reveal:** the pigs tell a legend of a Human settlement. Gravel hears it from them.
-- **Biscuit at the pigs:** Biscuit tracks Gravel into the Wild (Forest, Mountains) as far as the pigs. Gravel overhears the pigs tell Biscuit they haven't seen any dogs, just a cat. They mean well, but it gives Biscuit the information he needs. Biscuit goes back to the City with news: Gravel is in the Wild, and the pigs claim humans are not extinct.
+- **Biscuit at the pigs (to be made darker; details later):** Biscuit and the Dobermans (Buksi and Bramble) track Gravel into the Wild as far as the pigs. While Gravel is away, the Dobermans hurt or even kill a piglet. The adult pigs tell Gravel to go away. He feels he can't stay while the dogs are on his trail. Biscuit goes back to the City with news: Gravel is in the Wild, and the pigs claim humans are not extinct.
+- **Up the mountains:** the pigs tell Gravel to climb the mountains, where he meets the wolves.
 - Agadir (a spy with his own spy network) learns of Biscuit's news.
 - Later, still before the midpoint, Gravel meets a female wolf (no Gift) by accident: they're hunting the same rabbit. She gets caught in a human trap; Gravel unties the rope with his thumbs. Gravel names her **Mist**.
   - Humans don't appear yet, but the reader can tell the trap is fresh, not left over from the old days. (Gravel has never smelled a living human, so he notices a strange fresh scent without understanding it.)
   - They connect through scent and body language. Gravel, already bilingual (feline/canine), picks up the simple "language" of wolves quickly.
-- **Life with the pack:** Gravel lives with Mist's pack, led by her father, **Rock**. He tries to fit in, but is bullied by Stump (a young wolf who joined from another pack) and his friends. He isn't defenseless against the bullying. He observes Rock's confident voice.
+- **Life with the pack:** Gravel lives with Mist's pack, led by her father, **Rock**. Unlike the pigs, the pack can defend him. Even though the dogs are out on the same search he started, he has found his place. He tries to fit in, but is bullied by Stump (a young wolf who joined from another pack) and his friends. He isn't defenseless against the bullying. He observes Rock's confident voice.
 - Two search parties set out:
   - The Abbess, on Biscuit's news, leads an expedition to find both Gravel and the Humans, hoping for grace from the Gods. Sarge, Biscuit, the Dobermans and other dogs go with her.
-  - Agadir leads the Cats (Saba and Gravel's siblings Hamachi, Kanpachi and Uni among them), following the Dogs out of pure spite.
+  - **The cats are expelled:** Agadir's crew (Saba and Gravel's siblings Hamachi, Kanpachi and Uni among them) is expelled from the City for starting it all with the Temple prank. While Gravel is running away, the cats are looking for a place to stay. They head toward the Town behind the dogs, fighting among themselves on the way. Their meetings with Gravel are awkward.
 - **Back in the City (while the expeditions are away):** the war becomes a cold war. Cats are herded into the Towers (Momma included); the neutral zones (like where Momma lived and Gravel grew up) are gone; dog patrols are more aggressive toward any cat in the dog zone. (Not seen directly: Gravel hears about it later in the Town.)
 - **Stand-off:** the dogs find Gravel during a solo hunt and are ready to kill him if he doesn't come with them willingly. Fearing an uneven fight, Gravel gives a wolf-language howl. The wolf pack appears to protect him, and the dogs give up on him.
 - The cats watch the stand-off from the trees. Seeing Gravel is with the wolves, they leave him there and keep following the dog pack toward the Human town.
+- **Saba and Agadir break up** on the way, around the time Gravel is heartbroken over Mist. They aren't together in the Town.
 - **Stump's challenge:** Stump wants to take Mist and start a new pack; Rock doesn't approve. Stump challenges Rock to a stare fight. Gravel, not understanding the context, tries to stand up for Rock, but Mist stops him. Seeing Stump hold his ground, Rock accepts him.
 - **Next morning, Mist and Stump are gone:** pairs of footprints in the snow. A character-building heartbreak for Gravel.
 - Gravel leaves the wolf pack and wanders into the mountains alone.
 
 ### Midpoint (Ch. 9)
-- Saba stumbles on Gravel in the forest, before the bear attack. Heartbroken Gravel thinks she's a hallucination.
+- Saba, just broken up with Agadir, stumbles on Gravel in the forest, before the bear attack. Heartbroken Gravel thinks she's a hallucination.
   - Thinking he's talking to a hallucination, Gravel brings up an old disagreement: why he left home and chose a dog's life. His reason: he was attracted to female dogs, not female cats.
   - Saba can't accept this. Gravel, heartbroken and filled with rage, tells her to go away and leave him alone. They part.
 - Gravel, heartbroken (over Mist and the fight with Saba) and alone (by his own words), is in the forest in winter, far outside the City.
@@ -138,10 +143,10 @@ Notes:
 ### Late story
 - Some dog and cat characters meet in the Human town (beyond the mountains) and see the darkest sides of humanity there (e.g. the dog fights behind the tavern, Biscuit's death).
 - **Conscious reunion:** in the pen, after losing to Sarge, Gravel meets Saba, fully clear-headed. For now she arrives before he unclips his leash (may move to during or after). He realizes cats roam the Town freely, which means the earlier meetings (the forest, the Hunter's home) were real.
-- Saba, Agadir and Gravel's siblings get Gravel up to speed on the cold war back in the City.
+- Saba and Gravel's siblings get Gravel up to speed on the cold war back in the City.
 - **Gravel takes the lead:** he enlists the cats' help for the escape and takes on a leadership role. The plan is a quiet escape. (Still fuzzy for the author.)
 - **The wolf call:** made around the time of the reunion with Saba, since the wolves need time to arrive. Mist and Stump are near the Town and relay the howl to Rock's pack in the mountains (the wolves are nomadic).
-- **The escape:** Gravel and the cats free the caged dogs together. For the first time, cats and dogs are on the same side.
+- **The escape:** Gravel and the cats (Saba and his siblings) free the caged dogs together. For the first time, cats and dogs are on the same side.
   - Depending on the owner, dogs are caged, leashed, or both; none can move freely.
   - Why the cats are needed: freeing the dogs takes many thumbed paws, and the cats know which dog is held where.
   - The freed dogs follow Gravel. Sarge follows him to be reunited with the Abbess, which Gravel can help with (set up by "the Abbess is well" in the ring).
@@ -170,7 +175,10 @@ Notes:
 - The Gravel vs. Abbess fight: whether it happens now that they share an owner; who wins; how it changes her.
 - The human name the Hunter gives Gravel (left open; unpronounceable for Gravel).
 - What Saba and Momma argue about at Momma's place.
-- After overhearing Biscuit at the pigs, does Gravel leave the pigs right away (he knows he's been tracked)?
+- Why Saba and the siblings help free the dogs, and whether they go back to the City.
+- Whether Agadir's crew stays in the Town for good; whether Agadir shows up at some point as a chaotic-neutral hero.
+- Where the Abbess–Saba stand-off happens (around her confession, or just before she burns the Butcher's house). Afterward they'd be frenemies; Sarge follows what the Abbess tells him.
+- Ch. 5 (pigs) to be made darker.
 
 ### Rejected ideas
 - The humans keep the Abbess for breeding, with Gravel's wins making him a suitable male. Dropped: absurd given her size and age.
@@ -199,7 +207,8 @@ Status: draft written up to Saba leaving the roof; expansion planned.
 - **Chapter ends (cliffhanger):** Gravel and Saba surrounded by dogs who suddenly realize Gravel is a traitor.
 - By morning the Temple is in ruins (Ch. 2+). This is why Gravel is "the Last Guardian of the Temple".
 - Secret (revealed late): the Abbess herself spread the fire to the library (south wing) that night, to destroy the old writings.
+- **The railway map:** during the fire, Gravel sees an old railway map among the library's writings. It burns. He remembers it only roughly: the business district, Temple Station, a line from there with many names on it, and one name he doesn't recognize: a place outside the City that humans named. That place is the Town (its name stays unclear). (To be added to the Ch. 1 draft.)
 
 ## Open questions (may stay open in the book)
 The story is told from Gravel's point of view, and his mind is not always sane. Some of these may never be answered on the page; that's allowed.
-- Why Saba is alone in the forest when she stumbles on Gravel (the cats were following the dogs).
+- (Answered: Saba is alone in the forest because she and Agadir have just broken up.)
