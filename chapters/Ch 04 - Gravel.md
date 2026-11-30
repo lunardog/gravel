@@ -12,9 +12,9 @@ beats:
   - "Tired, he sleeps in a field"
   - "Maybe his first hunt in the wild"
   - "He meets a beast that never comes into the City"
-  - "A collapsed tunnel or bridge breaks the line and forces him off the railway (where exactly: open)"
+  - "Ending: he reaches the end of the railway that was supposed to lead him to another settlement: a collapsed tunnel. He'll have to go into the forest and climb the mountains"
 before: "Hunted in the City, hiding his cat side."
-after: "Alone outside the City, free to be both cat and dog. First doubt about the Gods: their warning points the wrong way."
+after: "Alone outside the City, free to be both cat and dog. First doubt about the Gods: their warning points the wrong way. The railway ends at a collapsed tunnel; the way on is through the forest and over the mountains."
 ---
 ## Chapter 4: Gravel
 

@@ -7,7 +7,7 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 - **The Towers / Cat Towers**: the same place. The skyscraper district of the City, where cats live. Gravel calls it "the Towers" in Ch. 1; "Cat Towers" also works.
 - **Neutral zones**: before the war, parts of the City where cats and dogs lived side by side (e.g. where Momma lived and Gravel grew up). Use "neutral zone" (not "mixed zone").
 - **The dog zone**: the rest of the City, ruled by dogs and the Patrol.
-- **The underground train tunnels**: run under the City to the outskirts; Gravel's way out of the City, following the railway. Beyond the outskirts, a collapsed tunnel or bridge breaks the line.
+- **The underground train tunnels**: run under the City to the outskirts; Gravel's way out of the City, following the railway. Beyond the outskirts, the line ends at a collapsed tunnel (end of Ch. 4).
 - **Temple Station**: the station by the Temple, in the business district; on the railway map Gravel sees in Ch. 1.
 - **City limits**: marked by "DO NOT ENTER" signs facing outward, with biohazard pictograms (left over from the virus).
 - **The Forest and the Mountains**: outside the City.
