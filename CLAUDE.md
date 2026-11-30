@@ -1,0 +1,7 @@
+# Working on Gravel Runs
+
+- Ask one question per reply. Wait for the answer before asking the next one, even when several questions are lined up.
+- Ask before assuming; point out rather than create.
+- Use American English. In word-choice suggestions, prefer more common words.
+- Chapter files: `chapters/Ch XX - Title.md` (short hyphen; no "draft" or temporary-title markers in names).
+- Character notes: one file per character in `notes/characters/`.
