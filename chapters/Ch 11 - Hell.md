@@ -5,6 +5,7 @@ part: "3: The Humans"
 title_status: final
 exposition:
   - "The Hunter takes Gravel to the ring behind the tavern; rule: dogs fight until one can't continue"
+  - "City dogs don't only fight each other over and over; they also fight the Town's own dogs"
 rising_action:
   - "First fight: Biscuit, changed and aggressive, hypnotized by the crowd; first time Gravel faces the dogs who intimidated him in Ch. 1"
   - "The crowd makes Gravel aggressive too; he turns out to be quite a fighter"
