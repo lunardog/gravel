@@ -19,7 +19,7 @@ Titles: approved ones marked (final); "(for now)" = kept but to revisit; the res
 
 ### Part 3: The Humans (Ch. 10–13)
 10. **Heaven** (final): waking up in bandages, cared for by An-na, the Hunter's daughter; Saba's apology; An-na learns Gravel's name as he says it ("Gravur"), and he learns hers. The Hunter gives Gravel a human name. Then: life with the Hunter's family; Gravel catches Stump stealing rabbits and finally lets his anger out, then stops himself and tells Stump to get off his territory and never come back; Stump looks at him with respect. The Hunter's neighbors see the fight and pressure the Hunter to enter Gravel into fights.
-11. **Hell** (final): the Hunter takes Gravel to the tavern ring. First fight: Biscuit, changed and aggressive; the crowd makes Gravel aggressive too; Biscuit breaks a paw. Gravel naively believes Biscuit's owner will nurse him back to health. Gravel keeps winning, becomes famous in the Town; the Hunter makes money. Gravel starts understanding how humans think and picks up some words from context; his faith in their kindness and intelligence is shaken.
+11. **Hell** (final): the Hunter takes Gravel to the tavern ring. First fight: Biscuit, changed and aggressive; the crowd makes Gravel aggressive too; Biscuit breaks a paw. Gravel naively believes Biscuit's owner will nurse him back to health. Next he fights the Dobermans (Buksi and Bramble): payback for the piglet they hurt. (Open: both Dobermans, or only the brother.) Gravel keeps winning, becomes famous in the Town; the Hunter makes money. Gravel starts understanding how humans think and picks up some words from context; his faith in their kindness and intelligence is shaken.
 12. **Faith** (final): an uneven (rigged) gamble; Gravel lands with a new owner, the Butcher, far less kind than the Hunter, in the cages with the Abbess; she gets him up to speed (how the dogs arrived and were caged). The Abbess's confession (nearby cages): he is the proud believer, she the one who has lost her faith. The Butcher also owns Biscuit: since losing to Gravel, Biscuit has been kept leashed in the pen (a fenced area in the Butcher's back yard), and Gravel has seen him there. The Butcher shoots Biscuit in the pen for being useless in the ring; Gravel hears the yelp and a BANG. He loses his naivety.
 13. **Blood** (final): Gravel's fights are different now, less angry; his last fight is with Sarge: he tells Sarge the Abbess is well and lets Sarge win. Losing as rebellion against the humans, and the first step of the escape plan: he's beaten and left leashed in the pen, as he planned. Biscuit's blood is still there, in the snow. End of Part 3: the reader should be asking why he forfeited the fight. Gravel narrates that he knows what he needs to do, but doesn't explain why.
 
@@ -65,7 +65,7 @@ Notes:
 4. Ch. 8: Stump vs. Rock, a stare fight won by holding ground, not by fighting. Gravel misreads it and tries to step in; Mist stops him.
 5. Ch. 9: the bear (he loses).
 6. Ch. 10: Stump at the rabbit hutch; Gravel releases his pent-up anger, then stops and sends Stump away ("get off my territory and never come back"); Stump looks at him with respect. Seen by the Hunter's neighbors.
-7. Ch. 11: first ring fight, vs. Biscuit. The crowd makes Gravel aggressive; Biscuit breaks a paw. Ring rule: dogs fight until one can't continue. More wins follow; Gravel becomes famous.
+7. Ch. 11: first ring fight, vs. Biscuit. The crowd makes Gravel aggressive; Biscuit breaks a paw. Ring rule: dogs fight until one can't continue. Then the Dobermans, payback for the piglet (open: both, or only the brother). More wins follow; Gravel becomes famous.
 8. Ch. 12–13: after Biscuit is shot, Gravel's fights are different, less angry. (Possibly a fight with the Abbess; under consideration.)
 9. Ch. 13: last ring fight, vs. Sarge. Gravel tells him the Abbess is well and lets him win: losing as rebellion. Beaten and left leashed in the pen, as planned. (Telling Sarge the Abbess is well also plants the hook that gets Sarge to follow him in Ch. 15.)
 10. Ch. 16: a fight won without fighting (what he saw Stump do to Rock): "STOP" in dog language stops Sarge; "An-na" in human language stops the Hunter.
@@ -130,6 +130,7 @@ Notes:
 - **The ring ("hell"):** the Hunter brings Gravel to his first fight, behind a tavern in the Town. Ring rule: the dogs fight until one of them can't continue.
 - **First fight: Biscuit.** Gravel's old comrades are changed: aggressive, hypnotized by the crowd of humans, after fighting each other for a while. It's the first time Gravel faces the dogs who intimidated him in Ch. 1. The human crowd makes him aggressive too. He turns out to be quite a fighter (no surprise by now), thanks to his cat siblings, the piglets and the wolves.
 - **Biscuit breaks a paw.** Gravel is certain that whoever owns Biscuit will nurse him back to health. Biscuit's owner is the Butcher (not yet Gravel's); from then on Biscuit is kept leashed in the pen in the Butcher's back yard, where Gravel sees him.
+- **The Dobermans (Buksi and Bramble):** Gravel's next fights, payback for the piglet they hurt at the pigs' place. From Gravel's point of view he's giving hell to his enemies, and his master is happy (the irony of the chapter title, "Hell"). Open: he fights both, or only the brother and not the sister.
 - Gravel becomes famous in the Town, and the Hunter makes money from him.
 - **Understanding humans:** in the ring, Gravel gains more understanding of the way humans think and starts to understand some words from context. His faith in their kindness and intelligence is under serious question.
 - **New owner (the Butcher):** later, through an uneven (rigged) gamble, Gravel changes owners. Told from Gravel's point of view: he can't follow the game, but he can sense what's going on (drink, shouting, the scent of cheating). The new owner, the Butcher, is significantly less kind than the Hunter. He and the Hunter do business: the Butcher buys meat from the Hunter. This is how Gravel lands in the cages with the Abbess, who gets him up to speed on what happened to the dogs.
@@ -172,6 +173,7 @@ Notes:
 - Ch. 14 is still fuzzy (shape), including the details of the quiet escape plan.
 - Exact timing of Saba's arrival in the pen (before Gravel unclips his leash, for now).
 - Where the reader learns why Gravel threw the fight with Sarge (withheld in Ch. 13).
+- The Doberman fights: both Buksi and Bramble, or only the brother and not the sister.
 - The Gravel vs. Abbess fight: whether it happens now that they share an owner; who wins; how it changes her.
 - The human name the Hunter gives Gravel (left open; unpronounceable for Gravel).
 - What Saba and Momma argue about at Momma's place.
