@@ -31,9 +31,9 @@ after: "Secret exposed in front of the Abbess; branded a traitor. The Temple is 
 
 ## Chapter 1: Gods
 
-Dogs are terrible at keeping secrets. We're good at barking, chasing, sniffing, growling and guarding. Lucky for me, my job was guarding: a whole Temple full of ancient artifacts, and one secret of my own that smelled faintly of fish.
+Dogs are terrible at keeping secrets. We're good at barking, chasing, sniffing, growling and guarding. Guarding was what I did best. Keeping secrets, not so much, which was a problem, because I had a big one.
 
-Things had been looking up for me recently. I'd just gotten the job as the Guardian of the Temple. Well... "night guard" was the official job title, but in my head I was the Guardian of the Temple.
+But things had been looking up for me recently. I had just been hired to guard the Temple and all its ancient artifacts. Well... "night guard" was the official job title, but in my head I was the Guardian of the Temple.
 
 The Last Guardian of the Temple, to be exact, but I'll get to that.
 
