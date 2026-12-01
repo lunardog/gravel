@@ -101,7 +101,7 @@ My heart went ba-thump, ba-thump.
 
 "He'll do. As long as he's not seen by anyone. I'm putting him on night guard duty."
 
-That's how I got the job. From then on, I checked in every night as the Dobermans checked out. I learned that their names were Buksi and Bramble and that they were brother and sister. They never talked to me, because why would they?
+That's how I got the job. From then on, I checked in every night as the Dobermans checked out. I learned that their names were Buksi and Bramble and that they were brother and sister.
 
 Most nights were rather repetitive and lonely. I patrolled the floors one by one, making sure there were no intruders. Just me and the Gods, in the quiet, dark Temple.
 
@@ -441,9 +441,9 @@ Ba-Thump!
 
 She raised her head and spoke loud enough for every dog on the square to hear. "A dog who catches vermin smells proud. This one is afraid. Not of the vermin. For the vermin."
 
-Nobody said a word.
+Silence fell.
 
-A drop hit the pavement between my paws. Then another one, on my ear. Drip. Drop. Drip-drop.
+Drip. Drop. Drip-drop.
 
 Then the sky split open, and the whole storm came down on us at once, so heavy that I could hardly see the Temple through it. It hissed on the burning roof and turned into steam. It soaked the books and the magazines and the papers the dogs had carried out of the fire, and I watched the pages go dark and soft and stick together. Now the Gods sent their rain. Now, when it was too late to save anything.
 
