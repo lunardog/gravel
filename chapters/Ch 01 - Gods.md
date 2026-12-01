@@ -419,13 +419,11 @@ I could have let them believe it. I swear, for one cowardly heartbeat, I thought
 
 Then a big Rottweiler stepped out of the crowd, showed his teeth and lunged at my sister.
 
-I didn't fight him. I'm not going to pretend I did. I threw myself down on top of Saba and covered her with my body. My ears went flat, my tail went between my hind legs, and I shook so hard my teeth rattled. And then I felt it. That hot flash, spreading from my tail to my head, coming out of my nostrils as musky, humid air. Just like in the Abbess's office.
+I didn't fight him. I'm not going to pretend I did. I threw myself down on top of Saba and covered her with my body. My ears went flat, my tail went between my hind legs, and I shook so hard my teeth rattled. And then I smelled it on my own breath. Not the hot, musky flash from the Abbess's office. Something sour and sharp. Fear.
 
 This time, I couldn't hold my breath.
 
 The Rottweiler stopped. The cheering stopped. The Abbess lowered her huge head until her nose was right in front of mine, and she sniffed. Long and slow.
-
-"I know that smell," she said quietly.
 
 Ba-Thump!
 
