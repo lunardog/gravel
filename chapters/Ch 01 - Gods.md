@@ -365,17 +365,19 @@ Then the flames crawled in from the edges, and the line was gone.
 
 "Are we sightseeing now?" hissed the bundle.
 
+I ran out through the far door and into the atrium, right into a mess of dogs. They were everywhere, under the burning tree, on the stairs, bumping into each other with their mouths full of books and barking at nobody in particular.
+
 "EVERYBODY OUT!" Sarge's voice shook the Temple harder than any thunder. "Drop it! Leave it! Out, now!"
 
-Somewhere in the smoke, the Abbess let out a howl of pure despair, louder than Sarge, louder than the thunder. Then she came crashing out between the shelves, knocking cadets out of her way, and trampled toward the door ahead of everybody.
+Somewhere in the smoke, the Abbess let out a howl of pure despair, louder than Sarge, louder than the thunder. Then she came crashing out of the library, knocking cadets out of her way, and trampled toward the main entrance ahead of everybody.
 
 My legs started running before my head had decided anything. That's what Sarge's voice does to a dog.
 
-Out through the far door, across the atrium, under the burning tree, toward the main entrance. Dogs were running past me with their tails low and their eyes watering, and by the time I got to the big doors, there was nobody behind us. Saba and I were the last ones out.
+Across the atrium, under the burning tree, toward the main entrance. Dogs were running past me with their tails low and their eyes watering, and by the time I got to the big doors, there was nobody behind us. Saba and I were the last ones out.
 
 Outside, the wind was still howling, but not a drop of rain had fallen. The storm had brought everything it had, the wind, the lightning, the thunder, everything except the one thing that could have helped. Behind me, flames were coming out through the dome now. I didn't turn around to look.
 
-The square in front of the Temple was full of dogs. Patrol dogs, Academy cadets, nuns and monks from the Temple, neighbors woken up by the alarm, all of them staring at the fire. Around them on the stones lay everything they had carried out: stacks of books and magazines, boxes, papers, a God's shoe. And then one of them turned around and stared at me.
+The square in front of the Temple was full of dogs. Patrol dogs, Academy cadets, nuns and monks from the Temple, neighbors woken up by the alarm, all of them staring at the fire. Around them on the cracked pavement lay everything they had carried out: stacks of books and magazines, boxes, papers, a God's shoe. And then one of them turned around and stared at me.
 
 "That's him!" she barked. "That's the night guard! He's the one who howled!"
 
@@ -387,25 +389,23 @@ Another dog turned around. And another one.
 
 "Well, he saved some of it..."
 
-"He was the last one out!"
-
 Somebody howled, and then everybody howled, and the howling wasn't an alarm anymore. It was for me. For me! Dogs who never even noticed me in the streets were wagging their tails at me. Cadets who used to laugh at my accent were bumping my shoulder with their noses. Even Sarge, standing by the steps with his fur gray with ash, looked at me and gave a tiny nod. That was the closest I had ever seen Sarge come to a smile.
 
-My tail did not do a silent wiggle. My tail did a full, loud wag that swept the ash off the stones, and nobody minded.
+My tail did not do a silent wiggle. My tail did a full, loud wag that swept the ash off the pavement, and nobody minded.
 
 Then the crowd went quiet and stepped aside, because the Abbess was coming.
 
-She had stopped wailing. Her long fur was gray with ash, and she walked slowly again, as if nothing in the world could hurry her, as if she hadn't just trampled half the cadets in the City. She stopped in front of me and looked down at me from all the way up there.
+She was her calm, majestic self again, walking slowly, as if nothing in the world could hurry her, as if she hadn't just trampled half the cadets in the City. Her long fur was gray with ash. She stopped in front of me and looked down at me from all the way up there.
 
-"So," she said. "Our little guardian. Can someone help him with that artifact and let our hero rest?"
+"So, our little guardian," she said softly. Then she barked over her shoulder, "Can someone take that artifact off him and let our hero rest?"
 
 Bramble, the Doberman sister from the Temple entrance, stepped out of the crowd. She had never said a word to me, and she didn't now. Before I could step back, she took the loose end of the fabric in her teeth and pulled.
 
 The fabric unrolled.
 
-And Saba rolled out of it, onto the stones, right at the Abbess's feet.
+And Saba rolled out of it, onto the cracked pavement, right at the Abbess's feet.
 
-For a moment, nobody made a sound. Only the wind and the crackling of the fire. Saba was frozen on all fours, her fur puffed up, her eyes perfectly round, exactly like on the dome. The dogs around us stared at her. She stared at the dogs.
+For a moment, nobody made a sound. Only the wind and the crackling of the fire. Saba was frozen on all fours, her fur puffed up, her eyes darting from dog to dog, and every dog's eyes fixed on her.
 
 Then the whispers started.
 
@@ -423,7 +423,7 @@ Then the whispers started.
 
 And the cheering started again, louder than before.
 
-I could have let them believe it. I swear, for one cowardly heartbeat, I thought about it. I could just stand there and be the hero who caught the cat who burned the Temple, and keep my tail up, and let them do whatever they wanted with her.
+I'm not proud of it, but for one cowardly heartbeat I wanted to let them believe it. I could just stand there and be the hero who caught the cat who burned the Temple, and keep my tail up, and let them do whatever they wanted with her.
 
 Then I looked down at Saba. She was shaking.
 
@@ -439,12 +439,12 @@ She raised her head and spoke loud enough for every dog on the square to hear. "
 
 Nobody said a word.
 
-A drop hit the stones between my paws. Then another one, on my ear. Drip. Drop. Drip-drop.
+A drop hit the pavement between my paws. Then another one, on my ear. Drip. Drop. Drip-drop.
 
 Then the sky split open, and the whole storm came down on us at once, so heavy that I could hardly see the Temple through it. It hissed on the burning roof and turned into steam. It soaked the books and the magazines and the papers the dogs had carried out of the fire, and I watched the pages go dark and soft and stick together. Now the Gods sent their rain. Now, when it was too late to save anything.
 
 Under me, Saba didn't move. Sarge stood by the steps, very still, with rain running off his scar. His tail didn't move. It never did.
 
-"Traitor," said the Abbess.
+"TrrrraaaiTORRRRRR!" roared the Abbess.
 
 The Gods had wanted me out of the Temple before morning. Now they had their wish. Behind me, their Temple was burning in the rain, and in front of me, in a circle that was getting smaller and smaller, every dog in the City was showing me their teeth.
