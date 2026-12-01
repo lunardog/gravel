@@ -68,6 +68,11 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 ## Religious gestures
 - **Standing on rear paws** before the Abbess: a religious gesture, supposed to prove the dog has the Gift. In reality it just takes practice.
 
+## Language
+- **Interzoa**: the author's worldbuilding name for the common language; not named on the page. To Gravel, only dogs and cats can really talk, and they speak with different dialects (canine and feline), so the language doesn't need a name.
+- How it works, its limits and its possibilities: open.
+- Related: wolves' scent, body language and howls (see Wolves); the pigs' strange dialect (see Beast, under Slurs).
+
 ## Slurs
 - **Vermin**: dogs' slur for cats (used by the Abbess, Ch. 1).
 - **Beast**: neutral when said of a beast species (like "bitch" for a female dog), a slur when said of a less gifted dog or cat. The Abbess uses it as a slur (Ch. 1: "he's no beast"). Gravel has to struggle with the word when he meets the pigs: his first idea is to hunt a piglet, taking it for a beast (neutral use), but he notices the piglets speak a strange dialect and some have thumbs, which confuses him immensely.
@@ -77,7 +82,6 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 - Avoid "collar" (= arrest) as slang: confusing for dogs.
 
 ## Other invented terms (as used in Chapter 1)
-- **Interzoa**: the common language; dogs and cats speak it with canine/feline dialects or accents.
 - **The Gods**: dogs' name for humans. Saba (and cats?) call them "humans".
 - **The Temple**: Temple Hills Shopping Mall.
 - **The Patrol**: city patrol dogs; has detective roles (Biscuit).
