@@ -31,7 +31,7 @@ after: "Secret exposed in front of the Abbess; branded a traitor. The Temple is 
 
 ## Chapter 1: Gods
 
-The Gods were furious and wanted me out of the Temple before morning. They frantically rattled the broken panes of glass with gusts of cold, sharp wind, raising dust devils from the ancient artifacts. I wondered if I was about to become the first case of a dog to have died by having his snout smashed on a marble floor in a sneezing accident.
+The Gods were furious and wanted me out of the Temple before morning. They frantically rattled the broken panes of glass with gusts of cold, sharp wind, raising dust devils from the ancient artifacts. I wondered if I was about to become the first dog ever to die by smashing his snout on a marble floor in a sneezing accident.
 
 That would have been pretty mangy, since things had been looking up for me recently. I'd just gotten the job as the Guardian of the Temple. Well... "night guard" was the official job title, but in my head I was the Guardian of the Temple.
 
@@ -41,7 +41,7 @@ Nothing could make me more proud. I had wanted to serve the Gods since I was a p
 
 But the Gods clearly didn't like me guarding their Temple.
 
-The Temple was something you'd have to see to believe. If you can imagine a giant building, not a tall one, like the Towers, but wide. So vast that you couldn't see both ends of it even if you looked at it from very far. Its front was a massive facade that glistened yellow and blue in the sunshine. It was covered with murals depicting the faces and bodies of the Gods dressed in their gorgeous fabrics and shiny accessories. Even though the murals had mostly faded, it was clear that they loved shiny things.
+The Temple was something you'd have to see to believe. Imagine a giant building, not a tall one like the Towers, but wide. So vast that you couldn't see both ends of it even if you looked at it from very far. Its front was a massive facade that glistened yellow and blue in the sunshine. It was covered with murals depicting the faces and bodies of the Gods dressed in their gorgeous fabrics and shiny accessories. Even though the murals had mostly faded, it was clear that they loved shiny things.
 
 The entrance was flanked by a pair of Dobermans, one on each side. The first time I came to the Temple, I felt like I needed their permission to enter. I glanced from left to right, from one to the other. They bowed when I approached. I bowed to them.
 
@@ -49,7 +49,7 @@ The entrance was flanked by a pair of Dobermans, one on each side. The first tim
 
 Awkward! They were bowing to Sarge, not me. My tail instantly curled itself under me, but the Dobermans didn't think much of my embarrassment. They were way beyond such small stuff and so was Sarge.
 
-Sarge was the coolest dog I had ever met, so majestic and powerful. A large black and brown German Shepherd with a magnificent tail that never wiggled. His jaw and chest were wide and his muscular front paws could hold any dog to the ground. His pointy ears always seemed to be scanning the perimeter. He had a scar on his left eye, supposedly from a fight with a cat, although nobody knew for sure. Personally, I thought it was unlikely that a cat would get close enough to damage his eye. I've seen both cats and dogs cower and run from his thunderous bark.
+Sarge was the coolest dog I had ever met, so majestic and powerful. A large black and brown German Shepherd with a magnificent tail that never wiggled. His jaw and chest were wide and his muscular front paws could hold any dog to the ground. His pointy ears always seemed to be scanning the perimeter. He had a scar on his left eye, supposedly from a fight with a cat, although nobody knew for sure. Personally, I thought it was unlikely that a cat would get close enough to damage his eye. I had seen both cats and dogs cower and run from his thunderous bark.
 
 The inside of the Temple was like a beehive, full of scents, sounds and colors. The first thing you'd see when you entered was an expansive atrium under a glass dome ceiling. In the middle of the atrium, there was an old, twisted tree, its branches wrapped around the staircases, which connected the mezzanines of the upper floors. The nuns and the monks climbed up and down the stairs, delivering donations, guiding worshippers and maintaining the exhibits of the ancient Gods. The library, where the Abbess held her office, was in the south wing.
 
@@ -91,7 +91,7 @@ Her eyes locked on me, as if she was trying to read my entire life story directl
 
 "Shame," she said. "I hope they weren't killed by cats or something."
 
-A hot flash spread from my tail to my head and came out of my nostrils as musky, humid air. I quickly held my breath to hide it from the Abbess's all-sniffing nose.
+A hot flash spread from my tail to my head and came out of my nostrils as musky, humid air. I quickly held my breath to hide it from the Abbess's all-sniffing nose. Her nostrils twitched, just once.
 
 "There, there, pup... We all hate those vermin."
 
@@ -101,7 +101,7 @@ My heart went ba-thump, ba-thump.
 
 "He'll do. As long as he's not seen by anyone. I'm putting him on night guard duty."
 
-That's how I got the job. Since then, I checked in every night, as the Dobermans checked out. I learned that their names were Buksi and Bramble and that they were brother and sister. They never talked to me, because why would they?
+That's how I got the job. From then on, I checked in every night as the Dobermans checked out. I learned that their names were Buksi and Bramble and that they were brother and sister. They never talked to me, because why would they?
 
 Most nights were rather repetitive and lonely. I patrolled the floors one by one, making sure there were no intruders. Just me and the Gods, in the quiet, dark Temple.
 
@@ -115,7 +115,7 @@ Were they cursing me because I wasn't, as the Abbess put it, pure blooded?
 
 Was it because I was scared to the tips of my claws of anything that might jump out at me at night? Not much of a guard, was I?
 
-I wasn't powerful like Sarge or massive like the Abbess, or cunning like Biscuit, the sausage-dog from the Academy. I was just a medium size mix-breed pooch with floppy ears and awkwardly curling fur, apparent allergy to dust, and...
+I wasn't powerful like Sarge or massive like the Abbess, or cunning like Biscuit, the sausage-dog from the Academy, whose nose I had been avoiding for years. I was just a medium size mix-breed pooch with floppy ears and awkwardly curling fur, apparent allergy to dust, and...
 
 Oh no. Did they... know?
 
