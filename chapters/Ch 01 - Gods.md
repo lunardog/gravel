@@ -39,7 +39,7 @@ The Last Guardian of the Temple, to be exact, but I'll get to that.
 
 Nothing could make me more proud. I had wanted to serve the Gods since I was a pup, even before I joined the Academy. I saw the wonders of their creation, things I could never wrap my head around. It was clear to me that they were all-powerful and kind. I saw the faces of Gods in the murals around the city and I felt overwhelming awe, admiration and desire to obey them.
 
-The Temple was something you'd have to see to believe. Imagine a giant building, not a tall one like the Towers, but wide. So vast that you couldn't see both ends of it even if you looked at it from very far. Its front was a massive facade that glistened yellow and blue in the sunshine. It was covered with murals depicting the faces and bodies of the Gods dressed in their gorgeous fabrics and shiny accessories. Even though the murals had mostly faded, it was clear that they loved shiny things.
+The Temple was hard to believe even when I was looking right at it. It wasn't tall, but it was wide, so wide that I couldn't see both ends of it, even from across the square. Its front was a massive facade that glistened yellow and blue in the sunshine. It was covered with murals depicting the faces and bodies of the Gods dressed in their gorgeous fabrics and shiny accessories. Even though the murals had mostly faded, it was clear that they loved shiny things.
 
 The entrance was flanked by a pair of Dobermans, one on each side. The first time I came to the Temple, I felt like I needed their permission to enter. I glanced from left to right, from one to the other. They bowed when I approached. I bowed to them.
 
