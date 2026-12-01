@@ -39,7 +39,7 @@ The Last Guardian of the Temple, to be exact, but I'll get to that.
 
 Nothing could make me more proud. I had wanted to serve the Gods since I was a pup, even before I joined the Academy. I saw the wonders of their creation, things I could never wrap my head around. It was clear to me that they were all-powerful and kind. I saw the faces of Gods in the murals around the city and I felt overwhelming awe, admiration and desire to obey them.
 
-The Temple was hard to believe even when I was looking right at it. It wasn't tall, but it was wide, so wide that I couldn't see both ends of it, even from across the parking lot. Its front was a massive facade that glistened yellow and blue in the sunshine. It was covered with murals depicting the faces and bodies of the Gods dressed in their gorgeous fabrics and shiny accessories. Even though the murals had mostly faded, it was clear that they loved shiny things.
+The Temple was hard to believe even when I was looking right at it. It wasn't tall, but it was wide, so wide that I couldn't see both ends of it, even from across the forecourt. Its front was a massive facade that glistened yellow and blue in the sunshine. It was covered with murals depicting the faces and bodies of the Gods dressed in their gorgeous fabrics and shiny accessories. Even though the murals had mostly faded, it was clear that they loved shiny things.
 
 The entrance was flanked by a pair of Dobermans, one on each side. The first time I came to the Temple, I felt like I needed their permission to enter. I glanced from left to right, from one to the other. They bowed when I approached. I bowed to them.
 
@@ -381,7 +381,7 @@ Across the atrium, under the burning tree, toward the main entrance. Dogs were r
 
 Outside, the wind was still howling, but not a drop of rain had fallen. The storm had brought everything it had, the wind, the lightning, the thunder, everything except the one thing that could have helped. Behind me, flames were coming out through the dome now. I didn't turn around to look.
 
-The giant parking lot in front of the Temple was full of dogs, crowded between the abandoned cars and the weeds growing through the cracked concrete. Patrol dogs, Academy cadets, nuns and monks from the Temple, neighbors woken up by the alarm, all of them staring at the fire. Around them on the concrete lay everything they had carried out: stacks of books and magazines, boxes, papers, a God's shoe. And then one of them turned around and stared at me.
+The Temple's forecourt was full of dogs, crowded between the rusty old cars and the weeds growing through the cracked concrete. Patrol dogs, Academy cadets, nuns and monks from the Temple, neighbors woken up by the alarm, all of them staring at the fire. Around them on the concrete lay everything they had carried out: stacks of books and magazines, boxes, papers, a God's shoe. And then one of them turned around and stared at me.
 
 "That's him!" she barked. "That's the night guard! He's the one who howled!"
 
@@ -443,7 +443,7 @@ The cheering stopped. The Abbess lowered her huge head until her nose was right 
 
 Ba-Thump!
 
-She raised her head and spoke loud enough for every dog in the parking lot to hear. "A dog who catches vermin smells proud. This one is afraid. Not of the vermin. For the vermin."
+She raised her head and spoke loud enough for every dog in the forecourt to hear. "A dog who catches vermin smells proud. This one is afraid. Not of the vermin. For the vermin."
 
 Silence fell.
 

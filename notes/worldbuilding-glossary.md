@@ -83,7 +83,8 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 
 ## Other invented terms (as used in Chapter 1)
 - **The Gods**: dogs' name for humans. Saba (and cats?) call them "humans".
-- **The Temple**: Temple Hills Shopping Mall. The main entrance opens onto a giant parking lot full of abandoned cars, with plants growing through the cracked concrete (no square in front of it).
+- **The Temple**: Temple Hills Shopping Mall. The main entrance opens onto a giant parking lot full of old cars, with plants growing through the cracked concrete (no square in front of it). Gravel calls it the **forecourt**: he doesn't know it's a parking lot, and the reader doesn't know yet that the Temple was a mall.
+- **Cars**: to Gravel, rusty objects that never move; good as a rain shelter or a makeshift place to sleep.
 - **The Patrol**: city patrol dogs; has detective roles (Biscuit).
 
 ## Open ideas (not decided)
