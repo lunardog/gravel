@@ -427,6 +427,8 @@ The Rottweiler stopped. The cheering stopped. The Abbess lowered her huge head u
 
 "I know that smell," she said quietly. "Fear. You gave it off in my office, pup, when I talked about cats."
 
+Ba-Thump!
+
 She raised her head and spoke loud enough for every dog on the square to hear. "A dog who catches vermin smells proud. This one is afraid. Not of the vermin. For the vermin."
 
 That was when the rain came.
