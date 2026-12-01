@@ -203,7 +203,7 @@ What was Saba doing in the Temple?
 
 "You're such a dog, Gravel," she meowed mockingly. "Loyal and stupid. Doing what you're told for some scraps of someone's dinner. You didn't use to be like that. I mean, I didn't recognize you at first. Since when do you speak with a canine accent?"
 
-Since I left home and had to cover my cat scent, that's since when. Since any hint of feline dialect got me bullied in the streets. It took me months of mumbling to myself to get comfortable enough with canine dialect to raise my voice, but by then the consensus at the Academy was that I was low in the animal hierarchy and could barely speak.
+Since I left home and had to cover my cat scent, that's since when. Since any hint of feline dialect got me bullied in the streets. It took me months of mumbling to myself to get comfortable enough with canine dialect to raise my voice, but by then the consensus at the Academy was that I was low in the animal hierarchy and could barely speak properly.
 
 "I am a dog!" I barked back. "What about you? Since when do you desecrate temples? What did the Gods do to you anyway?"
 
@@ -261,7 +261,7 @@ I ran to Saba.
 
 "Do you have a better one?"
 
-She looked at the burning tree. She looked at the other trees, much too far away. She looked down at the street, where the barking was getting louder. Then she looked at me, and for a second she was the little kitten who once got stuck on top Momma's place with me, waiting for somebody to come and tell her what to do.
+She looked at the burning tree. She looked at the other trees, much too far away. She looked down at the street, where the barking was getting louder. Then she looked at me, and for a second she was the little kitten who once got stuck on top of Momma's place with me, waiting for somebody to come and tell her what to do.
 
 Then it was gone.
 
@@ -343,7 +343,7 @@ Sarge saw me and put the magazines down.
 
 "Mmf mm mmf," I reported.
 
-"Speak up, Cadet?"
+"Speak up, cadet!"
 
 I couldn't put the bundle down. Not here. I nodded toward the stairs, then at the bundle, then at the stairs again, hoping it meant something like "I'm saving this precious artifact, sir."
 
