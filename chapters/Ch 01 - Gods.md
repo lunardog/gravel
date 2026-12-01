@@ -399,7 +399,11 @@ She was her calm, majestic self again, walking slowly, as if nothing in the worl
 
 "So, our little guardian," she said softly. Then she barked over her shoulder, "Can someone take that artifact off him and let our hero rest?"
 
-Bramble, the Doberman sister from the Temple entrance, stepped out of the crowd. She had never said a word to me, and she didn't now. Before I could step back, she took the loose end of the fabric in her teeth and pulled.
+"Gravel!" someone called from the crowd. "It's Gravel, isn't it?"
+
+It was Bramble, the Doberman sister from the Temple entrance. Every night she had checked out as I checked in, and she had never said a word to me. She knew my name. She actually knew my name.
+
+I was so busy being amazed that I didn't step back when she walked up to me, took the loose end of the fabric in her teeth and pulled.
 
 The fabric unrolled.
 
