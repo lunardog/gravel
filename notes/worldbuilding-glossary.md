@@ -4,7 +4,7 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 
 ## Geography
 - **The City**: where dogs and cats live; the Temple is here. Surrounded by forests and mountains, and reachable only by bridge or tunnel. Once those collapsed (maybe on purpose), it was sealed: no railway or road leads out. (Whether the City is on the coast: open.)
-- **The Towers / Cat Towers**: the same place. The skyscraper district of the City, where cats live. Gravel calls it "the Towers" in Ch. 1; "Cat Towers" also works.
+- **The Towers / Cat Towers**: the same place. The skyscraper district of the City, where cats live. Also called the business district (same place). Gravel calls it "the Towers" in Ch. 1; "Cat Towers" also works.
 - **Neutral zones**: before the war, parts of the City where cats and dogs lived side by side (e.g. where Momma lived and Gravel grew up). Use "neutral zone" (not "mixed zone").
 - **The dog zone**: the rest of the City, ruled by dogs and the Patrol.
 - **The underground train tunnels**: run under the City to the outskirts; Gravel's way out of the City, following the railway. Beyond the outskirts, the line ends at a collapsed tunnel (end of Ch. 4).
