@@ -83,7 +83,7 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 
 ## Other invented terms (as used in Chapter 1)
 - **The Gods**: dogs' name for humans. Saba (and cats?) call them "humans".
-- **The Temple**: Temple Hills Shopping Mall.
+- **The Temple**: Temple Hills Shopping Mall. The main entrance opens onto a giant parking lot full of abandoned cars, with plants growing through the cracked concrete (no square in front of it).
 - **The Patrol**: city patrol dogs; has detective roles (Biscuit).
 
 ## Open ideas (not decided)
