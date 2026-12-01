@@ -31,15 +31,11 @@ after: "Secret exposed in front of the Abbess; branded a traitor. The Temple is 
 
 ## Chapter 1: Gods
 
-The Gods were furious and wanted me out of the Temple before morning. They frantically rattled the broken panes of glass with gusts of cold, sharp wind, raising dust devils from the ancient artifacts. I wondered if I was about to become the first dog ever to die by smashing his snout on a marble floor in a sneezing accident.
-
-That would have been pretty mangy, since things had been looking up for me recently. I'd just gotten the job as the Guardian of the Temple. Well... "night guard" was the official job title, but in my head I was the Guardian of the Temple.
+Things had been looking up for me recently. I'd just gotten the job as the Guardian of the Temple. Well... "night guard" was the official job title, but in my head I was the Guardian of the Temple.
 
 The Last Guardian of the Temple, to be exact, but I'll get to that.
 
 Nothing could make me more proud. I had wanted to serve the Gods since I was a pup, even before I joined the Academy. I saw the wonders of their creation, things I could never wrap my head around. It was clear to me that they were all-powerful and kind. I saw the faces of Gods in the murals around the city and I felt overwhelming awe, admiration and desire to obey them.
-
-But the Gods clearly didn't like me guarding their Temple.
 
 The Temple was something you'd have to see to believe. Imagine a giant building, not a tall one like the Towers, but wide. So vast that you couldn't see both ends of it even if you looked at it from very far. Its front was a massive facade that glistened yellow and blue in the sunshine. It was covered with murals depicting the faces and bodies of the Gods dressed in their gorgeous fabrics and shiny accessories. Even though the murals had mostly faded, it was clear that they loved shiny things.
 
@@ -109,7 +105,13 @@ The Abbess explained to me that the Gods originally used the Temple as a place o
 
 The Gods were unlike any animal. Slender and tall and effortlessly able to stand on their hind paws. They had no fur, except for areas of their heads. Unlike the murals, the faces of the statues were usually blank and featureless, but very, very beautiful. Their snouts were short, like those of the cats and they had long front paws which hung from their protruding shoulders. Their smooth claws with long, prehensile thumbs filled me with envy, if it makes any sense to envy Gods.
 
-This one night something was different though. It was around midnight, I was on the third floor, about halfway through my shift. The full Moon faintly lit the mezzanines through the glass dome ceiling. Clouds, rushed by the angry wind, cast shadows that made the ancient statues come to life. Their shirts and dresses fluttered in the gusts, as if they were shaking their paws in anger. Their normally distant and expressionless faces were now twisted into cruel, mocking grins as they whispered curses in the ancient tongue.
+This one night something was different though. It was around midnight, I was on the third floor, about halfway through my shift.
+
+The Gods were furious and wanted me out of the Temple before morning. They frantically rattled the broken panes of the glass dome with gusts of cold, sharp wind, raising dust devils from the ancient artifacts. I wondered if I was about to become the first dog ever to die by smashing his snout on a marble floor in a sneezing accident. That would have been pretty mangy, just when things were looking up for me.
+
+The Gods clearly didn't like me guarding their Temple.
+
+The full Moon faintly lit the mezzanines through the dome. Clouds, rushed by the angry wind, cast shadows that made the ancient statues come to life. Their shirts and dresses fluttered in the gusts, as if they were shaking their paws in anger. Their normally distant and expressionless faces were now twisted into cruel, mocking grins as they whispered curses in the ancient tongue.
 
 Were they cursing me because I wasn't, as the Abbess put it, pure blooded?
 
