@@ -10,7 +10,7 @@ exposition:
   - "At Momma's minibus, Saba gets scolded for hanging out with riffraff; Momma and Saba both scold Gravel for his incessant squeaking with his old toy, a rubber pig (setup for the real pigs)"
 rising_action:
   - "By morning the Temple is in ruins"
-  - "The squeaking makes Biscuit's job easy: he tracks them to Momma's place"
+  - "Biscuit tracks them by scent to Momma's place; once he's in earshot, the squeaking makes his job easy"
   - "Sarge arrives and orders Gravel to come out; Gravel finds the order hard to resist and gets up to go; Saba and Momma both facepalm"
 resolution:
   - "Hamachi and Kanpachi jump off the minibus roof onto Sarge, one on his scarred eye, one on his tail end, while Uni distracts Biscuit"
