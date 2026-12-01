@@ -31,7 +31,7 @@ after: "Secret exposed in front of the Abbess; branded a traitor. The Temple is 
 
 ## Chapter 1: Gods
 
-Dogs are terrible at keeping secrets. We're good at barking, chasing, sniffing, growling and guarding. Guarding isn't the same as keeping a secret, though. How do you keep a giant Temple full of ancient artifacts secret? Guarding is more about keeping uninvited visitors out and the ancient artifacts in.
+Dogs are terrible at keeping secrets. We're good at barking, chasing, sniffing, growling and guarding. Guarding isn't the same as keeping a secret, though. How can you keep a giant Temple full of ancient artifacts secret? Guarding is more about keeping uninvited visitors out and the ancient artifacts in.
 
 Things had been looking up for me recently. I had just been hired to guard the Temple. Well... "night guard" was the official job title, but in my head I was the Guardian of the Temple.
 
