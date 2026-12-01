@@ -425,7 +425,7 @@ This time, I couldn't hold my breath.
 
 The Rottweiler stopped. The cheering stopped. The Abbess lowered her huge head until her nose was right in front of mine, and she sniffed. Long and slow.
 
-"I know that smell," she said quietly. "Fear. You gave it off in my office, pup, when I talked about cats."
+"I know that smell," she said quietly.
 
 Ba-Thump!
 
