@@ -145,7 +145,7 @@ As thunder rumbled, I quickly climbed the collapsed shelf and jumped into the ho
 
 I found myself in a narrow tunnel, absolutely dark. It creaked and clattered as I squeezed through, following the fresh scent of cats.
 
-As a kid, I wasn't good at hide and seek. Not at first. As the biggest, heaviest and by far the clumsiest of my adopted siblings, I could never hide well enough. They, on the other paw, would climb up places which wouldn't hold me, squeeze into holes too narrow for my butt to fit through, jump higher than I ever could. Hide and seek games often ended with me sulking in the corner, abandoned and alone. They would then jump out and surprise me. It took me months, but I learned to climb, jump and crawl, and, most importantly, I figured out their typical hiding spots and learned to stealthily check these first.
+As a kid, I wasn't good at hide and seek. Not at first. As the biggest, heaviest and by far the clumsiest of my siblings, I could never hide well enough. They, on the other paw, would climb up places which wouldn't hold me, squeeze into holes too narrow for my butt to fit through, jump higher than I ever could. Hide and seek games often ended with me sulking in the corner, abandoned and alone. They would then jump out and surprise me. It took me months, but I learned to climb, jump and crawl, and, most importantly, I figured out their typical hiding spots and learned to stealthily check these first.
 
 The tunnel ebbed and flowed and the gusts of wind intensified, carrying the scent of the perps. But then I hit a wall. I sniffed it. A gust of wind came from above. Climbing time.
 
@@ -203,13 +203,13 @@ What was Saba doing in the Temple?
 
 "You're such a dog, Gravel," she meowed mockingly. "Loyal and stupid. Doing what you're told for some scraps of someone's dinner. You didn't use to be like that. I mean, I didn't recognize you at first. Since when do you speak with a canine accent?"
 
-Since I left home and had to cover my cat scent, that's since when. Since any hint of feline dialect got me bullied in the streets. It took me months of mumbling to myself to get comfortable enough with canine dialect to raise my voice, but by then the consensus at the Academy was that I was low in the animal hierarchy and could barely speak Interzoa.
+Since I left home and had to cover my cat scent, that's since when. Since any hint of feline dialect got me bullied in the streets. It took me months of mumbling to myself to get comfortable enough with canine dialect to raise my voice, but by then the consensus at the Academy was that I was low in the animal hierarchy and could barely speak.
 
 "I am a dog!" I barked back. "What about you? Since when do you desecrate temples? What did the Gods do to you anyway?"
 
 The air of Saba's breath turned from rebellious disregard to outrage.
 
-"Don't talk to me about Gods, Gravel. There are no Gods. Call them for what they were: humans. Just some species that went extinct and left a bunch of rusting, molding, crumbling garbage and you're protecting it like a total idiot. What's more important to you — your family, or that ancient superstition?"
+"Don't talk to me about Gods, Gravel. There are no Gods. Call them for what they were: humans. Just some species that went extinct and left a bunch of rusting, molding, crumbling garbage and you're protecting it like a total idiot. What's more important to you - your family, or that ancient superstition?"
 
 I froze at the disrespectful word for Gods from Saba's mouth. Momma, being a cat, didn't raise us in canine culture and we had never discussed religion at home. But even before I left home, I felt awe when looking at the faces of the Gods, in the images they left of themselves. And when I thought that they went away, I felt that emptiness inside me, kind of like missing Momma, but wider and deeper, as if it was pulling at the roots of my being.
 
@@ -261,7 +261,7 @@ I ran to Saba.
 
 "Do you have a better one?"
 
-She looked at the burning tree. She looked at the other trees, much too far away. She looked down at the street, where the barking was getting louder. Then she looked at me, and for a second she was the little kitten who once got stuck under Momma's porch with me, waiting for somebody to come and tell her what to do.
+She looked at the burning tree. She looked at the other trees, much too far away. She looked down at the street, where the barking was getting louder. Then she looked at me, and for a second she was the little kitten who once got stuck on top Momma's place with me, waiting for somebody to come and tell her what to do.
 
 Then it was gone.
 
@@ -301,7 +301,7 @@ I looked around the hallway for an idea. And there, right in front of the toy sh
 
 She was one of my favorites, actually. Tall and slender, with a blank, beautiful face, and dressed in a long brown coat that reached almost to her feet. I used to stop in front of her on my rounds and wonder where a God might have been going in a coat like that. Somewhere cold, I always figured. Somewhere far away.
 
-"I'm sorry," I whispered to her, and I stood up on my rear paws.
+"Forgive me," I whispered to her, and I stood up on my rear paws.
 
 I'd like to say I took the coat off the God with respect and dignity. I didn't. The buttons were tiny, and even with my excellent thumbs, it took me forever. When I finally tugged the coat off her shoulders, her whole right arm came off with it and fell on the floor with a loud clonk.
 
@@ -325,7 +325,7 @@ I didn't have time to argue about the difference, so I spread the coat on the fl
 
 A burning piece of a staircase crashed into the atrium behind us. Sparks flew past the toy shop door.
 
-Saba got in.
+Saba crawled inside the coat.
 
 I rolled her up, tight, the way Momma used to roll us up in an old blanket when we were sick, and I grabbed the collar of the coat in my teeth. She was heavier than she looked. Most of it was probably attitude.
 
@@ -343,7 +343,7 @@ Sarge saw me and put the magazines down.
 
 "Mmf mm mmf," I reported.
 
-"What?"
+"Speak up, Cadet?"
 
 I couldn't put the bundle down. Not here. I nodded toward the stairs, then at the bundle, then at the stairs again, hoping it meant something like "I'm saving this precious artifact, sir."
 
