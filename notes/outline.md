@@ -35,7 +35,7 @@ Notes:
 - Ch. 10 "Heaven" and Ch. 11 "Hell" pair up, back to back: the humans' home feels like heaven to Gravel, the humans' ring like hell.
 - Two BANGs: the Hunter's rifle shot that saves Gravel at the midpoint (Ch. 9) and the gunshot that kills Biscuit (Ch. 12). The same sound, first salvation, then the end of his naivety.
 - Two fires: in Ch. 1 the Abbess spreads the fire to the library to protect her faith from the truth; in Ch. 16 she starts a fire in rebellion against the same Gods. Bookends her arc (the reader can connect them after her confession in Ch. 12).
-- Gravel and Saba squabble all through Ch. 1, then start Ch. 2 by cooperating ("Over-Under"). This mirrors the ending chapters, where they work together again.
+- Gravel and Saba carry an unspoken grudge through Ch. 1: they squabble to avoid the topic, and almost reach it on the roof (the author may rewrite that dialogue once their thread is resolved). Ch. 2 opens with them cooperating ("Over-Under", a childhood game) despite the grudge. Mirrors the ending chapters.
 - The wolves protect Gravel from the dogs at the stand-off (Ch. 7) and protect the dogs from the humans at the escape (Ch. 16).
 - Gravel cost the Butcher his dog (and likely money) in the first ring fight; possibly part of why he rigs the gamble (optional).
 - Off-page events Gravel can't witness (Biscuit's trip back to the City, the Abbess setting out, Agadir's spying, the dogs' arrival in the Town, the cold war in the City) are learned later (the Abbess in Ch. 12, the cats in Ch. 14) or never. Biscuit's visit to the pigs is on-page: Gravel overhears it (Ch. 5).
