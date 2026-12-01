@@ -14,12 +14,10 @@ rising_action:
   - "Sarge arrives and orders Gravel to come out; Gravel finds the order hard to resist and gets up to go; Saba and Momma both facepalm"
 resolution:
   - "Hamachi and Kanpachi jump off the minibus roof onto Sarge, one on his scarred eye, one on his tail end, while Uni distracts Biscuit"
-  - "Agadir cracks open the makeshift window in the back of the minibus (a picnic sheet put up for insulation) and calls the three to quietly sneak out"
+  - "Agadir cracks open the makeshift window in the back of the minibus (a picnic sheet put up for insulation) and calls the three (Gravel, Saba and Momma) to quietly sneak out"
   - "They weave between cars, split up, and meet in cat territory, the business district (the run to the Towers, the only chapter where they appear)"
 setup:
   - "The war between Cats and Dogs begins"
-open:
-  - "Who 'the three' are"
 before: "Surrounded by dogs at the Temple, exposed as a traitor."
 after: "The Temple is gone; the Cat–Dog war has started because of him; he's in the Towers, the one the Dogs want."
 ---
