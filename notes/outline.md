@@ -209,7 +209,7 @@ Status: draft written up to Saba leaving the roof; expansion planned.
 - **Chapter ends (cliffhanger):** Gravel and Saba surrounded by dogs who suddenly realize Gravel is a traitor.
 - By morning the Temple is in ruins (Ch. 2+). This is why Gravel is "the Last Guardian of the Temple".
 - Secret (revealed late): the Abbess herself spread the fire to the library (south wing) that night, to destroy the old writings.
-- **The railway map:** during the fire, Gravel sees an old railway map among the library's writings. It burns. He remembers it only roughly: the business district, Temple Station, a line from there with many names on it, and one name he doesn't recognize: a place outside the City that humans named. That place is the Town (its name stays unclear). (To be added to the Ch. 1 draft.)
+- **The railway map:** during the fire, Gravel sees an old railway map among the library's writings. It burns. He remembers it only roughly: the business district, Temple Station, a line from there with many names on it, and one name he doesn't recognize: a place outside the City that humans named. That place is the Town (its name stays unclear). (Now in the Ch. 1 draft: the line runs from the Towers, through the Temple and the Suburbs, and out of the City.)
 
 ## Open questions (may stay open in the book)
 The story is told from Gravel's point of view, and his mind is not always sane. Some of these may never be answered on the page; that's allowed.

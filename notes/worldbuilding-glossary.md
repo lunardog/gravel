@@ -8,7 +8,7 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 - **Neutral zones**: before the war, parts of the City where cats and dogs lived side by side (e.g. where Momma lived and Gravel grew up). Use "neutral zone" (not "mixed zone").
 - **The dog zone**: the rest of the City, ruled by dogs and the Patrol.
 - **The underground train tunnels**: run under the City to the outskirts; Gravel's way out of the City, following the railway. Beyond the outskirts, the line ends at a collapsed tunnel (end of Ch. 4).
-- **Temple Station**: the station by the Temple, in the business district; on the railway map Gravel sees in Ch. 1.
+- **Temple Station**: the station by the Temple, close to the suburbs (not in the business district); on the railway map Gravel sees in Ch. 1.
 - **City limits**: marked by "DO NOT ENTER" signs facing outward, with biohazard pictograms (left over from the virus).
 - **The Forest and the Mountains**: outside the City.
 - **The Human town**: a post-apocalyptic town where humans survive, beyond the mountains: a smaller settlement over the range from the City. Its name is on the railway map but stays unclear (Gravel can't read). The Hunter lives on its outskirts.
@@ -83,7 +83,7 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 
 ## Other invented terms (as used in Chapter 1)
 - **The Gods**: dogs' name for humans. Saba (and cats?) call them "humans".
-- **The Temple**: Temple Hills Shopping Mall. The main entrance opens onto a giant parking lot full of old cars, with plants growing through the cracked concrete (no square in front of it). Gravel calls it the **forecourt**: he doesn't know it's a parking lot, and the reader doesn't know yet that the Temple was a mall.
+- **The Temple**: Temple Hills Shopping Mall. The main entrance opens onto a giant parking lot full of old cars, with plants growing through the cracked concrete (no square in front of it). The Temple is close to the suburbs: one of those giant malls that take up a lot of land, mostly for the parking lot. Gravel calls the parking lot the **forecourt**: he doesn't know it's a parking lot, and the reader doesn't know yet that the Temple was a mall.
 - **Cars**: to Gravel, rusty objects that never move; good as a rain shelter or a makeshift place to sleep. Gravel likes sleeping in them: he grew up in Momma's minibus.
 - **The Patrol**: city patrol dogs; has detective roles (Biscuit).
 
