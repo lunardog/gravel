@@ -14,14 +14,14 @@ rising_action:
   - "(written) Lightning strikes the tree; the Temple catches fire; Saba's escape route is cut off (Agadir and the other cats have already escaped)"
   - "(written) Patrol dogs raise a fire alarm; Sarge comes to the scene"
   - "(written) Gravel and Saba go back through the air vent to the toy shop; Saba climbs down by herself"
-  - "(written) Gravel wraps Saba in a coat off a mannequin and carries the bundle in his teeth to the main entrance"
+  - "(written) Gravel wraps Saba in a long piece of fabric off a mannequin and carries the bundle in his teeth to the main entrance"
   - "(written) He passes Sarge and Biscuit running in and out with artifacts"
   - "(written) Gravel sees an old railway map among the library's writings (Temple Station, a line with many names, one place outside the City he doesn't recognize: the Town); it burns"
 resolution:
   - "(written) Dogs ordered to evacuate; Gravel and Saba are the last ones out; the Temple is heavily burned (the rain comes too late: it starts only as Gravel is exposed, and ruins many of the saved artifacts)"
   - "(written) Dogs cheer Gravel as the one whose howling alerted them"
 setup:
-  - "(written) Bramble pulls the coat; Saba rolls out; Gravel covers Saba with his body, tail between his legs; the fear in his breath betrays him in front of the Abbess"
+  - "(written) Bramble pulls the fabric; Saba rolls out; Gravel covers Saba with his body, tail between his legs; the fear in his breath betrays him in front of the Abbess"
   - "(written) Cliffhanger: Gravel and Saba surrounded by dogs who realize Gravel is a traitor"
   - "Off-page secret: the Abbess spreads the fire to the library (south wing)"
 before: "Newly hired night guard, devout, sees humans as the Gods (all-powerful and kind). His cat family is a secret."
@@ -305,11 +305,11 @@ I turned to Saba. "There are dogs everywhere down there."
 
 Saba's ears went flat. She didn't say anything, which, for Saba, said a lot.
 
-I looked around the hallway for an idea. Right in front of the toy shop stood a statue of a God, a lady in a long brown coat.
+I looked around the hallway for an idea. Right in front of the toy shop stood a statue of a God, a lady, with a long piece of soft fabric wound around and around her. I had always thought she was the most beautiful of them all. Two perfectly round balls on her chest, rounder than any ball I had ever chased. A belly so thin that every time I passed her, I wanted to bring her a bone. And below it, big, solid hips, the kind that could pull a sled all day. The Gods sure knew how to make a body.
 
 "Forgive me," I whispered to her, and I stood up on my rear paws.
 
-I'd like to say I took the coat off the God with respect and dignity. I didn't. The buttons were tiny, and even with my excellent thumbs, it took me forever. When I finally tugged the coat off her shoulders, her whole right arm came off with it and fell on the floor with a loud clonk.
+I'd like to say I unwrapped the God with respect and dignity. I didn't. The fabric was pinned in a dozen places, and even with my excellent thumbs, it took me forever. When I finally tugged the last of it off her shoulders, her whole right arm came off with it and fell on the floor with a loud clonk.
 
 I stared at the arm. The arm stared back at me. Well, it didn't, it was an arm, but you know what I mean.
 
@@ -319,7 +319,7 @@ I stared at the arm. The arm stared back at me. Well, it didn't, it was an arm, 
 
 "You broke a doll, Gravel. A big doll. Hurry up."
 
-I didn't have time to argue about the difference, so I spread the coat on the floor and pointed at it with my nose.
+I didn't have time to argue about the difference, so I spread the fabric on the floor and pointed at it with my nose.
 
 "Get in."
 
@@ -331,9 +331,9 @@ I didn't have time to argue about the difference, so I spread the coat on the fl
 
 Down in the atrium, something cracked, and the first flames shot up the old tree. Orange light flickered all the way up to the toy shop door.
 
-Saba crawled inside the coat.
+Saba crawled into the middle of it.
 
-I rolled her up, tight, the way Momma used to roll us up in an old blanket when we were sick, and I grabbed the collar of the coat in my teeth. She was heavier than she looked. Most of it was probably attitude.
+I rolled her up tight, the way Momma used to roll us up in an old blanket when we were sick, twisted the ends together and grabbed the knot in my teeth. She was heavier than she looked. Most of it was probably attitude.
 
 "If you drop me," came a muffled voice from inside the bundle, "I will claw your eyes out."
 
@@ -399,9 +399,9 @@ She had stopped wailing. Her long fur was gray with ash, and she walked slowly a
 
 "So," she said. "Our little guardian. Can someone help him with that artifact and let our hero rest?"
 
-Bramble, the Doberman sister from the Temple entrance, stepped out of the crowd. She had never said a word to me, and she didn't now. Before I could step back, she took the sleeve of the coat in her teeth and pulled.
+Bramble, the Doberman sister from the Temple entrance, stepped out of the crowd. She had never said a word to me, and she didn't now. Before I could step back, she took the loose end of the fabric in her teeth and pulled.
 
-The coat unrolled.
+The fabric unrolled.
 
 And Saba rolled out of it, onto the stones, right at the Abbess's feet.
 
