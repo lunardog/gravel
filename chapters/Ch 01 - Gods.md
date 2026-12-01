@@ -18,10 +18,10 @@ rising_action:
   - "(written) He passes Sarge and Biscuit running in and out with artifacts"
   - "(written) Gravel sees an old railway map among the library's writings (Temple Station, a line with many names, one place outside the City he doesn't recognize: the Town); it burns"
 resolution:
-  - "(written) Dogs ordered to evacuate; Gravel and Saba are the last ones out; the Temple is heavily burned (the rain comes too late)"
+  - "(written) Dogs ordered to evacuate; Gravel and Saba are the last ones out; the Temple is heavily burned (the rain comes too late: it starts only as Gravel is exposed, and ruins many of the saved artifacts)"
   - "(written) Dogs cheer Gravel as the one whose howling alerted them"
 setup:
-  - "(written) Biscuit pulls the coat; Saba rolls out; Gravel's breath betrays him in front of the Abbess"
+  - "(written) Biscuit pulls the coat; Saba rolls out; Gravel covers Saba with his body, tail between his legs; the fear in his breath betrays him in front of the Abbess"
   - "(written) Cliffhanger: Gravel and Saba surrounded by dogs who realize Gravel is a traitor"
   - "Off-page secret: the Abbess spreads the fire to the library (south wing)"
 before: "Newly hired night guard, devout, sees humans as the Gods (all-powerful and kind). His cat family is a secret."
@@ -267,17 +267,15 @@ Then it was gone.
 
 "Fine," she hissed. "But I'm going first. You're too slow."
 
-Smoke was already crawling up the vent when we got to it, thin and gray and sneaky. My poor nose, scratched, runny and full of dust, gave up completely. I couldn't smell the way back. I couldn't smell Saba. I couldn't smell anything but burning. So I did what I used to do when we played hide and seek in the dark: I followed her white socks.
+A little smoke was already crawling up the vent when we got to it, thin and gray and sneaky. My poor nose, scratched, runny and full of dust, gave up completely. I couldn't smell the way back. I couldn't smell Saba. I couldn't smell anything but burning. So I did what I used to do when we played hide and seek in the dark: I followed her white socks.
 
-Going down a tunnel is much harder than going up one. You can't see where you're putting your paws and gravity is not on your side. I slid more than I climbed, banged my head on every corner and sneezed so many times that Saba stopped and turned around to tell me that if I sneezed on her tail one more time, she'd leave me in there to roast. I believed her.
+Going down a tunnel is much harder than going up one. You can't see where you're putting your paws and gravity is not on your side. I slid more than I climbed, banged my head on every corner and sneezed so many times that Saba stopped, turned around and smacked me across the nose. Claws in. Mostly.
 
-When we reached the hole above the toy shop, I stuck out a paw to help her down.
-
-She looked at my paw like it was a dead rat. Then she slipped past it, dropped onto the leaning shelf, bounced off the top of it and landed on the floor among the scattered toys without making a sound.
+When we reached the hole above the toy shop, Saba dropped through it without waiting for me. She landed on the leaning shelf, bounced off the top of it and was on the floor among the scattered toys without making a sound.
 
 I followed. I made a lot of sound.
 
-The toy shop was full of smoke now, and orange light was dancing on the ceiling. I limped to the door and looked out. The tree in the atrium was burning from the bottom to the top. Flames were climbing the staircases like the nuns and the monks did during the day, floor by floor, mezzanine by mezzanine. Pieces of the glass dome were falling into the fire and bursting like ice on the marble floor.
+The toy shop was hazy with smoke. I limped to the door and looked out. Down in the atrium, the top of the old tree was smoldering where the burning branches had landed, and gray smoke was rolling up under the dome and spreading along the mezzanines. There were no flames up here, not yet. Just smoke, and somewhere below, a crackling that was getting louder.
 
 Down at the main entrance, the patrol dogs were pouring in. I could hear them barking orders at each other. And over all of it, I heard the bark that could make both cats and dogs run.
 
@@ -289,13 +287,9 @@ I turned to Saba. "There are dogs everywhere down there."
 
 "I noticed."
 
-"They'll smell you a mile away."
+"They can't see you, or we're both done for."
 
-"Thanks. You don't smell like a rose either."
-
-"You know what I mean. If they catch you in here tonight, they'll..."
-
-I didn't finish. I didn't need to. We both knew what dogs thought cats deserved, and that was before anyone had burned down a Temple.
+Saba's ears went flat. She didn't say anything, which, for Saba, said a lot. We both knew what dogs thought cats deserved, and that was before anyone had burned down a Temple.
 
 I looked around the hallway for an idea. And there, right in front of the toy shop, stood one of the Gods.
 
@@ -317,13 +311,13 @@ I didn't have time to argue about the difference, so I spread the coat on the fl
 
 "Get in."
 
-"Absolutely not."
+"Absolutely not. It smells like a hundred years of dust."
 
-"It smells like a hundred years of dust. Nobody will smell you through that."
+"Nobody will see you."
 
-"It smells like a hundred years of dust and I'll be in it."
+"Nobody will see me sneeze to death, either."
 
-A burning piece of a staircase crashed into the atrium behind us. Sparks flew past the toy shop door.
+Down in the atrium, something cracked, and the first flames shot up the old tree. Orange light flickered all the way up to the toy shop door.
 
 Saba crawled inside the coat.
 
@@ -333,7 +327,7 @@ I rolled her up, tight, the way Momma used to roll us up in an old blanket when 
 
 "Mm-hmm," I said, because my mouth was full.
 
-The main stairs were on fire, so I went the long way around, along the mezzanine toward the south wing, where the back stairs were. The smoke was thicker there and hung low under the ceiling, so I kept my head down and walked fast, with the bundle swinging between my front paws.
+The main stairs wound around the burning tree, so I went the long way around, along the mezzanine toward the south wing, where the back stairs were. The smoke was thicker there and hung low under the ceiling, so I kept my head down and walked fast, with the bundle swinging between my front paws.
 
 The door to the library was wide open. Dogs were running in and out of it with their mouths full of books and papers, coughing, dropping things and picking them up again. In the middle of it all, there was Sarge, carrying a stack of old magazines in his jaws as gently as if they were puppies. Biscuit was right behind him, dragging a box twice his size, his short legs going so fast they were a blur.
 
@@ -357,7 +351,7 @@ Biscuit wasn't gone. Biscuit was never gone when you wanted him to be. He let go
 
 "Smells like dust." He took a step closer. "And something else..."
 
-I'll never know what he would have said next, because a beam above the library door cracked and came down in a shower of sparks, right between us. Biscuit yelped and ran back for his box. I ran for the stairs.
+I'll never know what he would have said next, because inside the library a whole shelf of papers went up with a whoosh, and a cloud of smoke and sparks rolled out the door between us. Biscuit yelped and ran back for his box. I ran for the stairs.
 
 But I stopped one more time. I still don't really know why.
 
@@ -381,11 +375,9 @@ My legs started running before my head had decided anything. That's what Sarge's
 
 Down the back stairs, through the smoke, across the hall, toward the main entrance. Dogs were running past me with their tails low and their eyes watering, and by the time I got to the big doors, there was nobody behind us. Saba and I were the last ones out.
 
-The moment I stepped outside, it started to rain.
+Outside, the wind was still howling, but not a drop of rain had fallen. The storm had brought everything it had, the wind, the lightning, the thunder, everything except the one thing that could have helped. Behind me, flames were coming out through the dome now. I didn't turn around to look.
 
-Not a drizzle. A storm, the kind that had been waiting all night up in those clouds. Huge, heavy drops hissed on the burning roof and turned into steam. Of course. Now the Gods sent their rain, when it was too late to save anything. Behind me, I heard the rest of the glass dome give in with a sound like a thousand icicles breaking, and I didn't turn around to look.
-
-The square in front of the Temple was full of dogs. Patrol dogs, Academy cadets, nuns and monks from the Temple, neighbors woken up by the alarm, all of them soaking wet, all of them staring at the fire. And then one of them turned around and stared at me.
+The square in front of the Temple was full of dogs. Patrol dogs, Academy cadets, nuns and monks from the Temple, neighbors woken up by the alarm, all of them staring at the fire. Around them on the stones lay everything they had carried out: stacks of books and magazines, boxes, papers, a God's shoe. And then one of them turned around and stared at me.
 
 "That's him!" she barked. "That's the night guard! He's the one who howled!"
 
@@ -399,13 +391,13 @@ Another dog turned around. And another one.
 
 "He was the last one out!"
 
-Somebody howled, and then everybody howled, and the howling wasn't an alarm anymore. It was for me. For me! Dogs who never even noticed me in the streets were wagging their tails at me. Cadets who used to laugh at my accent were bumping my shoulder with their noses. Even Sarge, standing by the steps with water running off his scar, looked at me and gave a tiny nod. That was the closest I had ever seen Sarge come to a smile.
+Somebody howled, and then everybody howled, and the howling wasn't an alarm anymore. It was for me. For me! Dogs who never even noticed me in the streets were wagging their tails at me. Cadets who used to laugh at my accent were bumping my shoulder with their noses. Even Sarge, standing by the steps with his fur gray with ash, looked at me and gave a tiny nod. That was the closest I had ever seen Sarge come to a smile.
 
-My tail did not do a silent wiggle. My tail did a full, loud, wet wag that sprayed water on everyone around me, and nobody minded.
+My tail did not do a silent wiggle. My tail did a full, loud wag that swept the ash off the stones, and nobody minded.
 
 Then the crowd went quiet and stepped aside, because the Abbess was coming.
 
-She came from the south side of the Temple, slowly, as if nothing in the world could hurry her, not even a fire. Her long fur was dripping, and as she passed me, I caught her scent: smoke, wet dog, and that sour, fruity something again. She stopped in front of me and looked down at me from all the way up there.
+She came from the south side of the Temple, slowly, as if nothing in the world could hurry her, not even a fire. Her long fur was gray with ash, and as she passed me, I caught her scent: smoke, wet dog, and that sour, fruity something again. She stopped in front of me and looked down at me from all the way up there.
 
 "So," she said. "Our little guardian. And what did you save for us from the fire, pup?"
 
@@ -415,9 +407,9 @@ All the dogs looked at the bundle in my teeth.
 
 The coat unrolled.
 
-And Saba rolled out of it, onto the wet stones, right at the Abbess's feet.
+And Saba rolled out of it, onto the stones, right at the Abbess's feet.
 
-For a moment, nobody made a sound. Only the rain and the crackling of the fire. Saba was frozen on all fours, her fur soaked flat, her eyes perfectly round, exactly like on the dome. The dogs around us stared at her. She stared at the dogs.
+For a moment, nobody made a sound. Only the wind and the crackling of the fire. Saba was frozen on all fours, her fur puffed up, her eyes perfectly round, exactly like on the dome. The dogs around us stared at her. She stared at the dogs.
 
 Then somebody shouted, "He caught one! He caught one of the vermin!"
 
@@ -427,19 +419,21 @@ I could have let them believe it. I swear, for one cowardly heartbeat, I thought
 
 Then a big Rottweiler stepped out of the crowd, showed his teeth and lunged at my sister.
 
-I was between them before I knew I had moved. My lips went up, my ears went back, and a growl came out of me that I didn't know I had in me. And then I felt it. That hot flash, spreading from my tail to my head, coming out of my nostrils as musky, humid air. Just like in the Abbess's office.
+I didn't fight him. I'm not going to pretend I did. I threw myself down on top of Saba and covered her with my body. My ears went flat, my tail went between my hind legs, and I shook so hard my teeth rattled. And then I felt it. That hot flash, spreading from my tail to my head, coming out of my nostrils as musky, humid air. Just like in the Abbess's office.
 
-This time, I didn't hold my breath.
+This time, I couldn't hold my breath.
 
 The Rottweiler stopped. The cheering stopped. The Abbess lowered her huge head until her nose was right in front of mine, and she sniffed. Long and slow.
 
-"I know that smell," she said quietly. "You gave it off in my office, pup. When I said 'vermin.'"
+"I know that smell," she said quietly. "Fear. You gave it off in my office, pup, when I talked about cats."
 
-My heart went ba-thump, ba-thump.
+She raised her head and spoke loud enough for every dog on the square to hear. "A dog who catches vermin smells proud. This one is afraid. Not of the vermin. For the vermin."
 
-"A dog does not protect vermin," she went on, loud enough for every dog on the square to hear. "Not unless the vermin is his own."
+That was when the rain came.
 
-Nobody cheered now. Behind me, Saba didn't move. In front of me, Biscuit's eyes went wide, and then narrow, and then he grinned, slowly, like he had just figured something out that he'd been sniffing around for years. Sarge stood by the steps, very still. His tail didn't move. It never did.
+Not a drizzle. A storm, the kind that had been waiting all night up in those clouds, all of it at once. It hissed on the burning roof and turned into steam. It soaked the dogs, and it soaked the books and the magazines and the papers they had carried out of the fire, and I watched the pages go dark and soft and stick together. Now the Gods sent their rain. Now, when it was too late to save anything.
+
+Nobody cheered anymore. Under me, Saba didn't move. In front of me, Biscuit's eyes went wide, and then narrow, and then he grinned, slowly, like he had just figured something out that he'd been sniffing around for years. Sarge stood by the steps, very still, with rain running off his scar. His tail didn't move. It never did.
 
 "Traitor," said the Abbess.
 
