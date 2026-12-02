@@ -29,7 +29,7 @@ I had a plan.
 
 I want to say that first, because of how things went later. I had a plan, and it was a good plan, and I came up with it all by myself in about one heartbeat, standing in the rain over my sister with every dog in the City showing me their teeth.
 
-Here's what I could see. In front of me, the Abbess. Around her, the patrol dogs, the cadets, the nuns and monks, the neighbors. Sarge by the main entrance. Behind me, the burning Temple. Left and right, more dogs than I could count, and between them the rusty old cars, sitting in the rain like they always did.
+Here's what I could see. In front of me, the Abbess. Around her, at least two dozen wet dogs. Sarge by the main entrance. Behind me, the burning Temple. Left and right, the rusty old cars, sitting in the rain like they always did.
 
 And right in front of my nose, two gray paws as big as my head.
 
