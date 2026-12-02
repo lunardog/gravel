@@ -29,7 +29,7 @@ I had a plan.
 
 I want to say that first, because of how things went later. I had a plan, and it was a good plan, and I came up with it all by myself in about one heartbeat, standing in the rain over my sister with every dog in the City showing me their teeth.
 
-Here's what I could see. In front of me, the Rottweiler, close enough that I could see the rain running off his teeth. Behind him, the patrol dogs, the cadets, the nuns and monks, the neighbors. Sarge by the main entrance. Biscuit somewhere low, where I couldn't see him but could hear him panting. Behind me, the burning Temple. Left and right, more dogs than I could count, and between them the rusty old cars, sitting in the rain like they always did.
+Here's what I could see. In front of me, the Abbess. Around her, the patrol dogs, the cadets, the nuns and monks, the neighbors. Sarge by the main entrance. Behind me, the burning Temple. Left and right, more dogs than I could count, and between them the rusty old cars, sitting in the rain like they always did.
 
 And right in front of my nose, two gray paws as big as my head.
 
@@ -39,7 +39,7 @@ I looked up at her head, high above everything, high above the rain. Then down a
 
 "What do you think?" I whispered. "Over-Under?"
 
-For a moment she didn't move. We hadn't played it since we were small, and we hadn't been on the same side of anything in a long time. Then I felt her ears go up against my chin. Her shaking stopped, all at once, like someone had turned it off, and her back legs gathered under her the way they used to before she jumped off the minibus roof onto my head.
+For a moment she didn't move. Then I felt her ears go up against my chin. Her shaking stopped, and her back legs gathered under her.
 
 "I go Over," she whispered back. "You Under."
 
@@ -49,7 +49,7 @@ So I did. Half a step. Just enough to get my body off Saba.
 
 Saba went Over.
 
-I've seen her jump a hundred times, and I'd never seen her jump like that. One white sock on my back, one push, and she was flying, straight up through the rain, a small dark shape against the burning dome. The Abbess's eyes went up after her. Every dog's eyes went up after her.
+One white sock on my back, one push, and she was flying, straight up through the rain, a small dark shape against the burning dome. The Abbess's eyes went up after her. So did everyone else's.
 
 I went Under.
 
@@ -57,15 +57,13 @@ I threw myself forward on my belly and slid. The concrete was so wet I didn't ev
 
 Above me, Saba landed on the Abbess's head.
 
-I know because the Abbess screamed. I didn't know dogs could make that sound. It was half a howl and half something else, and the whole big body above me jerked so hard I thought she would sit on me. Saba must have dug in all four claws. She was good at that. She'd practiced on me for years.
+I know because the Abbess screamed, and the whole big body above me jerked so hard I thought she would sit on me. She shook her head, but Saba held on to the fur behind her neck and didn't let go.
 
 Then the other dogs moved.
 
-I don't think any of them thought about it. They saw a cat, and they jumped. That's all. The Rottweiler jumped first. Then the patrol dogs. Then everyone. They jumped at the cat, and the cat was on the Abbess's head, so they jumped at the Abbess's head.
+I don't think any of them thought about it. They saw a cat, and they jumped. That's all. The patrol dogs first, then everyone. They jumped at the cat, and the cat was on the Abbess's head, so they jumped at the Abbess's head.
 
-The Abbess did what any dog does when a crowd of dogs jumps at her face. She fought back.
-
-She shook her head so hard that her ears cracked like wet laundry. She snapped left and right, at anything with teeth, and anything with teeth snapped back. Someone yelped. Someone else yelped louder. A cadet flew past me and rolled across the concrete. The Rottweiler had his jaws in a mouthful of gray fur and wouldn't let go, and the Abbess was roaring at him, and Sarge was barking orders that nobody could hear over the rain.
+The Abbess fought back. She shook her head so hard that her ears cracked like wet laundry. She snapped left and right, at anything with teeth, and anything with teeth snapped back. Someone yelped. Someone else yelped louder. A cadet flew past me and rolled across the concrete. The Abbess was roaring, and Sarge was barking orders that nobody could hear over the rain.
 
 Nobody was looking down. Nobody was looking at me.
 
@@ -93,15 +91,7 @@ We dove in between two boxes. The cardboard was soft as bread. Water ran over ou
 
 Two more. I had already forgotten that one of us wasn't a dog.
 
-"We can't stay here," Saba said.
-
-"I know."
-
-"They'll come back for their holy junk as soon as they stop biting each other."
-
-"I know."
-
-I looked out between the boxes. Right behind the pile stood one of the old cars. It had no wheels, no glass, and rust all over, and it sat so low on the concrete that no grown dog would ever think of getting under it.
+I looked out between the boxes. Right behind the pile stood one of the old cars. It had no wheels, no glass, and rust all over, and it sat so low on the concrete that hardly anything could fit under it.
 
 But I wasn't very big. And Saba wasn't a dog.
 
@@ -111,8 +101,6 @@ This time she didn't argue. We went together, out of the pile and across the ope
 
 It was dark under there. It smelled of rust and old oil and something that had died a long time ago. The rain drummed on the roof above us so loud I could feel it in my teeth. Water ran in from every side and collected under my chest.
 
-I've always liked cars. I grew up in one. I'd never been under one before.
-
-But no dog could see us. And no dog could reach us.
+But nobody could see us. And nobody could reach us.
 
 Saba pressed herself against my side. She was shaking again. Or maybe it was me.
