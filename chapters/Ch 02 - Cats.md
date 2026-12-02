@@ -81,40 +81,20 @@ I didn't see her jump down. One moment she was a dark lump on top of the Abbess'
 
 Behind us, the Abbess shook off the last dog with a roar. Her nose went up into the rain and sniffed.
 
-We didn't wait for it to find us. Not straight, not fast. Low, from one pair of legs to the next, the way Momma taught us to cross a street full of dogs. Past the wet heap of everything they had carried out of the fire. Then flat on our bellies and under the first car.
+We didn't wait for it to find us. Low, from one pair of legs to the next, then flat on our bellies and under the first car. Then the next one. Nobody looked under the cars.
 
-It was dark under there, and it smelled of rust and old oil. The rain drummed on the roof so loud I could feel it in my teeth. Saba was already looking out the other side.
+A few cars down, we were up a tree that had grown from a crack in the concrete.
 
-"Next one," she said.
+Below us, dogs were scrambling all over the forecourt. The Abbess stood in the middle of it all, soaked and gray.
 
-We slid out, across a strip of open mud, and under the next car. Then the next. Then the next. Behind us, paws splashed past, dogs yelled, someone yelped again. Nobody looked under the cars.
+"Find him!" she roared. "Find the traitor!"
 
-Under the last car in the row, Saba stopped. In front of us, a tree grew out of a crack in the concrete. Not a big tree. Its roots had broken the ground open all around it, and its branches reached over the roof of the car, black and shining in the rain.
+By the main entrance, Sarge was rallying the patrol dogs.
 
-Saba looked at the tree. Then she looked at me.
+One pair of them ran right past our tree. Neither of them looked up.
 
-I went first.
+"How dumb are they?" Saba whispered.
 
-Claws in the bark, back paws pushing, the way I'd learned before I learned anything else. The bark was wet and my paws slipped twice, but I don't think I ever climbed a tree faster. Saba passed me halfway up anyway. Of course she did.
+"They don't know I can climb."
 
-We stopped where the branches got too thin to hold me. The leaves were thick enough that I could see out, but nobody could see in. I pressed my belly against the branch and held on.
-
-Below us, the forecourt was full of dogs running in every direction. Some were still snapping at each other. Some were sniffing the mud, losing the scent, finding it, losing it again. The nuns were dragging the wet books away from the puddles, as if anything could still be saved.
-
-The Abbess stood in the middle of it all, soaked and gray, with a bald patch behind her neck where Saba had held on.
-
-"Find him!" she roared. "Find the traitor! He can't have gone far!"
-
-By the main entrance, Sarge was barking the patrol into a line. One short bark, and the dogs fell in. Another, and they split in pairs, noses down, and spread out between the cars. He didn't look angry. He didn't look anything. He was just doing his job.
-
-One pair of patrol dogs went right past our tree. One sniffed at the roots. The other one sniffed at the car. Then they moved on.
-
-Neither of them looked up.
-
-Dogs don't look up. Why would they? Nothing a dog is looking for has ever been in a tree. Every dog in the City knew that a dog can't climb trees.
-
-Every dog except one.
-
-Next to me, Saba let out a long breath. I did too. For the first time since the lightning hit, nothing was chasing me, nothing was burning in front of me, and nobody was showing me their teeth.
-
-Below us, the dogs went on looking for me everywhere except up.
+"Oh."
