@@ -1,5 +1,5 @@
 # Sarge (Azan)
-- Gravel's Academy sergeant/mentor. Large black and brown German Shepherd, scar on left eye (rumored to be from a cat). Tail never wiggles.
+- Gravel's Academy sergeant/mentor. Large black and brown German Shepherd, scar on left eye (rumored to be from a cat). He can see with it, but squints more on that side, so it sometimes looks like he's winking (he isn't). Tail never wiggles.
 - Loves the Abbess. (The Abbess is the only one who calls him by his name, Azan, in Ch. 1.)
 - Orders "traitor" Gravel out of Momma's place. Goes with the Abbess to find the humans; caged in the Town and made to fight. By the time Gravel arrives, he's changed: aggressive, hypnotized by the human crowd.
 - Gravel's last ring opponent: Gravel tells him the Abbess is well and lets him win.

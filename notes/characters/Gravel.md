@@ -4,8 +4,10 @@
 - Born with good opposable thumbs; proud of them.
 - **Birth parents:** a Poodle mother and a Terrier father, friends and neighbors of Momma in the neutral zone. They chose his name, Gravel. Both died of a dog flu one cold winter, when he was too little to remember (matches what he tells the Abbess in Ch. 1). Bad luck, not connected to the virus backstory. Momma took him in.
 - **Leaving home:** Momma pressed him to leave before he was emotionally ready. He could live as a cat (hunting, chasing one mate after another) or enter organized dog society; he chose to become a dog, because he was drawn to female dogs.
+- Grew up in Momma's minibus; likes sleeping in cars because of it.
 - Adopted and raised by cats (Momma, Saba and other siblings). Secret from all dogs. Learned the canine dialect after moving out; the Academy thought he was low in the animal hierarchy.
-- Left home and chose a dog's life because he was attracted to female dogs, not female cats. An old point of disagreement with Saba.
+- Left home and chose a dog's life because he was attracted to female dogs, not female cats; followed his obedience instinct into the Academy, to serve the Gods. An old point of disagreement with Saba, who holds both against him (see Saba).
+- **Vague backstory:** Sarge once saved young Gravel from homeless dogs.
 - Bilingual (feline and canine dialects), which helps him pick up the simple "language" of wolves quickly. In the Town he also starts picking up some human words from context.
 - Top of his Academy class in guarding. Hired as night guard of the Temple ("Guardian of the Temple" in his head; later "the Last Guardian").
 - Devout: awe for the Gods. Grew up more spiritual than his siblings, predisposed to reverence, but got his religious education late in life. So his voice stays plain and casual, not priestly (e.g. "all-powerful and kind", not "omnipotent and benevolent").

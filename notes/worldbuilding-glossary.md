@@ -4,11 +4,11 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 
 ## Geography
 - **The City**: where dogs and cats live; the Temple is here. Surrounded by forests and mountains, and reachable only by bridge or tunnel. Once those collapsed (maybe on purpose), it was sealed: no railway or road leads out. (Whether the City is on the coast: open.)
-- **The Towers / Cat Towers**: the same place. The skyscraper district of the City, where cats live. Gravel calls it "the Towers" in Ch. 1; "Cat Towers" also works.
+- **The Towers / Cat Towers**: the same place. The skyscraper district of the City, where cats live. Also called the business district (same place). Gravel calls it "Cat Towers". What it used to be may or may not be explained.
 - **Neutral zones**: before the war, parts of the City where cats and dogs lived side by side (e.g. where Momma lived and Gravel grew up). Use "neutral zone" (not "mixed zone").
 - **The dog zone**: the rest of the City, ruled by dogs and the Patrol.
 - **The underground train tunnels**: run under the City to the outskirts; Gravel's way out of the City, following the railway. Beyond the outskirts, the line ends at a collapsed tunnel (end of Ch. 4).
-- **Temple Station**: the station by the Temple, in the business district; on the railway map Gravel sees in Ch. 1.
+- **Temple Station**: the station by the Temple, close to the suburbs (not in the business district); on the railway map Gravel sees in Ch. 1.
 - **City limits**: marked by "DO NOT ENTER" signs facing outward, with biohazard pictograms (left over from the virus).
 - **The Forest and the Mountains**: outside the City.
 - **The Human town**: a post-apocalyptic town where humans survive, beyond the mountains: a smaller settlement over the range from the City. Its name is on the railway map but stays unclear (Gravel can't read). The Hunter lives on its outskirts.
@@ -68,6 +68,11 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 ## Religious gestures
 - **Standing on rear paws** before the Abbess: a religious gesture, supposed to prove the dog has the Gift. In reality it just takes practice.
 
+## Language
+- **Interzoa**: the author's worldbuilding name for the common language; not named on the page. To Gravel, only dogs and cats can really talk, and they speak with different dialects (canine and feline), so the language doesn't need a name.
+- How it works, its limits and its possibilities: open.
+- Related: wolves' scent, body language and howls (see Wolves); the pigs' strange dialect (see Beast, under Slurs).
+
 ## Slurs
 - **Vermin**: dogs' slur for cats (used by the Abbess, Ch. 1).
 - **Beast**: neutral when said of a beast species (like "bitch" for a female dog), a slur when said of a less gifted dog or cat. The Abbess uses it as a slur (Ch. 1: "he's no beast"). Gravel has to struggle with the word when he meets the pigs: his first idea is to hunt a piglet, taking it for a beast (neutral use), but he notices the piglets speak a strange dialect and some have thumbs, which confuses him immensely.
@@ -77,9 +82,9 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 - Avoid "collar" (= arrest) as slang: confusing for dogs.
 
 ## Other invented terms (as used in Chapter 1)
-- **Interzoa**: the common language; dogs and cats speak it with canine/feline dialects or accents.
 - **The Gods**: dogs' name for humans. Saba (and cats?) call them "humans".
-- **The Temple**: Temple Hills Shopping Mall.
+- **The Temple**: Temple Hills Shopping Mall. The main entrance opens onto a giant parking lot full of old cars, with plants growing through the cracked concrete (no square in front of it). The Temple is close to the suburbs: one of those giant malls that take up a lot of land, mostly for the parking lot. Gravel calls the parking lot the **forecourt**: he doesn't know it's a parking lot, and the reader doesn't know yet that the Temple was a mall.
+- **Cars**: to Gravel, rusty objects that never move; good as a rain shelter or a makeshift place to sleep. Gravel likes sleeping in them: he grew up in Momma's minibus.
 - **The Patrol**: city patrol dogs; has detective roles (Biscuit).
 
 ## Open ideas (not decided)

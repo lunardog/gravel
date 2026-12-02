@@ -35,6 +35,7 @@ Notes:
 - Ch. 10 "Heaven" and Ch. 11 "Hell" pair up, back to back: the humans' home feels like heaven to Gravel, the humans' ring like hell.
 - Two BANGs: the Hunter's rifle shot that saves Gravel at the midpoint (Ch. 9) and the gunshot that kills Biscuit (Ch. 12). The same sound, first salvation, then the end of his naivety.
 - Two fires: in Ch. 1 the Abbess spreads the fire to the library to protect her faith from the truth; in Ch. 16 she starts a fire in rebellion against the same Gods. Bookends her arc (the reader can connect them after her confession in Ch. 12).
+- Gravel and Saba carry an unspoken grudge through Ch. 1: they squabble to avoid the topic, and almost reach it on the roof (the author may rewrite that dialogue once their thread is resolved). Ch. 2 opens with them cooperating ("Over-Under", a childhood game) despite the grudge. Mirrors the ending chapters.
 - The wolves protect Gravel from the dogs at the stand-off (Ch. 7) and protect the dogs from the humans at the escape (Ch. 16).
 - Gravel cost the Butcher his dog (and likely money) in the first ring fight; possibly part of why he rigs the gamble (optional).
 - Off-page events Gravel can't witness (Biscuit's trip back to the City, the Abbess setting out, Agadir's spying, the dogs' arrival in the Town, the cold war in the City) are learned later (the Abbess in Ch. 12, the cats in Ch. 14) or never. Biscuit's visit to the pigs is on-page: Gravel overhears it (Ch. 5).
@@ -209,7 +210,7 @@ Status: draft written up to Saba leaving the roof; expansion planned.
 - **Chapter ends (cliffhanger):** Gravel and Saba surrounded by dogs who suddenly realize Gravel is a traitor.
 - By morning the Temple is in ruins (Ch. 2+). This is why Gravel is "the Last Guardian of the Temple".
 - Secret (revealed late): the Abbess herself spread the fire to the library (south wing) that night, to destroy the old writings.
-- **The railway map:** during the fire, Gravel sees an old railway map among the library's writings. It burns. He remembers it only roughly: the business district, Temple Station, a line from there with many names on it, and one name he doesn't recognize: a place outside the City that humans named. That place is the Town (its name stays unclear). (To be added to the Ch. 1 draft.)
+- **The railway map:** during the fire, Gravel sees an old railway map among the library's writings. It burns. He remembers it only roughly: the business district, Temple Station, a line from there with many names on it, and one name he doesn't recognize: a place outside the City that humans named. That place is the Town (its name stays unclear). (Now in the Ch. 1 draft: the line runs from the Towers, through the Temple and the Suburbs, and out of the City.)
 
 ## Open questions (may stay open in the book)
 The story is told from Gravel's point of view, and his mind is not always sane. Some of these may never be answered on the page; that's allowed.
