@@ -33,19 +33,19 @@ after: "Secret exposed in front of the Abbess; branded a traitor. The Temple is 
 
 Dogs are terrible at keeping secrets. We're good at barking, chasing, sniffing, growling and guarding. Guarding isn't the same as keeping a secret, though. How can you keep a big honking Temple full of artifacts left by ancient Gods... a secret? Guarding is more about keeping uninvited visitors out and the artifacts in.
 
-Things had been looking up for me recently. I had just been hired to guard the Temple. Well... "night guard" was the official job title, but in my head I was the Guardian of the Temple.
+My job was to guard the Temple. My official job title was "night guard", but in my head I was the Guardian of the Temple.
 
 The Last Guardian of the Temple, to be exact, but I'll get to that.
 
 Nothing could make me more proud. I had wanted to serve the Gods since I was a pup, even before I joined the Academy. I saw the wonders of their creation, things I could never wrap my head around. It was clear to me that they were all-powerful and kind. I saw the faces of Gods in the murals around the city and I felt overwhelming awe, admiration and desire to obey them.
 
-The Temple was hard to believe even when I was looking right at it. It wasn't tall, but it was wide, so wide that I couldn't see both ends of it, even from across the forecourt. Its front was a massive facade that glistened yellow and blue in the sunshine. It was covered with murals depicting the faces and bodies of the Gods dressed in their gorgeous fabrics and shiny accessories. Even though the murals had mostly faded, it was clear that they loved shiny things.
+The splendor of the Temple was hard to believe even when I was looking right at it. It wasn't tall, but it was wide, so wide that I couldn't see both ends of it, even from across the forecourt. Its front was a massive facade that glistened yellow and blue in the sunshine. It was covered with murals depicting the faces and bodies of the Gods dressed in their gorgeous fabrics and shiny accessories. Even though the murals had mostly faded, it was clear that they loved shiny things.
 
 The entrance was flanked by a pair of Dobermans, one on each side. The first time I came to the Temple, I felt like I needed their permission to enter. I glanced from left to right, from one to the other. They bowed when I approached. I bowed to them.
 
 "You moving or not, cadet Gravel?" Sarge growled behind me.
 
-Awkward! They were bowing to Sarge, not me. My tail instantly curled itself under me, but the Dobermans didn't think much of my embarrassment. They were way beyond such small stuff and so was Sarge.
+Awkward! They were bowing to Sarge, not me. My tail instantly drooped under me, but the Dobermans didn't think much of my embarrassment. They were way beyond such small stuff and so was Sarge.
 
 Sarge was the coolest dog I had ever met, so majestic and powerful. A large black and brown German Shepherd with a magnificent tail that never wiggled. His jaw and chest were wide and his muscular front paws could hold any dog to the ground. His pointy ears always seemed to be scanning the perimeter. He had a scar on his left eye, supposedly from a fight with a cat, although nobody knew for sure. Personally, I thought it was unlikely that a cat would get close enough to damage his eye. I had seen both cats and dogs cower and run from his thunderous bark.
 
@@ -209,7 +209,7 @@ What was Saba doing in the Temple?
 
 Since I left home and had to cover my cat scent, that's since when. Since any hint of feline dialect got me bullied in the streets. It took me months of mumbling to myself to get comfortable enough with canine dialect to raise my voice, but by then the consensus at the Academy was that I was low in the animal hierarchy and could barely speak properly.
 
-"I am a dog!" I barked back. "What about you? Since when do you desecrate temples? What did the Gods do to you anyway?"
+"I AM a dog!" I barked back. "What about you? Since when do you desecrate temples? What did the Gods do to you anyway?"
 
 The air of Saba's breath turned from rebellious disregard to outrage.
 
