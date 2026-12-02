@@ -35,7 +35,7 @@ And right in front of my nose, two gray paws as big as my head.
 
 The Abbess was the biggest dog in the forecourt. She was also the slowest. She stood with her front paws wide apart, the way big old dogs do, and her long fur hung down from her chest like a wet curtain. Under that curtain there was a dark space just about the size of a pup.
 
-I looked up at her head, high above everything, high above the rain. Then down at her paws again. Then I put my mouth against Saba's wet ear.
+I looked up. She was looking down at us, her nose so close I could feel her breath. Then I looked at her paws again. Then I put my mouth against Saba's wet ear.
 
 "What do you think?" I whispered. "Over-Under?"
 
@@ -45,7 +45,7 @@ For a moment she didn't move. Then I felt her ears go up against my chin. Her sh
 
 "Back away from the vermin, pup," the Abbess said. Not loud. She didn't need to be loud.
 
-So I did. Half a step. Just enough to get my body off Saba.
+I stood up and took one step toward her.
 
 Saba went Over.
 
@@ -53,7 +53,7 @@ One white sock on my back, one push, and she was flying, straight up through the
 
 I went Under.
 
-I threw myself forward on my belly and slid. The concrete was so wet I didn't even have to push. I went right under the Abbess's chin, between her front paws, through the curtain of wet gray fur that smelled of smoke and old dog. For a moment it was dark under there, and almost dry, and almost quiet.
+I threw myself forward on my belly and slid. The concrete was slick with old mud, and I didn't even have to push. I went right under the Abbess's chin, between her front paws, through the curtain of wet gray fur that smelled of smoke and old dog. For a moment it was dark under there, and almost dry, and almost quiet.
 
 Above me, Saba landed on the Abbess's head.
 
@@ -77,30 +77,44 @@ I didn't see her jump down. One moment she was a dark lump on top of the Abbess'
 
 "It worked."
 
-"That's not the same thing."
+"Still, a stupid idea."
 
-Behind us, the Abbess shook off the last dog and came down on all fours with a sound like a falling tree. Her nose went up into the rain and sniffed. But the rain was coming down so hard that the air was more water than air. I couldn't smell anything myself except wet concrete and smoke. I hoped she couldn't either.
+Behind us, the Abbess shook off the last dog with a roar. Her nose went up into the rain and sniffed.
 
-"There," I said, and pointed my nose.
+We didn't wait for it to find us. Not straight, not fast. Low, from one pair of legs to the next, the way Momma taught us to cross a street full of dogs. Past the wet heap of everything they had carried out of the fire. Then flat on our bellies and under the first car.
 
-A few jumps away lay the pile of everything the dogs had carried out of the fire. Stacks of books and magazines, boxes, papers, a God's shoe. An hour ago they had been the holiest things in the City. Now they were just a wet heap getting wetter.
+It was dark under there, and it smelled of rust and old oil. The rain drummed on the roof so loud I could feel it in my teeth. Saba was already looking out the other side.
 
-We ran for it. Not straight, not fast. Low, from one pair of legs to the next, the way Momma taught us to cross a street full of dogs. Nobody grabbed us. Nobody even turned. Behind us they were still yelling at each other about who had bitten whom.
+"Next one," she said.
 
-We dove in between two boxes. The cardboard was soft as bread. Water ran over our heads from a magazine with a God's face on the cover, the colors running down into a puddle. It was a bad place to hide. It smelled of paper and glue and ash, and dogs had been carrying those things around all night, so it smelled of dogs too. But maybe that was good. Maybe it smelled of so many dogs that two more didn't matter.
+We slid out, across a strip of open mud, and under the next car. Then the next. Then the next. Behind us, paws splashed past, dogs yelled, someone yelped again. Nobody looked under the cars. Why would they? No dog our size had ever wanted to be under a car in the rain.
 
-Two more. I had already forgotten that one of us wasn't a dog.
+Under the last car in the row, Saba stopped. In front of us, a tree grew out of a crack in the concrete. Not a big tree. Its roots had broken the ground open all around it, and its branches reached over the roof of the car, black and shining in the rain.
 
-I looked out between the boxes. Right behind the pile stood one of the old cars. It had no wheels, no glass, and rust all over, and it sat so low on the concrete that hardly anything could fit under it.
+Saba looked at the tree. Then she looked at me.
 
-But I wasn't very big. And Saba wasn't a dog.
+I went first.
 
-"Under," I said.
+Claws in the bark, back paws pushing, the way I'd learned before I learned anything else. The bark was wet and my paws slipped twice, but I don't think I ever climbed a tree faster. Saba passed me halfway up anyway. Of course she did.
 
-This time she didn't argue. We went together, out of the pile and across the open concrete, three steps of nothing but rain and noise and my own heartbeat. Then I hit the ground and pushed myself under the car's belly. The metal scraped along my back and took some fur with it. Saba slid in next to me like she'd done it every day of her life.
+We stopped where the branches got too thin to hold me. The leaves were thick enough that I could see out, but nobody could see in. I pressed my belly against the branch and held on.
 
-It was dark under there. It smelled of rust and old oil and something that had died a long time ago. The rain drummed on the roof above us so loud I could feel it in my teeth. Water ran in from every side and collected under my chest.
+Below us, the forecourt was full of dogs running in every direction. Some were still snapping at each other. Some were sniffing the mud, losing the scent, finding it, losing it again. The nuns were dragging the wet books away from the puddles, as if anything could still be saved.
 
-But nobody could see us. And nobody could reach us.
+The Abbess stood in the middle of it all, soaked and gray, with a bald patch behind her neck where Saba had held on.
 
-Saba pressed herself against my side. She was shaking again. Or maybe it was me.
+"Find him!" she roared. "Find the traitor! He can't have gone far!"
+
+By the main entrance, Sarge was barking the patrol into a line. One short bark, and the dogs fell in. Another, and they split in pairs, noses down, and spread out between the cars. He didn't look angry. He didn't look anything. He was just doing his job.
+
+One pair of patrol dogs went right past our tree. One sniffed at the roots. The other one sniffed at the car. Then they moved on.
+
+Neither of them looked up.
+
+Dogs don't look up. Why would they? Nothing a dog is looking for has ever been in a tree. Every dog in the City knew that a dog can't climb trees.
+
+Every dog except one.
+
+Next to me, Saba let out a long breath. I did too. For the first time since the lightning hit, nothing was chasing me, nothing was burning in front of me, and nobody was showing me their teeth.
+
+Below us, the dogs went on looking for me everywhere except up.
