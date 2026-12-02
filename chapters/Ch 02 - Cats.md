@@ -87,7 +87,7 @@ It was dark under there, and it smelled of rust and old oil. The rain drummed on
 
 "Next one," she said.
 
-We slid out, across a strip of open mud, and under the next car. Then the next. Then the next. Behind us, paws splashed past, dogs yelled, someone yelped again. Nobody looked under the cars. Why would they? No dog our size had ever wanted to be under a car in the rain.
+We slid out, across a strip of open mud, and under the next car. Then the next. Then the next. Behind us, paws splashed past, dogs yelled, someone yelped again. Nobody looked under the cars.
 
 Under the last car in the row, Saba stopped. In front of us, a tree grew out of a crack in the concrete. Not a big tree. Its roots had broken the ground open all around it, and its branches reached over the roof of the car, black and shining in the rain.
 
