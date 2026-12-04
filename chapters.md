@@ -3,10 +3,10 @@ layout: default
 title: Chapters
 permalink: /chapters/
 ---
-<h1 class="title">Chapters</h1>
+<h1 class="title is-font-heading">Chapters</h1>
 
 {% for part in site.data.chapters %}
-<h2 class="title is-4 mt-5">{{ part.part | split: ":" | first }}</h2>
+<h2 class="title is-4 mt-5 is-font-heading">{{ part.part | split: ":" | first }}</h2>
 <ul class="content">
   {% for ch in part.chapters %}
     {% assign chapter_page = site.pages | where: "chapter", ch.number | first %}
