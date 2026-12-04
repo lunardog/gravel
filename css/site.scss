@@ -193,7 +193,7 @@ body {
 
 // Home page banner: the image is the background, scaled to cover the box.
 .home-banner {
-  background-position: 55%;
+  background-position: 50%;
   background-size: cover;
   border-radius: 12px;
   height: 166px;
@@ -223,6 +223,8 @@ body {
 // Reader: no menu or footer. The paper fills the window, leaving room
 // around it for the table background and the sheets behind it.
 body.is-ebook {
+  touch-action: manipulation; // No double-tap zoom anywhere on the reader page.
+
   .paper {
     box-sizing: border-box;
     display: flex;
@@ -265,6 +267,7 @@ body.is-ebook {
 .ebook-back {
   border-bottom: 0 !important;
   flex: none;
+  touch-action: manipulation; // No double-tap zoom on phones.
   font-size: 2.4rem;
   line-height: 1;
 
@@ -325,6 +328,7 @@ body.is-ebook {
     color: $ink;
     cursor: pointer;
     font: inherit;
+    touch-action: manipulation; // No double-tap zoom on phones.
     font-weight: bold;
     padding: 6px 12px 2px; // Special Elite sits high in its line, so more space on top.
 
