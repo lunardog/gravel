@@ -1,4 +1,6 @@
 ---
+layout: chapter
+permalink: /chapters/ch-07-rock/
 chapter: 7
 title: "Rock"
 part: "2: The Wild"

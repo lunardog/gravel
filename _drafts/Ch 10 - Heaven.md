@@ -1,4 +1,6 @@
 ---
+layout: chapter
+permalink: /chapters/ch-10-heaven/
 chapter: 10
 title: "Heaven"
 part: "3: The Humans"

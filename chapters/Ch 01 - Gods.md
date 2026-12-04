@@ -1,4 +1,6 @@
 ---
+layout: chapter
+permalink: /chapters/ch-01-gods/
 chapter: 1
 title: "Gods"
 part: "1: The City"

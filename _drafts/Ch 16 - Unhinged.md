@@ -1,4 +1,6 @@
 ---
+layout: chapter
+permalink: /chapters/ch-16-unhinged/
 chapter: 16
 title: "Unhinged"
 part: "4: The Escape"

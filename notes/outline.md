@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Outline"
+permalink: /outline/
+---
 # Gravel Runs: outline
 
 ## Chapter plan (17 chapters; midpoint = Ch. 9)

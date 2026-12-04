@@ -1,4 +1,6 @@
 ---
+layout: chapter
+permalink: /chapters/ch-05-acorn/
 chapter: 5
 title: "Acorn"
 part: "2: The Wild"

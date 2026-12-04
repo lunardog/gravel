@@ -1,4 +1,6 @@
 ---
+layout: chapter
+permalink: /chapters/ch-04-gravel/
 chapter: 4
 title: "Gravel"
 part: "1: The City"

@@ -1,0 +1,31 @@
+title: Gravel Runs
+
+# Shown in the footer when set, e.g. https://www.patreon.com/yourname
+patreon_url: ""
+description: A novel in seventeen chapters.
+
+markdown: kramdown
+
+# Blog posts announce finished chapters. Chapters themselves are pages
+# (see the `layout` and `permalink` in each chapter's front matter).
+defaults:
+  - scope:
+      type: posts
+    values:
+      layout: post
+      permalink: /blog/:year/:month/:day/:title/
+
+# Chapters, character notes and the outline are pages. The other notes,
+# the comic folder and the project files stay out of the build.
+exclude:
+  - CLAUDE.md
+  - comic
+  - notes/loose-ideas.md
+  - notes/nine-point-structure.md
+  - notes/try-fail-outline.md
+  - notes/worldbuilding-glossary.md
+
+# Compile css/site.scss to a single expanded file, without a source map.
+sass:
+  style: expanded
+  sourcemap: never

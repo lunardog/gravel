@@ -1,4 +1,6 @@
 ---
+layout: chapter
+permalink: /chapters/ch-11-hell/
 chapter: 11
 title: "Hell"
 part: "3: The Humans"

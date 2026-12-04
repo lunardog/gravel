@@ -1,4 +1,6 @@
 ---
+layout: chapter
+permalink: /chapters/ch-08-stump/
 chapter: 8
 title: "Stump"
 part: "2: The Wild"
