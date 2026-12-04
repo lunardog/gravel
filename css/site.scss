@@ -22,6 +22,11 @@ html {
   background: $table;
 }
 
+// Bulma animates link colour, so links flash from its blue to our red on load.
+a {
+  transition: none;
+}
+
 body {
   font-family: $font-body;
   line-height: 1.5;
