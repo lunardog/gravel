@@ -1,4 +1,6 @@
 ---
+layout: chapter
+permalink: /chapters/ch-15-unleashed/
 chapter: 15
 title: "Unleashed"
 part: "4: The Escape"

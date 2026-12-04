@@ -1,4 +1,6 @@
 ---
+layout: chapter
+permalink: /chapters/ch-02-cats/
 chapter: 2
 title: "Cats"
 part: "1: The City"

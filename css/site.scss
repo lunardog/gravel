@@ -1,0 +1,186 @@
+---
+# Front matter makes Jekyll compile this file to css/site.css.
+---
+
+// Typewriter-inspired look, layered on top of Bulma.
+
+// Colors and fonts
+$table: #c9c4b8;
+$paper: #ffe;
+$ink: #222;
+$red: #c00;
+$font-body: ui-monospace, Menlo, Consolas, "Courier New", monospace;
+$font-display: "Special Elite", ui-monospace, Menlo, Consolas, "Courier New", monospace;
+
+html {
+  background: $table;
+}
+
+body {
+  font-family: $font-body;
+  line-height: 1.5;
+  color: $ink;
+  margin: 0;
+  padding: 60px 0;
+  transition: padding-top 0.4s ease;
+}
+
+// The paper card, with two sheets peeking out behind it.
+.paper {
+  background: $paper;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  margin: 40px auto 0;
+  max-width: 760px;
+  width: calc(100% - 32px);
+  min-height: 300px;
+  padding: 48px 56px;
+  position: relative;
+  transition: margin-top 0.4s ease;
+
+  @media (max-width: 1023px) {
+    margin-top: 20px; // Tablet: half the top margin.
+  }
+
+  &::before,
+  &::after {
+    content: "";
+    background: $paper;
+    height: 98%;
+    position: absolute;
+    width: 100%;
+    z-index: -1;
+  }
+
+  &::before {
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+    left: -5px;
+    top: 4px;
+    transform: rotate(-2.5deg);
+  }
+
+  &::after {
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.5);
+    right: -3px;
+    top: 1px;
+    transform: rotate(1.4deg);
+  }
+
+  // Links
+  a,
+  .content a {
+    color: $red;
+    text-decoration: none;
+
+    &:hover {
+      border-bottom: 3px solid $red;
+    }
+  }
+
+  // Headings use Special Elite; body text stays monospace.
+  h1,
+  h2,
+  h3,
+  .title {
+    font-family: $font-display;
+  }
+
+  .title,
+  .subtitle {
+    color: $ink;
+  }
+
+  .subtitle {
+    font-family: inherit;
+  }
+
+  .title {
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: underline;
+  }
+
+  h2.title {
+    font-size: 1.1rem;
+  }
+
+  // Lists of chapters and characters
+  ul.content li {
+    margin: 0.6rem 0;
+  }
+}
+
+// Mobile: only enough room for the shadow.
+@media (max-width: 600px) {
+  body {
+    padding-top: 0;
+  }
+
+  .paper {
+    margin-top: 5px;
+    padding: 16px 10px;
+  }
+
+  .site-title {
+    font-size: 1.5rem;
+    letter-spacing: 5px;
+  }
+}
+
+// Site header: centered title and text menu
+.site-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.site-title {
+  font-family: $font-display;
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 10px;
+  text-transform: uppercase;
+  text-shadow: 1px 0 1px #444;
+  margin-bottom: 16px;
+
+  a {
+    color: #000;
+  }
+}
+
+.site-nav {
+  a {
+    font-weight: bold;
+    margin: 0 10px;
+
+    &:hover,
+    &.is-active {
+      border-bottom: 4px solid $red;
+    }
+  }
+}
+
+// Home page intro
+.home-intro {
+  text-align: left;
+
+  p {
+    max-width: 40rem;
+  }
+}
+
+// Footer
+.site-footer {
+  margin-top: 80px;
+  text-align: center;
+  font-size: 0.9rem;
+
+  p {
+    margin-bottom: 0.4rem;
+  }
+
+  .footer-divider {
+    width: 60%;
+    margin: 0 auto 1.5rem;
+    border: 0;
+    border-top: 2px dashed $ink;
+  }
+}

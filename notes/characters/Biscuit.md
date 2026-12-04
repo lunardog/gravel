@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Biscuit"
+permalink: /characters/biscuit/
+---
 # Biscuit
 - Dachshund. Frenemy: Gravel's pal at the Academy; ambitious, cunning, competitive with Gravel, friendly when it suits him.
 - Gravel kept his distance, afraid Biscuit would pick up on his feline upbringing.

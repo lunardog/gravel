@@ -1,4 +1,6 @@
 ---
+layout: chapter
+permalink: /chapters/ch-09-alone/
 chapter: 9
 title: "Alone"
 part: "Midpoint"

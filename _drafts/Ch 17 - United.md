@@ -1,4 +1,6 @@
 ---
+layout: chapter
+permalink: /chapters/ch-17-united/
 chapter: 17
 title: "United"
 part: "4: The Escape"

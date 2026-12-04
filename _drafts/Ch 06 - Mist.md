@@ -1,4 +1,6 @@
 ---
+layout: chapter
+permalink: /chapters/ch-06-mist/
 chapter: 6
 title: "Mist"
 part: "2: The Wild"

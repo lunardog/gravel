@@ -1,4 +1,6 @@
 ---
+layout: chapter
+permalink: /chapters/ch-12-faith/
 chapter: 12
 title: "Faith"
 part: "3: The Humans"

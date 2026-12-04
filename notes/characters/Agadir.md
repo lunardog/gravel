@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Agadir"
+permalink: /characters/agadir/
+---
 # Agadir
 - Saba's boyfriend. All-black cat, white spot on the tip of his tail. Escapes in Ch. 1; returns later.
 - A spy, with his own spy network.

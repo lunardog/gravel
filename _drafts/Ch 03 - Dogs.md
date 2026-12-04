@@ -1,4 +1,6 @@
 ---
+layout: chapter
+permalink: /chapters/ch-03-dogs/
 chapter: 3
 title: "Dogs"
 part: "1: The City"

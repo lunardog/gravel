@@ -1,4 +1,6 @@
 ---
+layout: chapter
+permalink: /chapters/ch-13-blood/
 chapter: 13
 title: "Blood"
 part: "3: The Humans"
