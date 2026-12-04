@@ -5,6 +5,12 @@ patreon_url: ""
 description: A novel in seventeen chapters.
 
 markdown: kramdown
+kramdown:
+  smart_quotes: apos,apos,quot,quot   # Straight quotes, not curly
+  typographic_symbols:                # Output plain characters instead of symbols
+    hellip: "..."
+    mdash: "--"
+    ndash: "-"
 
 # Blog posts announce finished chapters. Chapters themselves are pages
 # (see the `layout` and `permalink` in each chapter's front matter).
