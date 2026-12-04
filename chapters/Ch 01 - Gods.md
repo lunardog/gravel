@@ -85,11 +85,11 @@ When a puppy is born, you can usually tell if it's gifted or not by looking at t
 
 The question hit me like pigeon droppings on a sunny day. My ears drooped. Why did she have to ask that particular question, why so soon?
 
-"I don't know madam, your holiness," I mumbled. "They passed away when I was too little to remember."
+"I don't know madam, your holiness," I mumbled. "They got sick and died when I was too little to remember."
 
 Her eyes locked on me, as if she was trying to read my entire life story directly from inside my head. Could she?
 
-"Shame," she said. "I hope they weren't killed by cats or something."
+"Shame," she said, "I bet it was one of those cat-transmitted diseases."
 
 A hot flash spread from my tail to my head and came out of my nostrils as musky, humid air. I quickly held my breath to hide it from the Abbess's all-sniffing nose. Her nostrils twitched, just once.
 

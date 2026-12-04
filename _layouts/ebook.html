@@ -53,7 +53,34 @@ layout: default
 
   prev.addEventListener('click', function () { go(currentPage() - 1); });
   next.addEventListener('click', function () { go(currentPage() + 1); });
-  view.addEventListener('scroll', update);
+  // After the user stops scrolling sideways, ease to the nearest page.
+  var snapTimer, glideId;
+  // Scroll to a position over a short time, slowing down at the end (ease out).
+  function glideTo(left, duration) {
+    var start = view.scrollLeft;
+    var change = left - start;
+    var began = null;
+    cancelAnimationFrame(glideId);
+    function step(now) {
+      if (began === null) { began = now; }
+      var p = Math.min((now - began) / duration, 1);
+      var eased = p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+      view.scrollLeft = start + change * eased;
+      if (p < 1) { glideId = requestAnimationFrame(step); }
+    }
+    glideId = requestAnimationFrame(step);
+  }
+  function snap() {
+    var target = Math.round(view.scrollLeft / pageWidth());
+    if (Math.abs(view.scrollLeft - target * pageWidth()) > 1) {
+      glideTo(target * pageWidth(), 600);
+    }
+  }
+  view.addEventListener('scroll', function () {
+    update();
+    clearTimeout(snapTimer);
+    snapTimer = setTimeout(snap, 150);
+  });
   window.addEventListener('resize', update);
   view.addEventListener('keydown', function (event) {
     if (event.key === 'ArrowRight') { event.preventDefault(); go(currentPage() + 1); }
