@@ -1,8 +1,8 @@
 ---
 layout: default
-title: Home
+title: Cover
 ---
-<img class="home-banner" src="{{ '/img/banner.jpeg' | relative_url }}" alt="Gravel Runs banner" width="1200" height="300">
+<div class="home-banner" role="img" aria-label="Gravel Runs banner" style="background-image: url('{{ '/img/banner.jpeg' | relative_url }}')"></div>
 <div class="home-intro">
   <p class="is-size-6">A post-apocalyptic, soft sci-fi, coming-of-age story of a dog.</p>
   <p class="is-size-6 mt-4">The ancient Gods built the City and everything in it, then disappeared. Now the Cats and Dogs are left to figure things out. Gravel, an adolescent mongrel, is caught up in growing trouble as he tries to work out who he is in this strange new world.</p>

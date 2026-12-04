@@ -114,7 +114,6 @@ body {
 
   .title {
     font-weight: bold;
-    text-transform: uppercase;
   }
 
   h2.title {
@@ -163,7 +162,6 @@ body {
   font-size: 2rem;
   font-weight: bold;
   letter-spacing: 10px;
-  text-transform: uppercase;
   text-shadow: 1px 0 1px #444;
   margin-bottom: 16px;
 
@@ -189,13 +187,22 @@ body {
   color: #7a6b56 !important;
 }
 
-// Home page banner, with rounded corners
+// Home page banner: the image is the background, scaled to cover the box.
 .home-banner {
+  background-position: 55%;
+  background-size: cover;
   border-radius: 12px;
-  display: block;
-  height: auto;
+  height: 166px;
   margin-bottom: 32px;
-  width: 100%;
+  transition: height 0.4s ease;
+
+  @media (max-width: 1023px) { // Tablet
+    height: 240px;
+  }
+
+  @media (max-width: 600px) { // Mobile
+    height: 360px;
+  }
 }
 
 // Home page intro
