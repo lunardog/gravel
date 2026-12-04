@@ -24,3 +24,77 @@ after: "The Temple is gone; the Cat–Dog war has started because of him; he's i
 ---
 ## Chapter 2: Cats
 
+
+I had a plan.
+
+I want to say that first, because of how things went later. I had a plan, and it was a good plan, and I came up with it all by myself in about one heartbeat, standing in the rain over my sister with every dog in the City showing me their teeth.
+
+Here's what I could see. In front of me, the Abbess. Around her, at least two dozen wet dogs. Sarge by the main entrance. Behind me, the burning Temple. Left and right, the rusty old cars, sitting in the rain like they always did.
+
+And right in front of my nose, two gray paws as big as my head.
+
+The Abbess was the biggest dog in the forecourt. She was also the slowest. She stood with her front paws wide apart, the way big old dogs do, and her long fur hung down from her chest like a wet curtain. Under that curtain there was a dark space just about the size of a pup.
+
+I looked up. She was looking down at us, her nose so close I could feel her breath. Then I looked at her paws again. Then I put my mouth against Saba's wet ear.
+
+"What do you think?" I whispered. "Over-Under?"
+
+For a moment she didn't move. Then I felt her ears go up against my chin. Her shaking stopped, and her back legs gathered under her.
+
+"I go Over," she whispered back. "You Under."
+
+"Back away from the vermin, pup," the Abbess said. Not loud. She didn't need to be loud.
+
+I stood up and took one step toward her.
+
+Saba went Over.
+
+One white sock on my back, one push, and she was flying, straight up through the rain, a small dark shape against the burning dome. The Abbess's eyes went up after her. So did everyone else's.
+
+I went Under.
+
+I threw myself forward on my belly and slid. The concrete was slick with old mud, and I didn't even have to push. I went right under the Abbess's chin, between her front paws, through the curtain of wet gray fur that smelled of smoke and old dog. For a moment it was dark under there, and almost dry, and almost quiet.
+
+Above me, Saba landed on the Abbess's head.
+
+I know because the Abbess screamed, and the whole big body above me jerked so hard I thought she would sit on me. She shook her head, but Saba held on to the fur behind her neck and didn't let go.
+
+Then the other dogs moved.
+
+I don't think any of them thought about it. They saw a cat, and they jumped. That's all. The patrol dogs first, then everyone. They jumped at the cat, and the cat was on the Abbess's head, so they jumped at the Abbess's head.
+
+The Abbess fought back. She shook her head so hard that her ears cracked like wet laundry. She snapped left and right, at anything with teeth, and anything with teeth snapped back. Someone yelped. Someone else yelped louder. A cadet flew past me and rolled across the concrete. The Abbess was roaring, and Sarge was barking orders that nobody could hear over the rain.
+
+Nobody was looking down. Nobody was looking at me.
+
+I crawled out the back, between her hind legs, into the middle of the fight. Dogs everywhere. Legs everywhere. Rain so thick I could only see as far as the next tail.
+
+"Saba!"
+
+I didn't see her jump down. One moment she was a dark lump on top of the Abbess's head, and the next she was a gray streak on the concrete next to me, flat to the ground, her ears pressed back, her white socks black with ash and mud.
+
+"That," she said, "was a stupid idea."
+
+"It worked."
+
+"Still, a stupid idea."
+
+Behind us, the Abbess shook off the last dog with a roar. Her nose went up into the rain and sniffed.
+
+We didn't wait for it to find us. Low, from one pair of legs to the next, then flat on our bellies and under the first car. Then the next one. Nobody looked under the cars.
+
+A few cars down, we were up a tree that had grown from a crack in the concrete.
+
+Below us, dogs were scrambling all over the forecourt. The Abbess stood in the middle of it all, soaked and gray.
+
+"Find him!" she roared. "Find the traitor!"
+
+By the main entrance, Sarge was rallying the patrol dogs.
+
+One pair of them ran right past our tree. Neither of them looked up.
+
+"How dumb are they?" Saba whispered.
+
+"They don't know I can climb."
+
+"Oh."
