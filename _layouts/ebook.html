@@ -1,0 +1,65 @@
+---
+layout: default
+---
+<article class="ebook">
+  <header class="ebook-head">
+    <a href="{{ '/chapters/' | relative_url }}" class="ebook-back is-1 is-font-heading" aria-label="Back to chapters"><</a>
+    <div>
+      <p class="subtitle is-6 has-text-grey">Chapter {{ page.chapter }}</p>
+      <h1 class="title is-font-heading">{{ page.title }}</h1>
+    </div>
+  </header>
+
+  <div class="ebook-viewport" id="ebook-viewport" tabindex="0" aria-label="Chapter text, one page per screen">
+    <div class="content ebook-pages">
+      {{ content }}
+    </div>
+  </div>
+
+  <nav class="ebook-nav is-font-heading" aria-label="Page navigation">
+    <button type="button" id="ebook-prev" aria-label="Previous page">< Previous</button>
+    <span class="ebook-status">Page <span id="ebook-current">1</span> of <span id="ebook-total">1</span></span>
+    <button type="button" id="ebook-next" aria-label="Next page">Next ></button>
+  </nav>
+</article>
+
+<script>
+(function () {
+  var view = document.getElementById('ebook-viewport');
+  if (!view) { return; }
+  var prev = document.getElementById('ebook-prev');
+  var next = document.getElementById('ebook-next');
+  var current = document.getElementById('ebook-current');
+  var total = document.getElementById('ebook-total');
+
+  // One page is one viewport width; the text flows into extra columns to the right.
+  function pageWidth() { return view.clientWidth; }
+  function pageCount() { return Math.max(1, Math.round(view.scrollWidth / pageWidth())); }
+  function currentPage() { return Math.round(view.scrollLeft / pageWidth()); }
+
+  function go(index) {
+    var last = pageCount() - 1;
+    index = Math.min(Math.max(index, 0), last);
+    view.scrollTo({ left: index * pageWidth(), behavior: 'smooth' });
+  }
+
+  function update() {
+    var index = currentPage();
+    current.textContent = index + 1;
+    total.textContent = pageCount();
+    prev.disabled = index <= 0;
+    next.disabled = index >= pageCount() - 1;
+  }
+
+  prev.addEventListener('click', function () { go(currentPage() - 1); });
+  next.addEventListener('click', function () { go(currentPage() + 1); });
+  view.addEventListener('scroll', update);
+  window.addEventListener('resize', update);
+  view.addEventListener('keydown', function (event) {
+    if (event.key === 'ArrowRight') { event.preventDefault(); go(currentPage() + 1); }
+    if (event.key === 'ArrowLeft') { event.preventDefault(); go(currentPage() - 1); }
+  });
+
+  update();
+})();
+</script>

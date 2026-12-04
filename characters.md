@@ -7,6 +7,10 @@ characters:
     image: "/img/characters/gravel.png"
     alt: "Gravel"
     bio: "Adolescent poodle-terrier mix. Devout and eager to serve the Gods. Has few friends."
+  - name: "The Gods"
+    image: "/img/characters/gods.png"
+    alt: "Statue of the Gods"
+    bio: "Mysterious entities who created the City and disappeared, leaving cats and dogs with the Gift."
   - name: "Saba"
     image: "/img/characters/saba.png"
     alt: "Saba"
@@ -31,16 +35,8 @@ characters:
     image: "/img/characters/dobermans.png"
     alt: "Buksi and Bramble"
     bio: "Doberman brother and sister who guard the Temple entrance."
-  - name: "Momma"
-    image: "/img/characters/momma.png"
-    alt: "Momma"
-    bio: "The cat who raised Gravel and Saba."
-  - name: "The Gods"
-    image: "/img/characters/gods.png"
-    alt: "Statue of the Gods"
-    bio: "Mysterious entities who created the City and disappeared, leaving cats and dogs with the Gift."
 ---
-<h1 class="title">Characters</h1>
+<h1 class="title is-font-heading">Characters</h1>
 
 <div class="columns is-multiline">
 {% for c in page.characters %}

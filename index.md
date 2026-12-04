@@ -2,11 +2,13 @@
 layout: default
 title: Home
 ---
+<img class="home-banner" src="{{ '/img/banner.jpeg' | relative_url }}" alt="Gravel Runs banner" width="1200" height="300">
 <div class="home-intro">
-  <p class="subtitle is-5">A novel in four parts.</p>
-  <p class="is-size-5 mt-4">Step into a world after the end, where animals live among the ruins of the old one and have formed a new culture that reveres its remnants. This post-apocalyptic, soft sci-fi coming-of-age story is told by talking animals as they grow up, make mistakes and search for something to believe in. It touches upon religious topics through metaphor, so faith here is a question, not an answer.</p>
-  <p class="is-size-6 has-text-grey mt-2">Chapters are being added one by one.</p>
+  <p class="is-size-6">A post-apocalyptic, soft sci-fi, coming-of-age story of a dog.</p>
+  <p class="is-size-6 mt-4">The ancient Gods built the City and everything in it, then disappeared. Now the Cats and Dogs are left to figure things out. Gravel, an adolescent mongrel, is caught up in growing trouble as he tries to work out who he is in this strange new world.</p>
+  <p class="is-size-6 mt-4 has-text-grey">Chapters are being added as they are written.<br/>Plot details may change.</p>
+  <p class="has-text-centered mt-6 mb-3 is-size-3 is-font-heading"><a href="{{ '/chapters/' | relative_url }}">Start here -></a></p>
   <div class="has-text-centered mt-4">
-    <img src="{{ '/img/viewer-discretion.svg' | relative_url }}" alt="Content warning: viewer discretion is advised" width="240" height="60">
+    <img src="{{ '/img/viewer-discretion.svg' | relative_url }}" alt="Warning: the following content may contain elements that are not suitable for some audiences. Viewer discretion is advised." width="360" height="195">
   </div>
 </div>

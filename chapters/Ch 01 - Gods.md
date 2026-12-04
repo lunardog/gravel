@@ -1,5 +1,5 @@
 ---
-layout: chapter
+layout: ebook
 permalink: /chapters/ch-01-gods/
 chapter: 1
 title: "Gods"

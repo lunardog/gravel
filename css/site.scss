@@ -8,12 +8,23 @@
 $table: #c9c4b8;
 $paper: #ffe;
 $ink: #222;
+$heading: #4a463e; // Softer than the body ink, for headings.
 $red: #c00;
 $font-body: ui-monospace, Menlo, Consolas, "Courier New", monospace;
 $font-display: "Special Elite", ui-monospace, Menlo, Consolas, "Courier New", monospace;
 
+// Use on any element that should be set in the heading font.
+.is-font-heading {
+  font-family: $font-display;
+}
+
 html {
   background: $table;
+}
+
+// Bulma animates link colour, so links flash from its blue to our red on load.
+a {
+  transition: none;
 }
 
 body {
@@ -22,24 +33,20 @@ body {
   color: $ink;
   margin: 0;
   padding: 60px 0;
-  transition: padding-top 0.4s ease;
 }
 
 // The paper card, with two sheets peeking out behind it.
 .paper {
   background: $paper;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
-  margin: 40px auto 0;
+  margin: 0 auto;
   max-width: 760px;
   width: calc(100% - 32px);
-  min-height: 300px;
-  padding: 48px 56px;
+  // At least the screen height, minus the outer spacing (60px top and bottom) and the padding (24px top and bottom).
+  min-height: calc(100vh - 168px);
+  min-height: calc(100dvh - 168px);
+  padding: 24px 40px;
   position: relative;
-  transition: margin-top 0.4s ease;
-
-  @media (max-width: 1023px) {
-    margin-top: 20px; // Tablet: half the top margin.
-  }
 
   &::before,
   &::after {
@@ -84,9 +91,21 @@ body {
     font-family: $font-display;
   }
 
-  .title,
+  .title {
+    color: $heading;
+  }
+
   .subtitle {
     color: $ink;
+  }
+
+  .content h1,
+  .content h2,
+  .content h3,
+  .content h4,
+  .content h5,
+  .content h6 {
+    color: $heading;
   }
 
   .subtitle {
@@ -96,7 +115,6 @@ body {
   .title {
     font-weight: bold;
     text-transform: uppercase;
-    text-decoration: underline;
   }
 
   h2.title {
@@ -110,14 +128,23 @@ body {
 }
 
 // Mobile: only enough room for the shadow.
-@media (max-width: 600px) {
+// Tablet and mobile: same outer spacing on every layout.
+@media (max-width: 1023px) {
   body {
-    padding-top: 0;
+    padding: 20px 0;
   }
 
   .paper {
-    margin-top: 5px;
-    padding: 16px 10px;
+    min-height: calc(100vh - 88px); // Outer spacing 20px top and bottom, padding 24px.
+    min-height: calc(100dvh - 88px);
+  }
+}
+
+@media (max-width: 600px) {
+  .paper {
+    min-height: calc(100vh - 72px); // Outer spacing 20px top and bottom, padding 16px.
+    min-height: calc(100dvh - 72px);
+    padding: 16px 16px;
   }
 
   .site-title {
@@ -133,7 +160,6 @@ body {
 }
 
 .site-title {
-  font-family: $font-display;
   font-size: 2rem;
   font-weight: bold;
   letter-spacing: 10px;
@@ -158,12 +184,153 @@ body {
   }
 }
 
+// Bulma's grey text, warmed to match the paper. Bulma marks this class !important, so this does too.
+.has-text-grey {
+  color: #7a6b56 !important;
+}
+
+// Home page banner, with rounded corners
+.home-banner {
+  border-radius: 12px;
+  display: block;
+  height: auto;
+  margin-bottom: 32px;
+  width: 100%;
+}
+
 // Home page intro
 .home-intro {
   text-align: left;
 
   p {
     max-width: 40rem;
+  }
+}
+
+// E-book reader (layout: ebook). The text is split into columns, one
+// viewport wide each, and the viewport scrolls sideways from page to page.
+// Reader: no menu or footer. The paper fills the window, leaving room
+// around it for the table background and the sheets behind it.
+body.is-ebook {
+  .paper {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    height: calc(100vh - 120px); // Body padding is 60px top and bottom.
+    height: calc(100dvh - 120px);
+    margin: 0 auto;
+    padding: 24px 40px;
+  }
+}
+
+// Tablet and mobile: the paper leaves the same 20px outside it as other pages.
+@media (max-width: 1023px) {
+  body.is-ebook .paper {
+    height: calc(100vh - 40px);
+    height: calc(100dvh - 40px);
+  }
+}
+
+.ebook {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.ebook-head {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+
+  .title,
+  .subtitle {
+    margin-bottom: 0;
+  }
+}
+
+// The back arrow is a text arrow in Special Elite.
+.ebook-back {
+  border-bottom: 0 !important;
+  flex: none;
+  font-size: 2.4rem;
+  line-height: 1;
+
+  // Thicker strokes without changing the width, so the text beside it doesn't move.
+  &:hover {
+    -webkit-text-stroke: 0.04em currentColor;
+  }
+}
+
+.ebook-viewport {
+  --ebook-pad: 40px;
+  flex: 1;
+  min-height: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  position: relative;
+
+  &:focus-visible {
+    outline: 2px solid $red;
+    outline-offset: 2px;
+  }
+
+  // Keep headings from being split across pages.
+  h1, h2, h3, h4, blockquote, img {
+    break-inside: avoid;
+  }
+
+  h1, h2, h3, h4 {
+    break-after: avoid;
+  }
+}
+
+.ebook-pages {
+  bottom: 0;
+  box-sizing: border-box;
+  columns: 1;
+  column-fill: auto;
+  column-gap: calc(var(--ebook-pad) * 2); // Gap = the side padding on both pages, so each page is exactly one viewport wide.
+  left: 0;
+  padding: 36px var(--ebook-pad);
+  position: absolute;
+  right: 0;
+  top: 0;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.ebook-nav {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+
+  button {
+    background: none;
+    border: 2px solid $ink;
+    border-radius: 6px;
+    color: $ink;
+    cursor: pointer;
+    font: inherit;
+    padding: 4px 12px;
+
+    &:not(:disabled):hover {
+      background: $ink;
+      color: $paper;
+    }
+
+    &:disabled {
+      opacity: 0.35;
+      cursor: default;
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .ebook-viewport {
+    --ebook-pad: 20px;
   }
 }
 
@@ -182,5 +349,60 @@ body {
     margin: 0 auto 1.5rem;
     border: 0;
     border-top: 2px dashed $ink;
+  }
+}
+
+// Dark mode: the table and paper turn dark and the text turns light.
+$dark-table: #1f1e1b;
+$dark-paper: #2b2a26;
+$dark-ink: #e6e4dc;
+$dark-heading: #c9c6bd; // A little darker than the body text.
+
+@media (prefers-color-scheme: dark) {
+  html {
+    background: $dark-table;
+  }
+
+  body {
+    color: $dark-ink;
+  }
+
+  .paper {
+    background: $dark-paper;
+    color: $dark-ink;
+
+    &::before,
+    &::after {
+      background: $dark-paper;
+    }
+
+    .subtitle,
+    .site-title a {
+      color: $dark-ink;
+    }
+
+    .title,
+    .content h1,
+    .content h2,
+    .content h3,
+    .content h4,
+    .content h5,
+    .content h6 {
+      color: $dark-heading;
+    }
+  }
+
+  .ebook-nav button {
+    border-color: $dark-ink;
+    color: $dark-ink;
+
+    &:not(:disabled):hover {
+      background: $dark-ink;
+      color: $dark-paper;
+    }
+  }
+
+  .site-footer .footer-divider {
+    border-top-color: $dark-ink;
   }
 }
