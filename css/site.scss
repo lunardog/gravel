@@ -140,9 +140,13 @@ body {
 }
 
 @media (max-width: 600px) {
+  body {
+    padding: 10px 0;
+  }
+
   .paper {
-    min-height: calc(100vh - 72px); // Outer spacing 20px top and bottom, padding 16px.
-    min-height: calc(100dvh - 72px);
+    min-height: calc(100vh - 52px); // Outer spacing 10px top and bottom, padding 16px.
+    min-height: calc(100dvh - 52px);
     padding: 16px 16px;
   }
 
@@ -321,7 +325,12 @@ body.is-ebook {
     color: $ink;
     cursor: pointer;
     font: inherit;
-    padding: 4px 12px;
+    font-weight: bold;
+    padding: 6px 12px 2px; // Special Elite sits high in its line, so more space on top.
+
+    @media (max-width: 600px) { // Mobile
+      border-radius: 30%;
+    }
 
     &:not(:disabled):hover {
       background: $ink;
@@ -335,9 +344,21 @@ body.is-ebook {
   }
 }
 
+// Mobile reader: less space around the text.
 @media (max-width: 600px) {
+  body.is-ebook .paper {
+    height: calc(100vh - 20px); // Outer spacing 10px top and bottom.
+    height: calc(100dvh - 20px);
+    padding: 12px;
+  }
+
   .ebook-viewport {
-    --ebook-pad: 20px;
+    --ebook-pad: 12px;
+  }
+
+  .ebook-pages {
+    padding-bottom: 12px;
+    padding-top: 12px;
   }
 }
 
