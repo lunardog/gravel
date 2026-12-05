@@ -4,4 +4,10 @@
   {% if site.patreon_url and site.patreon_url != "" %}
   <p><a href="{{ site.patreon_url }}">Patreon</a></p>
   {% endif %}
+  {% if page.license_note %}
+  <p class="site-license">
+    <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" width="88" height="31"></a><br>
+    This work is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+  </p>
+  {% endif %}
 </footer>
