@@ -53,33 +53,48 @@ layout: default
 
   prev.addEventListener('click', function () { go(currentPage() - 1); });
   next.addEventListener('click', function () { go(currentPage() + 1); });
-  // After the user stops scrolling sideways, ease to the nearest page.
-  var snapTimer, glideId;
-  // Scroll to a position over a short time, slowing down at the end (ease out).
-  function glideTo(left, duration) {
+  // Gravity: when the user lets go, the text falls to the nearest page, speeding up as it goes.
+  var snapTimer, glideId, gliding = false;
+  var FALL_MS = 450;
+
+  // Move to a position, starting from rest and accelerating (ease in, like falling).
+  function fallTo(left) {
     var start = view.scrollLeft;
     var change = left - start;
     var began = null;
+    gliding = true;
     cancelAnimationFrame(glideId);
     function step(now) {
       if (began === null) { began = now; }
-      var p = Math.min((now - began) / duration, 1);
-      var eased = p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
-      view.scrollLeft = start + change * eased;
-      if (p < 1) { glideId = requestAnimationFrame(step); }
+      var p = Math.min((now - began) / FALL_MS, 1);
+      view.scrollLeft = start + change * p * p * p;
+      if (p < 1) { glideId = requestAnimationFrame(step); } else { gliding = false; }
     }
     glideId = requestAnimationFrame(step);
   }
-  function snap() {
+
+  function settle() {
+    if (gliding) { return; }
     var target = Math.round(view.scrollLeft / pageWidth());
     if (Math.abs(view.scrollLeft - target * pageWidth()) > 1) {
-      glideTo(target * pageWidth(), 600);
+      fallTo(target * pageWidth());
     }
   }
+
+  // Touch: settle as soon as the finger lifts. Trackpad and mouse wheel: settle once scrolling pauses.
+  view.addEventListener('touchstart', function () {
+    cancelAnimationFrame(glideId);
+    gliding = false;
+    clearTimeout(snapTimer);
+  }, { passive: true });
+  view.addEventListener('touchend', function () {
+    clearTimeout(snapTimer);
+    settle();
+  }, { passive: true });
   view.addEventListener('scroll', function () {
     update();
     clearTimeout(snapTimer);
-    snapTimer = setTimeout(snap, 150);
+    snapTimer = setTimeout(settle, 150);
   });
   window.addEventListener('resize', update);
   view.addEventListener('keydown', function (event) {
