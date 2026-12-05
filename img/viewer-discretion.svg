@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="712" height="386" viewBox="0 0 712 386" role="img" aria-label="Warning: the following content may contain elements that are not suitable for some audiences. Viewer discretion is advised.">
   <style>
-    .border { fill: none; stroke: #c00; }
-    .warn { fill: #c00; font-family: Eurostile, 'Arial Black', Impact, sans-serif; font-weight: bold; text-anchor: middle; }
+    .border { fill: none; stroke: #D34128; }
+    .warn { fill: #fff; font-family: Eurostile, 'Arial Black', Impact, sans-serif; font-weight: bold; text-anchor: middle; }
   </style>
-  <rect class="border" x="3" y="3" width="706" height="380" rx="28" stroke-width="3"/>
-  <rect class="border" x="13" y="13" width="686" height="360" rx="18" stroke-width="1.5"/>
   <text class="warn" x="356" y="106" font-size="58" textLength="292" lengthAdjust="spacingAndGlyphs">WARNING</text>
   <text class="warn" x="356" y="175" font-size="25" textLength="426" lengthAdjust="spacingAndGlyphs">THE FOLLOWING CONTENT MAY</text>
   <text class="warn" x="356" y="214" font-size="25" textLength="483" lengthAdjust="spacingAndGlyphs">CONTAIN ELEMENTS THAT ARE NOT</text>
