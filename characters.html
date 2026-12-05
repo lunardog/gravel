@@ -43,3 +43,11 @@ characters:
   {% include character.html c=c %}
 {% endfor %}
 </div>
+
+<script>
+// Each photo gets a random tilt of up to 3 degrees either way, as if glued down by hand.
+document.querySelectorAll('.photo').forEach(function (photo) {
+  var tilt = Math.random() * 6 - 3;
+  photo.style.transform = 'rotate(' + tilt.toFixed(1) + 'deg)';
+});
+</script>

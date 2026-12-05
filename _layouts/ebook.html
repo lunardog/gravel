@@ -4,10 +4,7 @@ layout: default
 <article class="ebook">
   <header class="ebook-head">
     <a href="{{ '/chapters/' | relative_url }}" class="ebook-back is-1 is-font-heading" aria-label="Back to chapters"><</a>
-    <div>
-      <p class="subtitle is-6 has-text-grey">Chapter {{ page.chapter }}</p>
-      <h1 class="title is-font-heading">{{ page.title }}</h1>
-    </div>
+      <h1 class="title is-font-heading">Ch {{ page.chapter }}: {{ page.title }}</h1>
   </header>
 
   <div class="ebook-viewport" id="ebook-viewport" tabindex="0" aria-label="Chapter text, one page per screen">
@@ -31,6 +28,14 @@ layout: default
   var next = document.getElementById('ebook-next');
   var current = document.getElementById('ebook-current');
   var total = document.getElementById('ebook-total');
+
+  // Remember the reader's page for this chapter (per browser). Read it before any scrolling.
+  var KEY = 'ebook-page:' + location.pathname;
+  var resumeAt = NaN;
+  try { resumeAt = parseInt(localStorage.getItem(KEY), 10); } catch (e) {}
+  function save(index) {
+    try { localStorage.setItem(KEY, String(index)); } catch (e) {}
+  }
 
   // One page is one viewport width; the text flows into extra columns to the right.
   function pageWidth() { return view.clientWidth; }
@@ -93,6 +98,7 @@ layout: default
   }, { passive: true });
   view.addEventListener('scroll', function () {
     update();
+    save(currentPage());
     clearTimeout(snapTimer);
     snapTimer = setTimeout(settle, 150);
   });
@@ -100,6 +106,14 @@ layout: default
   view.addEventListener('keydown', function (event) {
     if (event.key === 'ArrowRight') { event.preventDefault(); go(currentPage() + 1); }
     if (event.key === 'ArrowLeft') { event.preventDefault(); go(currentPage() - 1); }
+  });
+
+  // Once the text has laid out, return to the saved page without animation.
+  window.addEventListener('load', function () {
+    if (!isNaN(resumeAt) && resumeAt > 0) {
+      view.scrollLeft = Math.min(resumeAt, pageCount() - 1) * pageWidth();
+    }
+    update();
   });
 
   update();
