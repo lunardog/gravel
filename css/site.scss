@@ -7,6 +7,7 @@
 // Colors and fonts
 $table: #c9c4b8;
 $paper: #ffe;
+$social-button: #7a6b56; // Footer social buttons.
 $ink: #222;
 $heading: #4a463e; // Softer than the body ink, for headings.
 $red: #D34128;
@@ -45,6 +46,14 @@ body {
   color: $ink;
   margin: 0;
   padding: 60px 0;
+}
+
+// Paper grain: noise in shades of the paper colour, drawn as the card's background.
+// It sits under the text, so the text stays fully readable.
+.paper.noise-texture {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.78' numOctaves='3' seed='1' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.32  0 0 0 0 0.28  0 0 0 0 0.22  0 0 0 -0.7 0.4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='d'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.3  0 0 0 0 0.26  0 0 0 0 0.2  0 0 0 -30 7.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' opacity='0.75' filter='url(%23d)'/%3E%3Cfilter id='l'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5' numOctaves='2' seed='23' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 30 -22.8'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' opacity='0.6' filter='url(%23l)'/%3E%3C/svg%3E");
+  background-size: 256px 256px, 400px 400px;
+  background-repeat: repeat;
 }
 
 // The paper card, with two sheets peeking out behind it.
@@ -136,6 +145,12 @@ body {
   ul.content li {
     margin: 0.6rem 0;
   }
+}
+
+.paper.noise-texture::before,
+.paper.noise-texture::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.78' numOctaves='3' seed='1' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.32  0 0 0 0 0.28  0 0 0 0 0.22  0 0 0 -0.7 0.4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='d'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.3  0 0 0 0 0.26  0 0 0 0 0.2  0 0 0 -30 7.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' opacity='0.75' filter='url(%23d)'/%3E%3Cfilter id='l'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5' numOctaves='2' seed='23' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 0.99  0 0 0 0 0.96  0 0 0 30 -22.8'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' opacity='0.6' filter='url(%23l)'/%3E%3C/svg%3E");
+  background-size: 256px 256px, 400px 400px;
 }
 
 // Mobile: only enough room for the shadow.
@@ -415,6 +430,34 @@ body.is-ebook {
     border: 0;
     border-top: 2px dashed $ink;
   }
+
+  // Bulma's rounded buttons are pills; equal width and height makes them circles.
+  .site-social {
+    margin-bottom: 0.75rem;
+
+    .button {
+      width: 3.75em;
+      height: 3.75em;
+      padding: 0;
+      transition: none;
+      opacity: 0.5;
+      background-color: transparent !important;
+      border: 2px solid $social-button !important;
+      color: $social-button;
+
+      &:hover {
+        background-color: $social-button !important;
+        border-color: $social-button !important;
+        color: $paper;
+        opacity: 1;
+      }
+    }
+
+    .icon i {
+      font-size: 1.5rem;
+    }
+  }
+
 }
 
 
@@ -430,6 +473,17 @@ body.is-ebook {
   .paper {
     background: $dark-paper;
     color: $dark-ink;
+
+    &.noise-texture {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.78' numOctaves='3' seed='1' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.1 0.62'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='d'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -30 7.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' opacity='0.6' filter='url(%23d)'/%3E%3C/svg%3E");
+      background-size: 256px 256px, 400px 400px;
+
+      &::before,
+      &::after {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.78' numOctaves='3' seed='1' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.1 0.62'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='d'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -30 7.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' opacity='0.6' filter='url(%23d)'/%3E%3C/svg%3E");
+        background-size: 256px 256px, 400px 400px;
+      }
+    }
 
     &::before,
     &::after {

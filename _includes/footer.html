@@ -1,7 +1,22 @@
 <footer class="site-footer">
   <hr class="footer-divider">
-  <p>&copy; Copyright by Lunardog</p>
-  {% if site.patreon_url and site.patreon_url != "" %}
-  <p><a href="{{ site.patreon_url }}">Patreon</a></p>
-  {% endif %}
+  <div class="columns">
+    <div class="column is-8 has-text-left">
+      <p>Copyright by <a href="https://www.patreon.com/cw/lunardog">Lunardog</a></p>
+      {% if site.patreon_url and site.patreon_url != "" %}
+      <p><a href="{{ site.patreon_url }}">Patreon</a></p>
+      {% endif %}
+      <p class="site-license">
+        <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" width="88" height="31"></a><br>
+        This work is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+      </p>
+    </div>
+    <div class="column is-4 has-text-left">
+      <div class="buttons site-social">
+        <a class="button is-rounded is-small" href="https://www.patreon.com/cw/lunardog" target="_blank" rel="noopener" aria-label="Lunardog on Patreon" title="Patreon"><span class="icon"><i class="fa-brands fa-patreon" aria-hidden="true"></i></span></a>
+        <a class="button is-rounded is-small" href="https://writing.exchange/@lunardog" rel="me noopener" target="_blank" aria-label="Lunardog on Mastodon" title="Mastodon"><span class="icon"><i class="fa-brands fa-mastodon" aria-hidden="true"></i></span></a>
+        <a class="button is-rounded is-small" href="https://github.com/lunardog/" target="_blank" rel="noopener" aria-label="Lunardog on GitHub" title="GitHub"><span class="icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span></a>
+      </div>
+    </div>
+  </div>
 </footer>
