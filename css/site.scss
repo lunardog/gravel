@@ -9,7 +9,7 @@ $table: #c9c4b8;
 $paper: #ffe;
 $ink: #222;
 $heading: #4a463e; // Softer than the body ink, for headings.
-$red: #c00;
+$red: #D34128;
 $font-body: ui-monospace, Menlo, Consolas, "Courier New", monospace;
 $font-display: "Special Elite", ui-monospace, Menlo, Consolas, "Courier New", monospace;
 
@@ -383,10 +383,20 @@ body.is-ebook {
 // Characters: photos glued to the page, with a white frame and a soft shadow.
 .photo {
   background: linear-gradient(-45deg, $photo-frame, #fff, $photo-frame);
+  display: inline-block; // Shrink to fit the picture.
   border: 2px solid white;
   padding: 4px;
   box-shadow: 0 3px 4px rgba(0, 0, 0, 0.35);
   // transition: transform 0.3s ease;
+}
+
+// Viewer warning: a red frame drawn in CSS, with slightly rounded corners.
+.photo .warning {
+  background: $red;
+  border: 2px solid $red;
+  border-radius: 2px;
+  height: auto;
+  width: 360px; // Bulma sets images to full width; keep the warning at its own size.
 }
 
 // Footer
