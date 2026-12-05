@@ -1,6 +1,6 @@
 # The full chapter list, in order, grouped into the four parts.
 # A chapter is linked once its page is in chapters/; while it is still in _drafts/ it shows its title only.
-- part: "Part 1: The City"
+- part: "Part 1"
   chapters:
     - number: 1
       title: Gods
@@ -10,7 +10,7 @@
       title: Dogs
     - number: 4
       title: Gravel
-- part: "Part 2: The Wild"
+- part: "Part 2"
   chapters:
     - number: 5
       title: Acorn
@@ -20,9 +20,11 @@
       title: Rock
     - number: 8
       title: Stump
+- part: "Interlude"
+  chapters:
     - number: 9
       title: Alone
-- part: "Part 3: The Humans"
+- part: "Part 3"
   chapters:
     - number: 10
       title: Heaven
@@ -32,7 +34,7 @@
       title: Faith
     - number: 13
       title: Blood
-- part: "Part 4: The Escape"
+- part: "Part 4"
   chapters:
     - number: 14
       title: Unholy

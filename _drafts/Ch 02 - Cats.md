@@ -39,7 +39,7 @@ The Abbess was the biggest dog in the forecourt. She was also the slowest. She s
 
 I looked up. She was looking down at us, her nose so close I could feel her breath. Then I looked at her paws again. Then I put my mouth against Saba's wet ear.
 
-"What do you think?" I whispered. "Over-Under?"
+"Saba" I whispered. "Over-Under?"
 
 For a moment she didn't move. Then I felt her ears go up against my chin. Her shaking stopped, and her back legs gathered under her.
 
