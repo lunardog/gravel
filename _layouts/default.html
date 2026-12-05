@@ -5,12 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ site.title }}{% if page.title %} | {% if page.chapter %}Chapter {{ page.chapter }}: {% endif %}{{ page.title }}{% endif %}</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap">  <link rel="stylesheet" href="{{ '/css/site.css' | relative_url }}">
 </head>
 <body{% if page.layout == 'ebook' %} class="is-ebook"{% endif %}>
-  <div class="paper">
+  <div class="paper noise-texture">
     {% unless page.layout == 'ebook' %}
     <header class="site-header">
       <h1 class="site-title mt-3 is-font-heading"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
