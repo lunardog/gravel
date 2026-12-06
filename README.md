@@ -8,8 +8,9 @@ at <https://lunardog.github.io/gravel/>.
 
 - `chapters/` contains the story's chapter pages.
 - `_posts/` is for blog posts announcing finished chapters.
-- `notes/characters/` contains character pages, and `notes/outline.md` is the
-  published outline. Other planning notes are excluded from the site build.
+- `notes/characters/` contains character pages.
+- `notes/outline.md` is the published outline; other planning notes are excluded
+  from the site build.
 - `_layouts/` and `_includes/` contain the page layouts and reusable templates.
 - `_plugins/` contains plugins that build the chapter list and count chapter
   words.
