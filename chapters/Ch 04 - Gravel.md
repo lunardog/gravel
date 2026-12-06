@@ -1,9 +1,10 @@
 ---
+published: false
 layout: chapter
 permalink: /chapters/ch-04-gravel/
 chapter: 4
 title: "Gravel"
-part: "1: The City"
+part: "Part 1"
 title_status: final
 exposition:
   - "Gravel leaves the City on his own (he runs; he isn't exiled); Saba stays in the City"

@@ -1,9 +1,10 @@
 ---
+published: false
 layout: chapter
 permalink: /chapters/ch-02-cats/
 chapter: 2
 title: "Cats"
-part: "1: The City"
+part: "Part 1"
 title_status: final
 exposition:
   - "Opening paragraphs: Gravel narrates that he has a plan (teaches the reader he isn't reliable). He whispers to Saba: \"What do you think? Over-Under?\" She gets excited and focused: \"I go Over, you Under.\" They both know what to do, since they grew up playing it together"

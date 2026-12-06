@@ -1,9 +1,10 @@
 ---
+published: false
 layout: chapter
 permalink: /chapters/ch-10-heaven/
 chapter: 10
 title: "Heaven"
-part: "3: The Humans"
+part: "Part 3"
 title_status: final
 exposition:
   - "Gravel wakes up in bandages in the Hunter's home, cared for by An-na"

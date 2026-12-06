@@ -1,9 +1,10 @@
 ---
+published: false
 layout: chapter
 permalink: /chapters/ch-16-unhinged/
 chapter: 16
 title: "Unhinged"
-part: "4: The Escape"
+part: "Part 4"
 title_status: final
 exposition:
   - "The Abbess enters the Butcher's living area, makes noise, and on purpose knocks over a lantern and alcohol bottles, starting a fire"

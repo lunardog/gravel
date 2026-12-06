@@ -1,9 +1,10 @@
 ---
+published: false
 layout: chapter
 permalink: /chapters/ch-13-blood/
 chapter: 13
 title: "Blood"
-part: "3: The Humans"
+part: "Part 3"
 title_status: final
 exposition:
   - "Gravel's fights are different now, less angry"

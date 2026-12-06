@@ -1,9 +1,10 @@
 ---
+published: false
 layout: chapter
 permalink: /chapters/ch-06-mist/
 chapter: 6
 title: "Mist"
-part: "2: The Wild"
+part: "Part 2"
 title_status: final
 exposition:
   - "Gravel and a female wolf (no Gift) hunt the same rabbit"

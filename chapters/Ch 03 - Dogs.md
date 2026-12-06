@@ -1,9 +1,10 @@
 ---
+published: false
 layout: chapter
 permalink: /chapters/ch-03-dogs/
 chapter: 3
 title: "Dogs"
-part: "1: The City"
+part: "Part 1"
 title_status: final
 exposition:
   - "The stakes rise: Gravel is the City's most wanted criminal"

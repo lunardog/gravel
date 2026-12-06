@@ -1,9 +1,10 @@
 ---
+published: false
 layout: chapter
 permalink: /chapters/ch-14-unholy/
 chapter: 14
 title: "Unholy"
-part: "4: The Escape"
+part: "Part 4"
 title_status: final
 exposition:
   - "In the pen, Saba finds him: their conscious reunion"

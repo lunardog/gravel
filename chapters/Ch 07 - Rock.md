@@ -1,9 +1,10 @@
 ---
+published: false
 layout: chapter
 permalink: /chapters/ch-07-rock/
 chapter: 7
 title: "Rock"
-part: "2: The Wild"
+part: "Part 2"
 title_status: final
 exposition:
   - "Gravel lives with Mist's pack, led by her father, Rock"

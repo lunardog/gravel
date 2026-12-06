@@ -1,9 +1,10 @@
 ---
+published: false
 layout: chapter
 permalink: /chapters/ch-17-united/
 chapter: 17
 title: "United"
-part: "4: The Escape"
+part: "Part 4"
 title_status: final
 exposition:
   - "Dogs and cats return to the City together: Gravel in front, Sarge at the back"
