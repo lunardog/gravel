@@ -11,6 +11,7 @@ layout: default
     <div class="content ebook-pages">
       {{ content }}
     </div>
+    <span class="ebook-end" aria-hidden="true"></span>
   </div>
 
   <nav class="ebook-nav is-font-heading" aria-label="Page navigation">
@@ -28,6 +29,16 @@ layout: default
   var next = document.getElementById('ebook-next');
   var current = document.getElementById('ebook-current');
   var total = document.getElementById('ebook-total');
+  var end = view.querySelector('.ebook-end');
+
+  // Browsers don't count the right padding of multi-column text toward the scrollable width,
+  // so the last page would stop one side-padding short and sit off-centre. Place an invisible
+  // marker at the end of the text, one side-padding wide, so the last page can scroll into place.
+  function fitEnd() {
+    end.style.left = '0px';
+    var width = view.scrollWidth;
+    end.style.left = (width > view.clientWidth ? width : 0) + 'px';
+  }
 
   // Remember the reader's page for this chapter (per browser). Read it before any scrolling.
   var KEY = 'ebook-page:' + location.pathname;
@@ -102,7 +113,7 @@ layout: default
     clearTimeout(snapTimer);
     snapTimer = setTimeout(settle, 150);
   });
-  window.addEventListener('resize', update);
+  window.addEventListener('resize', function () { fitEnd(); update(); });
   view.addEventListener('keydown', function (event) {
     if (event.key === 'ArrowRight') { event.preventDefault(); go(currentPage() + 1); }
     if (event.key === 'ArrowLeft') { event.preventDefault(); go(currentPage() - 1); }
@@ -110,6 +121,7 @@ layout: default
 
   // Once the text has laid out, return to the saved page without animation.
   window.addEventListener('load', function () {
+    fitEnd();
     if (!isNaN(resumeAt) && resumeAt > 0) {
       view.scrollLeft = Math.min(resumeAt, pageCount() - 1) * pageWidth();
     }

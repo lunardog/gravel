@@ -360,6 +360,15 @@ body.is-ebook {
     }
   }
 
+  // Invisible end marker that extends the scrollable width (see fitEnd in the layout).
+  &-end {
+    height: 1px;
+    position: absolute;
+    top: 0;
+    visibility: hidden;
+    width: var(--ebook-pad);
+  }
+
   &-nav {
     align-items: center;
     display: flex;
