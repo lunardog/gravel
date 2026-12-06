@@ -29,6 +29,7 @@ defaults:
 # the comic folder and the project files stay out of the build.
 exclude:
   - CLAUDE.md
+  - README.md
   - comic
   - notes/loose-ideas.md
   - notes/nine-point-structure.md
