@@ -1,5 +1,9 @@
 title: Gravel Runs
 
+# The site is served from https://lunardog.github.io/gravel/, so every
+# relative_url needs this prefix.
+baseurl: "/gravel"
+
 # Shown in the footer when set, e.g. https://www.patreon.com/yourname
 patreon_url: ""
 description: A novel in seventeen chapters.
