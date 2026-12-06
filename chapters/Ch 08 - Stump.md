@@ -1,9 +1,10 @@
 ---
+published: false
 layout: chapter
 permalink: /chapters/ch-08-stump/
 chapter: 8
 title: "Stump"
-part: "2: The Wild"
+part: "Part 2"
 title_status: final
 exposition:
   - "Stump wants to take Mist and start a new pack; Rock doesn't approve"

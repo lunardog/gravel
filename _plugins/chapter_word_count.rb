@@ -2,13 +2,14 @@
 #
 #   {{ ch.number | chapter_word_count }}   => "1,234 words"
 #
-# The chapter file is found by its number in chapters/ (finished) or
-# _drafts/ (unfinished), so unfinished chapters get a count too.
-# Front matter (the notes block), HTML comments, Liquid tags, HTML tags and
-# Markdown symbols are not counted. Returns nil when no chapter file matches.
+# The chapter file is found by its number in chapters/, so unfinished chapters
+# (with `published: false`) get a count too.
+# Front matter, headings (titles), HTML comments, Liquid tags, HTML tags and
+# Markdown symbols are not counted. Returns nil when no chapter file matches
+# or the count is zero, so the chapter list shows no count.
 module GravelsRun
   module ChapterWordCount
-    CHAPTER_DIRS = %w[chapters _drafts].freeze
+    CHAPTER_DIRS = %w[chapters].freeze
 
     # A word is a run of letters or digits, with inner apostrophes or hyphens
     # ("Gravel's", "half-open"). Punctuation and Markdown symbols are skipped.
@@ -20,6 +21,8 @@ module GravelsRun
       return nil unless path
 
       count = GravelsRun::ChapterWordCount.count(File.read(path, encoding: "UTF-8"))
+      return nil if count.zero?
+
       noun = count == 1 ? "word" : "words"
       "#{count.to_s.gsub(/(\d)(?=(\d{3})+\z)/, '\1,')} #{noun}"
     end
@@ -42,6 +45,7 @@ module GravelsRun
 
     def self.count(markdown)
       body = markdown.sub(/\A---[ \t]*\n.*?\n---[ \t]*\n?/m, "") # front matter
+      body = body.gsub(/^[ \t]*\#{1,6}[ \t].*$/, " ")            # headings (titles)
       body = body.gsub(/<!--.*?-->/m, " ")                       # HTML comments
       body = body.gsub(/\{%.*?%\}/m, " ")                        # Liquid tags
       body = body.gsub(/\{\{.*?\}\}/m, " ")                      # Liquid output

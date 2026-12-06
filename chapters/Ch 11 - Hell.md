@@ -1,9 +1,10 @@
 ---
+published: false
 layout: chapter
 permalink: /chapters/ch-11-hell/
 chapter: 11
 title: "Hell"
-part: "3: The Humans"
+part: "Part 3"
 title_status: final
 exposition:
   - "The Hunter takes Gravel to the ring behind the tavern; rule: dogs fight until one can't continue"

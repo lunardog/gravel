@@ -1,9 +1,10 @@
 ---
+published: false
 layout: chapter
 permalink: /chapters/ch-09-alone/
 chapter: 9
 title: "Alone"
-part: "Midpoint"
+part: "Interlude"
 title_status: final
 exposition:
   - "Saba, just broken up with Agadir, stumbles on Gravel in the forest; he thinks she's a hallucination"

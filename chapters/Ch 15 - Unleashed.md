@@ -1,9 +1,10 @@
 ---
+published: false
 layout: chapter
 permalink: /chapters/ch-15-unleashed/
 chapter: 15
 title: "Unleashed"
-part: "4: The Escape"
+part: "Part 4"
 title_status: final
 exposition:
   - "The quiet escape begins"

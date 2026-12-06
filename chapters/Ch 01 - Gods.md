@@ -3,7 +3,7 @@ layout: ebook
 permalink: /chapters/ch-01-gods/
 chapter: 1
 title: "Gods"
-part: "1: The City"
+part: "Part 1"
 title_status: final
 exposition:
   - "(written) Gravel hired as night guard of the Temple: interview with the Abbess, Sarge (Azan) present"

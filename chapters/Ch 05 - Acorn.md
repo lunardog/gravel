@@ -1,9 +1,10 @@
 ---
+published: false
 layout: chapter
 permalink: /chapters/ch-05-acorn/
 chapter: 5
 title: "Acorn"
-part: "2: The Wild"
+part: "Part 2"
 title_status: final
 exposition:
   - "Gravel meets the pig tribe (domesticated and wild pigs)"
