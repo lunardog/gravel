@@ -39,23 +39,23 @@ The Abbess was the biggest dog in the forecourt. She was also the slowest. She s
 
 I looked up. She was looking down at us, her nose so close I could feel her breath. Then I looked at her paws again. Then I put my mouth against Saba's wet ear.
 
-"Saba" I whispered. "Over-Under?"
+"Saba" I whispered. "Over-under"
 
-For a moment she didn't move. Then I felt her ears go up against my chin. Her shaking stopped, and her back legs gathered under her.
+Her shaking stopped, and her back legs gathered under her.
 
-"I go Over," she whispered back. "You Under."
+"I go over," she whispered back. "You under."
 
 "Back away from the vermin, pup," the Abbess said. Not loud. She didn't need to be loud.
 
-I stood up and took one step toward her.
+I stood up and took one step toward her. 
 
-Saba went Over.
+Saba went over.
 
-One white sock on my back, one push, and she was flying, straight up through the rain, a small dark shape against the burning dome. The Abbess's eyes went up after her. So did everyone else's.
+One white sock on my back, and another, a push, and she was flying, straight up through the rain. The Abbess's eyes went up after her. So did everyone else's.
 
-I went Under.
+I went under.
 
-I threw myself forward on my belly and slid. The concrete was slick with old mud, and I didn't even have to push. I went right under the Abbess's chin, between her front paws, through the curtain of wet gray fur that smelled of smoke and old dog. For a moment it was dark under there, and almost dry, and almost quiet.
+I threw myself forward on my belly and slid. The concrete was slick with old mud, and I didn't even have to push. I went right under the Abbess's chin, between her front paws, through the curtain of wet gray fur that smelled of smoke and wet dust. For a moment it was dark under there, and almost dry, and almost quiet.
 
 Above me, Saba landed on the Abbess's head.
 
@@ -63,15 +63,13 @@ I know because the Abbess screamed, and the whole big body above me jerked so ha
 
 Then the other dogs moved.
 
-I don't think any of them thought about it. They saw a cat, and they jumped. That's all. The patrol dogs first, then everyone. They jumped at the cat, and the cat was on the Abbess's head, so they jumped at the Abbess's head.
+It's a reflex, you know. A dog sees a cat, and jumps. That's all. But this cat was on the back Abbess's neck, so they jumped at the Abbess'.
 
-The Abbess fought back. She shook her head so hard that her ears cracked like wet laundry. She snapped left and right, at anything with teeth, and anything with teeth snapped back. Someone yelped. Someone else yelped louder. A cadet flew past me and rolled across the concrete. The Abbess was roaring, and Sarge was barking orders that nobody could hear over the rain.
+The Abbess shook her head so hard that her ears cracked like wet laundry. She snapped left and right, at anything with teeth, and anything with teeth snapped back. A yelp. A young dog flew in the air and rolled across the concrete. The Abbess was roaring, and Sarge was barking orders that nobody could hear over the rain.
 
 Nobody was looking down. Nobody was looking at me.
 
-I crawled out the back, between her hind legs, into the middle of the fight. Dogs everywhere. Legs everywhere. Rain so thick I could only see as far as the next tail.
-
-"Saba!"
+I crawled out behind the Abbess, and darted towards the car park.  Rain so thick I could barely see.  Behind me, Saba was riding the Abbess.  
 
 I didn't see her jump down. One moment she was a dark lump on top of the Abbess's head, and the next she was a gray streak on the concrete next to me, flat to the ground, her ears pressed back, her white socks black with ash and mud.
 
