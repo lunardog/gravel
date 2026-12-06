@@ -16,6 +16,8 @@ permalink: /chapters/
       {% else %}
         Chapter {{ ch.number }}: {{ ch.title }}
       {% endif %}
+      {% assign words = ch.number | chapter_word_count %}
+      {% if words %}<span class="has-text-grey-light is-size-7 ml-2">{{ words }}</span>{% endif %}
     </li>
   {% endfor %}
 </ul>
