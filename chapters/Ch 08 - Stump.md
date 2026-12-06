@@ -1,6 +1,6 @@
 ---
 published: false
-layout: chapter
+layout: ebook
 permalink: /chapters/ch-08-stump/
 chapter: 8
 title: "Stump"

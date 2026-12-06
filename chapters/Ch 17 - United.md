@@ -1,6 +1,6 @@
 ---
 published: false
-layout: chapter
+layout: ebook
 permalink: /chapters/ch-17-united/
 chapter: 17
 title: "United"

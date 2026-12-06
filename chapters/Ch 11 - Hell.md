@@ -1,6 +1,6 @@
 ---
 published: false
-layout: chapter
+layout: ebook
 permalink: /chapters/ch-11-hell/
 chapter: 11
 title: "Hell"

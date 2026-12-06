@@ -1,6 +1,6 @@
 ---
 published: false
-layout: chapter
+layout: ebook
 permalink: /chapters/ch-04-gravel/
 chapter: 4
 title: "Gravel"

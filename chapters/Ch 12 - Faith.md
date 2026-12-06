@@ -1,6 +1,6 @@
 ---
 published: false
-layout: chapter
+layout: ebook
 permalink: /chapters/ch-12-faith/
 chapter: 12
 title: "Faith"

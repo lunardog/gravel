@@ -1,6 +1,6 @@
 ---
 published: false
-layout: chapter
+layout: ebook
 permalink: /chapters/ch-14-unholy/
 chapter: 14
 title: "Unholy"

@@ -1,6 +1,6 @@
 ---
 published: false
-layout: chapter
+layout: ebook
 permalink: /chapters/ch-16-unhinged/
 chapter: 16
 title: "Unhinged"

@@ -1,8 +1,8 @@
 ---
 published: false
-layout: chapter
-permalink: /chapters/ch-02-cats/
-chapter: 2
+layout: ebook
+permalink: /chapters/ch-03-cats/
+chapter: 3
 title: "Cats"
 part: "Part 1"
 title_status: final
@@ -23,7 +23,7 @@ resolution:
 setup:
   - "The war between Cats and Dogs begins"
 before: "Surrounded by dogs at the Temple, exposed as a traitor."
-after: "The Temple is gone; the Cat–Dog war has started because of him; he's in the Towers, the one the Dogs want."
+after: "The Temple is gone; the Cat–Dog war has started because of him; he's the one the Dogs want."
 ---
 ## Chapter 2: Cats
 
@@ -42,7 +42,7 @@ I looked up. She was looking down at us, her nose so close I could feel her brea
 
 "Saba" I whispered. "Over-under"
 
-Her shaking stopped, and her back legs gathered under her.
+She stopped shaking and gathered her paws under her.
 
 "I go over," she whispered back. "You under."
 

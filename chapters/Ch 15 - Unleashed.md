@@ -1,6 +1,6 @@
 ---
 published: false
-layout: chapter
+layout: ebook
 permalink: /chapters/ch-15-unleashed/
 chapter: 15
 title: "Unleashed"

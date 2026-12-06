@@ -1,6 +1,6 @@
 ---
 published: false
-layout: chapter
+layout: ebook
 permalink: /chapters/ch-05-acorn/
 chapter: 5
 title: "Acorn"

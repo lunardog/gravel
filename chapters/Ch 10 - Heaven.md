@@ -1,6 +1,6 @@
 ---
 published: false
-layout: chapter
+layout: ebook
 permalink: /chapters/ch-10-heaven/
 chapter: 10
 title: "Heaven"
