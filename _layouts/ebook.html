@@ -100,7 +100,17 @@ layout: default
     update();
     save(currentPage());
     clearTimeout(snapTimer);
-    snapTimer = setTimeout(settle, 150);
+    snapTimer = setTimeout(function () {
+      settle();
+      if (!gliding && window.umami && typeof window.umami.track === 'function') {
+        var pages = pageCount();
+        var page = Math.min(Math.max(currentPage() + 1, 1), pages);
+        window.umami.track('reading-progress', {
+          chapter: {{ page.chapter | jsonify }},
+          percentage: Math.round(page / pages * 10000) / 100
+        });
+      }
+    }, 150);
   });
   window.addEventListener('resize', update);
   view.addEventListener('keydown', function (event) {
