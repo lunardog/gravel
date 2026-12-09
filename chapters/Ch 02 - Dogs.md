@@ -1,5 +1,4 @@
 ---
-published: false
 layout: ebook
 permalink: /chapters/ch-02-dogs/
 chapter: 2
