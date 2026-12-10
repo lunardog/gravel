@@ -4,9 +4,9 @@
 # Sets site.data["chapter_list"] to a list of parts, in chapter order:
 #   [{ "part" => "1: The City", "chapters" => [
 #       { "number" => 1, "title" => "Gods", "url" => "/chapters/ch-01-gods/",
-#         "public" => true, "words" => 3500, "percent" => 100 }, ... ] }, ...]
+#         "public" => true, "scenes" => 3, "written" => 2 }, ... ] }, ...]
 #
-# "words" and "percent" come from _data/chapters.yml (written by
+# "scenes" and "written" come from _data/chapters.yml (written by
 # scripts/update-progress.rb); they are nil for a chapter without an entry.
 #
 # Chapters marked `published: false` are listed without a link, since Jekyll
@@ -30,8 +30,8 @@ module GravelsRun
           "part" => front["part"].to_s,
           "url" => front["permalink"].to_s,
           "public" => front["published"] != false,
-          "words" => entry["words"],
-          "percent" => entry["percent"]
+          "scenes" => entry["scenes"],
+          "written" => entry["written"]
         }
       end
 

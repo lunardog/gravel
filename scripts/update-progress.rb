@@ -1,21 +1,16 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-# Counts the words in each chapter and writes "words" and "percent" to
-# _data/chapters.yml, which the chapters page reads for its progress bars.
-#
-# A chapter's text is its scene files merged in reading order, the same prose
-# that build-site.rb puts in the chapter page. Percent is linear to TARGET_WORDS
-# and stops at 100. The book's percent is the total of the chapters' counted
-# words over the total target, so one chapter at 3,500 words and the rest at
-# zero gives 1/17 of the book.
+# Counts the scenes in each chapter that are written, and writes "scenes" and
+# "written" to _data/chapters.yml. The chapters page shows one box per scene:
+# filled when the scene has more than WRITTEN_WORDS words.
 #
 # Usage:  ruby scripts/update-progress.rb
 
 require "yaml"
 require_relative "build-site"
 
-TARGET_WORDS = 3500
+WRITTEN_WORDS = 500
 DATA_FILE = File.join(ROOT, "_data", "chapters.yml")
 
 # The same word rule as _plugins/chapter_word_count.rb, without Liquid.
@@ -28,12 +23,6 @@ def count_words(text)
   body = body.gsub(/\{\{.*?\}\}/m, " ")           # Liquid output
   body = body.gsub(/<[^>]+>/, " ")                # HTML tags
   body.scan(WORD).size
-end
-
-def chapter_text(folder)
-  scene_files(File.join(MANUSCRIPT, folder))
-    .map { |file| File.read(file, encoding: "UTF-8").strip }
-    .join("\n\n")
 end
 
 # The header is the comment block before "chapters:", kept as it is.
@@ -54,25 +43,27 @@ end
 
 def main
   entries = YAML.load_file(DATA_FILE).fetch("chapters")
-  counted = 0
+  total = 0
+  written_total = 0
 
   entries.each do |entry|
     folder = entry.fetch("folder")
-    words = count_words(chapter_text(folder))
-    percent = [(words * 100) / TARGET_WORDS, 100].min
+    scenes = scene_files(File.join(MANUSCRIPT, folder))
+    written = scenes.count { |file| count_words(File.read(file, encoding: "UTF-8")) > WRITTEN_WORDS }
 
     entry.delete("words")
     entry.delete("percent")
-    entry["words"] = words
-    entry["percent"] = percent
-    counted += [words, TARGET_WORDS].min
+    entry.delete("scenes")
+    entry.delete("written")
+    entry["scenes"] = scenes.size
+    entry["written"] = written
+    total += scenes.size
+    written_total += written
 
-    puts format("%-14s %6d words  %3d%%", folder, words, percent)
+    puts format("%-14s %d of %d scenes written", folder, written, scenes.size)
   end
 
-  total = entries.size * TARGET_WORDS
-  puts format("Book: %d%% written (%d of %d target words)", (counted * 100) / total, counted, total)
-
+  puts "Book: #{written_total} of #{total} scenes written"
   write_data(entries)
   puts "Wrote #{DATA_FILE}"
 end

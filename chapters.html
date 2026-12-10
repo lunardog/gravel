@@ -16,9 +16,8 @@ permalink: /chapters/
       {% else %}
         Chapter {{ ch.number }}: {{ ch.title }}
       {% endif %}
-      {% if ch.percent %}
-        {% assign filled = ch.percent | divided_by: 20 %}
-        <span class="has-text-grey-light is-size-7 ml-2" role="img" aria-label="{{ ch.percent }}% written" title="{{ ch.percent }}% written">{% for box in (1..5) %}{% if box <= filled %}■{% else %}□{% endif %}{% endfor %}</span>
+      {% if ch.scenes %}
+        <span class="has-text-grey-light is-size-7 ml-2" role="img" aria-label="{{ ch.written }} of {{ ch.scenes }} scenes written" title="{{ ch.written }} of {{ ch.scenes }} scenes written">{% for box in (1..ch.scenes) %}{% if box <= ch.written %}■{% else %}□{% endif %}{% endfor %}</span>
       {% endif %}
       {% if words %}<span class="has-text-grey-light is-size-7 ml-2">{{ words }}</span>{% endif %}
     </li>
