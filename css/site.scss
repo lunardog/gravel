@@ -313,10 +313,15 @@ body.is-ebook {
     }
   }
 
-  &-viewport {
-    --ebook-pad: 40px;
+  &-reading {
     flex: 1;
     min-height: 0;
+    position: relative;
+  }
+
+  &-viewport {
+    --ebook-pad: 40px;
+    height: 100%;
     overflow-x: auto;
     overflow-y: hidden;
     position: relative;
@@ -360,38 +365,31 @@ body.is-ebook {
     }
   }
 
+  &-arrow {
+    color: $ink;
+    font: bold 2.4rem $font-display;
+    opacity: 0;
+    pointer-events: none;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: opacity 0.2s ease;
+
+    &-prev { left: 0; }
+    &-next { right: 0; }
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    &-reading.hover-prev.can-prev .ebook-arrow-prev,
+    &-reading.hover-next.can-next .ebook-arrow-next {
+      opacity: $ebook-faded;
+    }
+  }
+
   &-nav {
-    align-items: center;
-    display: flex;
-    justify-content: space-between;
     margin-top: 12px;
     opacity: $ebook-faded;
-
-    button {
-      background: none;
-      border: 2px solid $ink;
-      border-radius: 6px;
-      color: $ink;
-      cursor: pointer;
-      font: inherit;
-      font-weight: bold;
-      padding: 6px 12px 2px; // Special Elite sits high in its line, so more space on top.
-      touch-action: manipulation; // No double-tap zoom on phones.
-
-      @media (max-width: 600px) { // Mobile
-        border-radius: 30%;
-      }
-
-      &:not(:disabled):hover {
-        background: $ink;
-        color: $paper;
-      }
-
-      &:disabled {
-        cursor: default;
-        opacity: 0.35;
-      }
-    }
+    text-align: center;
   }
 }
 
@@ -506,14 +504,8 @@ body.is-ebook {
     }
   }
 
-  .ebook-nav button {
-    border-color: $dark-ink;
+  .ebook-arrow {
     color: $dark-ink;
-
-    &:not(:disabled):hover {
-      background: $dark-ink;
-      color: $dark-paper;
-    }
   }
 
   .site-footer .footer-divider {
