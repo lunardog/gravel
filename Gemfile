@@ -6,3 +6,5 @@ gem "jekyll", "~> 4.4"
 
 # Needed to run `bundle exec jekyll serve` on Ruby 3 and later.
 gem "webrick", "~> 1.8"
+
+gem "bigdecimal", ">= 4.1"
