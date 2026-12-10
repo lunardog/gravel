@@ -27,9 +27,11 @@ jobs:
 
       - uses: actions/configure-pages@v5
 
-      # Runs the plugins in _plugins/, which GitHub's built-in Pages build does not.
-      - name: Build with Jekyll
-        run: bundle exec jekyll build
+      # Assembles the chapter pages from manuscript/ and runs the Jekyll build
+      # (with the plugins in _plugins/) into _site/. GitHub's built-in Pages
+      # build would publish the raw manuscript and notes, so it is not used.
+      - name: Build site
+        run: bundle exec ruby scripts/build-site.rb
 
       - uses: actions/upload-pages-artifact@v3
         with:
