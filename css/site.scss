@@ -286,7 +286,6 @@ body.is-ebook {
     align-items: center;
     display: flex;
     gap: 16px;
-    margin-bottom: 8px;
 
     .title,
     .subtitle {
@@ -353,7 +352,7 @@ body.is-ebook {
     column-fill: auto;
     column-gap: calc(var(--ebook-pad) * 2); // Gap = the side padding on both pages, so each page is exactly one viewport wide.
     left: 0;
-    padding: 18px var(--ebook-pad);
+    padding: 8px var(--ebook-pad);
     position: absolute;
     right: 0;
     top: 0;
@@ -361,8 +360,8 @@ body.is-ebook {
     hyphens: auto;
 
     @media (max-width: 600px) { // Mobile
-      padding-bottom: 6px;
-      padding-top: 6px;
+      padding-bottom: 2px;
+      padding-top: 2px;
     }
   }
 
@@ -385,10 +384,17 @@ body.is-ebook {
     &-reading.hover-next.can-next .ebook-arrow-next {
       opacity: $ebook-faded;
     }
+
+    // Arrow cursors over the tap zones, only where a page turn is possible.
+    &-reading.hover-prev.can-prev .ebook-viewport {
+      cursor: w-resize;
+    }
+    &-reading.hover-next.can-next .ebook-viewport {
+      cursor: e-resize;
+    }
   }
 
   &-nav {
-    margin-top: 12px;
     opacity: $ebook-faded;
     text-align: center;
   }
