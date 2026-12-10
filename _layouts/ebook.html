@@ -18,7 +18,9 @@ layout: default
   </div>
 
   <nav class="ebook-nav is-font-heading" aria-label="Page navigation">
+    <button type="button" id="ebook-prev">Previous page</button>
     <span class="ebook-status">Page <span id="ebook-current">1</span> of <span id="ebook-total">1</span></span>
+    <button type="button" id="ebook-next">Next page</button>
   </nav>
 </article>
 
@@ -27,6 +29,8 @@ layout: default
   var view = document.getElementById('ebook-viewport');
   if (!view) { return; }
   var reading = document.getElementById('ebook-reading');
+  var prev = document.getElementById('ebook-prev');
+  var next = document.getElementById('ebook-next');
   var current = document.getElementById('ebook-current');
   var total = document.getElementById('ebook-total');
 
@@ -53,9 +57,14 @@ layout: default
     var index = currentPage();
     current.textContent = index + 1;
     total.textContent = pageCount();
+    prev.disabled = index <= 0;
+    next.disabled = index >= pageCount() - 1;
     reading.classList.toggle('can-prev', index > 0);
     reading.classList.toggle('can-next', index < pageCount() - 1);
   }
+
+  prev.addEventListener('click', function () { go(currentPage() - 1); });
+  next.addEventListener('click', function () { go(currentPage() + 1); });
 
   function side(event) {
     var bounds = view.getBoundingClientRect();

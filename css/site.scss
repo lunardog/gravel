@@ -396,7 +396,26 @@ body.is-ebook {
 
   &-nav {
     opacity: $ebook-faded;
+    position: relative;
     text-align: center;
+
+    button {
+      clip-path: inset(50%);
+      height: 1px;
+      overflow: hidden;
+      position: absolute;
+      white-space: nowrap;
+      width: 1px;
+
+      &:focus {
+        clip-path: none;
+        height: auto;
+        width: auto;
+      }
+    }
+
+    #ebook-prev { left: 0; }
+    #ebook-next { right: 0; }
   }
 }
 
