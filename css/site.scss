@@ -353,7 +353,7 @@ body.is-ebook {
     column-fill: auto;
     column-gap: calc(var(--ebook-pad) * 2); // Gap = the side padding on both pages, so each page is exactly one viewport wide.
     left: 0;
-    padding: 36px var(--ebook-pad);
+    padding: 18px var(--ebook-pad);
     position: absolute;
     right: 0;
     top: 0;
@@ -361,8 +361,8 @@ body.is-ebook {
     hyphens: auto;
 
     @media (max-width: 600px) { // Mobile
-      padding-bottom: 12px;
-      padding-top: 12px;
+      padding-bottom: 6px;
+      padding-top: 6px;
     }
   }
 
