@@ -7,4 +7,4 @@ vendor/
 .bundle/
 
 # cyberkitty history (local state, not part of the book)
-.cyberkitty/history.git/
+.cyberkitty/
