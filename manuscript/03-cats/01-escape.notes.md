@@ -2,8 +2,6 @@
 - Opening paragraphs: Gravel narrates that he has a plan (teaches the reader he isn't reliable). He whispers to Saba: "What do you think? Over-Under?" She gets excited and focused: "I go Over, you Under." They both know what to do, since they grew up playing it together
 - Escape from the forecourt (details later): Gravel and Saba jump on, and slide under, the biggest, slowest dog around (the Abbess), then use the confusion and the undersides of cars to get to a treetop, where they can just watch the dogs scramble
 - They spend the night perched in a tree (heavy rain)
-- They sneak to Momma's place by climbing over suburban roofs and trees. Dogs tend not to look up, except for Gravel
-- At Momma's minibus, Saba gets scolded for hanging out with riffraff; Momma and Saba both scold Gravel for his incessant squeaking with his old toy, a rubber pig (setup for the real pigs)
 
 ## Rising action
 - By morning the Temple is in ruins
