@@ -4,7 +4,7 @@
 # Builds the Gravel Runs site from the cyberkitty manuscript.
 #
 #   manuscript/NN-chapter/   scene files (prose only), chapter.md, and notes
-#   chapters.yml             chapter order, part, title status, published flag
+#   _data/chapters.yml       chapter order, part, title status, published flag
 #
 # The script copies the site into a temporary folder, writes the chapter pages
 # that the Jekyll layouts expect (chapters/Ch NN - Title.md, with front matter),
@@ -24,7 +24,7 @@ MANUSCRIPT = File.join(ROOT, "manuscript")
 # files, cyberkitty's notebook and sidecars, git, this script) stays out of the
 # build, so it cannot be published by accident.
 SITE_FILES = %w[
-  _config.yml _includes _layouts _plugins css img
+  _config.yml _data _includes _layouts _plugins css img
   Gemfile Gemfile.lock index.html chapters.html characters.html license.md outline.md
 ].freeze
 
@@ -113,7 +113,7 @@ def build(stage)
 end
 
 def main
-  entries = YAML.load_file(File.join(ROOT, "chapters.yml")).fetch("chapters")
+  entries = YAML.load_file(File.join(ROOT, "_data", "chapters.yml")).fetch("chapters")
   Dir.mktmpdir("gravel-site-") do |stage|
     copy_site(stage)
     write_chapters(stage, entries)

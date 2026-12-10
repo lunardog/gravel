@@ -5,7 +5,7 @@ permalink: /chapters/
 ---
 <h1 class="title is-font-heading">Chapters</h1>
 
-{% for part in site.data.chapters %}
+{% for part in site.data.chapter_list %}
 <h2 class="title is-4 mt-6 is-font-heading">{{ part.part }}</h2>
 <ul class="content ml-2">
   {% for ch in part.chapters %}
@@ -15,6 +15,10 @@ permalink: /chapters/
         <a href="{{ ch.url | relative_url }}">Chapter {{ ch.number }}: {{ ch.title }}</a>
       {% else %}
         Chapter {{ ch.number }}: {{ ch.title }}
+      {% endif %}
+      {% if ch.percent %}
+        {% assign filled = ch.percent | divided_by: 20 %}
+        <span class="has-text-grey-light is-size-7 ml-2" role="img" aria-label="{{ ch.percent }}% written" title="{{ ch.percent }}% written">{% for box in (1..5) %}{% if box <= filled %}■{% else %}□{% endif %}{% endfor %}</span>
       {% endif %}
       {% if words %}<span class="has-text-grey-light is-size-7 ml-2">{{ words }}</span>{% endif %}
     </li>
