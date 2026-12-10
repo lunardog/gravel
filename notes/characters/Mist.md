@@ -1,8 +1,3 @@
----
-layout: page
-title: "Mist"
-permalink: /characters/mist/
----
 # Mist
 - Female wolf, no Gift. Rock's daughter. Name given by Gravel. They meet hunting the same rabbit; he frees her from a fresh human trap. Communicates through scent and body language.
 - Gravel lives with her pack for a while. During Stump's stare fight with Rock, she stops Gravel from stepping in. The next morning she and Stump are gone (paired footprints in the snow): Gravel's heartbreak before the midpoint.

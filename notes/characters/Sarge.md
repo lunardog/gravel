@@ -1,8 +1,3 @@
----
-layout: page
-title: "Sarge"
-permalink: /characters/sarge/
----
 # Sarge (Azan)
 - Gravel's Academy sergeant/mentor. Large black and brown German Shepherd, scar on left eye (rumored to be from a cat). He can see with it, but squints more on that side, so it sometimes looks like he's winking (he isn't). Tail never wiggles.
 - Loves the Abbess. (The Abbess is the only one who calls him by his name, Azan, in Ch. 1.)

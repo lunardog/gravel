@@ -1,8 +1,3 @@
----
-layout: page
-title: "Stump"
-permalink: /characters/stump/
----
 # Stump
 - Male wolf, no Gift. Name given by Gravel. A young wolf who joined Rock's pack from another pack.
 - With his friends, bullies Gravel while Gravel tries to fit into the pack (Gravel isn't defenseless).

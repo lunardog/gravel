@@ -1,8 +1,3 @@
----
-layout: page
-title: "Saba"
-permalink: /characters/saba/
----
 # Saba
 - Gravel's adopted cat sister (older; calls him "little bro"). White-socked gray tabby with a hint of tiger stripes, olive eyes, beige nose.
 - Rebellious; says the Gods were just "humans" who left. Part of the cat pack that defaced the Temple statues.

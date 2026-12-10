@@ -1,8 +1,3 @@
----
-layout: page
-title: "The Abbess"
-permalink: /characters/the-abbess/
----
 # The Abbess
 - Head of the Temple. Huge purebred Saint Bernard, proud of pure blood, dislikes mixed breeds. Can read lowercase letters. Hates cats ("vermin").
 - Inner conflict between faith and evidence: she has read enough scripture to know humans are just creatures, not gods, but refuses to accept it. She tells herself the scripture is contaminated.

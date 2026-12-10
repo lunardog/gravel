@@ -1,8 +1,3 @@
----
-layout: page
-title: "Gravel"
-permalink: /characters/gravel/
----
 # Gravel
 - Narrator. Adolescent poodle-terrier mix ("doodle"), medium size, floppy ears, uneven curly fur, allergic to dust.
 - Not always a reliable narrator: his mind isn't always sane (hallucinations), so some events may stay unexplained.
