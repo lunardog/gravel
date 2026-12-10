@@ -1,5 +1,1469 @@
 {
   "version": 2,
-  "entries": [],
-  "written": {}
+  "entries": [
+    {
+      "id": "bmxh8fmvu0",
+      "type": "character",
+      "subject": "Gravel",
+      "text": "Gravel is a poodle-terrier cadet, top of his class in guarding.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/01-interview",
+        "quote": "\"Poodle-terrier,\" Sarge offered swiftly, his eyes fixed on the bookshelf in front of him."
+      },
+      "updatedAt": "2026-12-10T07:25:18.618Z"
+    },
+    {
+      "id": "bmxh8fmvu1",
+      "type": "character",
+      "subject": "Gravel",
+      "text": "Gravel's parents got sick and died when he was too little to remember.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/01-interview",
+        "quote": "\"They got sick and died when I was too little to remember.\""
+      },
+      "updatedAt": "2026-12-10T07:25:18.618Z"
+    },
+    {
+      "id": "bmxh8fmvu2",
+      "type": "character",
+      "subject": "Gravel",
+      "text": "Gravel calls himself the Last Guardian of the Temple.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/01-interview",
+        "quote": "The Last Guardian of the Temple, to be exact, but I'll get to that."
+      },
+      "updatedAt": "2026-12-10T07:25:18.618Z"
+    },
+    {
+      "id": "bmxh8fmvu3",
+      "type": "character",
+      "subject": "Sarge",
+      "text": "Sarge, named Azan, is a large black and brown German Shepherd with a scar on his left eye.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/01-interview",
+        "quote": "A large black and brown German Shepherd with a magnificent tail that never wiggled."
+      },
+      "updatedAt": "2026-12-10T07:25:18.618Z"
+    },
+    {
+      "id": "bmxh8fmvu4",
+      "type": "character",
+      "subject": "Abbess",
+      "text": "The Abbess is a huge pure-blooded Saint Bernard who can read lowercase letters and despises mongrels and cats.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/01-interview",
+        "quote": "She was a Saint Bernard, pure blooded and proud of it."
+      },
+      "updatedAt": "2026-12-10T07:25:18.618Z"
+    },
+    {
+      "id": "bmxh8fmvu5",
+      "type": "character",
+      "subject": "Buksi and Bramble",
+      "text": "Buksi and Bramble are Doberman siblings guarding the Temple entrance by day.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/01-interview",
+        "quote": "I learned that their names were Buksi and Bramble and that they were brother and sister."
+      },
+      "updatedAt": "2026-12-10T07:25:18.618Z"
+    },
+    {
+      "id": "bmxh8fmvu6",
+      "type": "movement",
+      "subject": "Gravel",
+      "text": "Sarge leads Gravel into the Temple and to the Abbess's office in the south wing library.",
+      "order": 1,
+      "from": "Temple forecourt",
+      "to": "Abbess's office",
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/01-interview",
+        "quote": "Then Sarge turned into the south wing, toward the library, where the Abbess had her office."
+      },
+      "updatedAt": "2026-12-10T07:25:18.618Z"
+    },
+    {
+      "id": "bmxh8fmvu7",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "The Abbess inspects Gravel's thumbs and hires him as night guard, on condition he is not seen.",
+      "order": 2,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/01-interview",
+        "quote": "\"He'll do. As long as he's not seen by anyone. I'm putting him on night guard duty.\""
+      },
+      "updatedAt": "2026-12-10T07:25:18.618Z"
+    },
+    {
+      "id": "bmxh8fmvu8",
+      "type": "place",
+      "subject": "Temple",
+      "text": "The Temple is a wide former Gods' mall with murals, an atrium under a glass dome with an old twisted tree.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/01-interview",
+        "quote": "the Temple entrance had a giant sign saying \"TEMPLE HILLS SHOPPING MALL\""
+      },
+      "updatedAt": "2026-12-10T07:25:18.618Z"
+    },
+    {
+      "id": "bmxh8fmvu9",
+      "type": "world",
+      "subject": "The Gift",
+      "text": "Dogs and cats received the Gift from the vanished Gods, shown by opposable thumbs; others are beasts.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/01-interview",
+        "quote": "The Gift manifests itself as that claw on the inner side of each of the front paws, the one that moves separately from the others, the thumb."
+      },
+      "updatedAt": "2026-12-10T07:25:18.618Z"
+    },
+    {
+      "id": "bmxh8fmvua",
+      "type": "world",
+      "subject": "Reading",
+      "text": "Average city dogs read only basic capital-letter words.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/01-interview",
+        "quote": "The average dog in the city can read basic words like \"DANGER\" or \"TOILET\"."
+      },
+      "updatedAt": "2026-12-10T07:25:18.618Z"
+    },
+    {
+      "id": "bmxh8fuf5b",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "Lightning reveals cat-like whiskers scratched onto the Temple's statues during Gravel's shift.",
+      "storyTime": "night, around midnight",
+      "order": 1,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/02-whiskers",
+        "quote": "Someone must have entered the Temple, climbed each of the statues and scratched mocking cat-like whiskers onto them."
+      },
+      "updatedAt": "2026-12-10T07:25:28.385Z"
+    },
+    {
+      "id": "bmxh8fuf6c",
+      "type": "movement",
+      "subject": "Gravel",
+      "text": "Gravel runs from the third floor toward a noise in a corner toy shop.",
+      "storyTime": "night, around midnight",
+      "order": 2,
+      "from": "Temple third floor",
+      "to": "Temple toy shop",
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/02-whiskers",
+        "quote": "It was a corner shop, one of my favorites."
+      },
+      "updatedAt": "2026-12-10T07:25:28.385Z"
+    },
+    {
+      "id": "bmxh8fuf6d",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "Gravel finds a whiskered doll and the scent of several cats in the toy shop, and a ceiling hole used as their getaway route.",
+      "storyTime": "night, around midnight",
+      "order": 3,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/02-whiskers",
+        "quote": "More than one cat."
+      },
+      "updatedAt": "2026-12-10T07:25:28.385Z"
+    },
+    {
+      "id": "bmxh8fuf6e",
+      "type": "character",
+      "subject": "Gravel",
+      "text": "Gravel is a medium-size mix-breed with floppy ears, curling fur and an apparent dust allergy.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/02-whiskers",
+        "quote": "I was just a medium size mix-breed pooch with floppy ears and awkwardly curling fur, apparent allergy to dust, and..."
+      },
+      "updatedAt": "2026-12-10T07:25:28.385Z"
+    },
+    {
+      "id": "bmxh8fuf6f",
+      "type": "character",
+      "subject": "Gravel",
+      "text": "Gravel is scared of anything that might jump out at him at night, and hides a secret he fears the Gods know.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/02-whiskers",
+        "quote": "Oh no. Did they... know?"
+      },
+      "updatedAt": "2026-12-10T07:25:28.385Z"
+    },
+    {
+      "id": "bmxh8fuf6g",
+      "type": "character",
+      "subject": "Biscuit",
+      "text": "Biscuit is a cunning sausage-dog from the Academy.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/02-whiskers",
+        "quote": "cunning like Biscuit, the sausage-dog from the Academy."
+      },
+      "updatedAt": "2026-12-10T07:25:28.385Z"
+    },
+    {
+      "id": "bmxh8fuf6h",
+      "type": "place",
+      "subject": "Temple",
+      "text": "The Temple's glass dome has broken panes, and statues of the Gods stand on the mezzanines.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/02-whiskers",
+        "quote": "They frantically rattled the broken panes of the glass dome with gusts of cold, sharp wind, raising dust devils from the ancient artifacts."
+      },
+      "updatedAt": "2026-12-10T07:25:28.385Z"
+    },
+    {
+      "id": "bmxh8fuf6i",
+      "type": "place",
+      "subject": "Temple toy shop",
+      "text": "A corner toy shop in the Temple holds little cars, animals and miniature Gods, and has a ceiling hole above a collapsed shelf.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/02-whiskers",
+        "quote": "It was full of little cars, animals and miniatures of the Gods themselves, most likely made for the entertainment and training of their young."
+      },
+      "updatedAt": "2026-12-10T07:25:28.385Z"
+    },
+    {
+      "id": "bmxh8fuf6j",
+      "type": "world",
+      "subject": "Cats",
+      "text": "Cats are not supposed to be in the Temple.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/02-whiskers",
+        "quote": "Cats shouldn't be in the Temple, especially not on my shift."
+      },
+      "updatedAt": "2026-12-10T07:25:28.385Z"
+    },
+    {
+      "id": "bmxh8g22wk",
+      "type": "movement",
+      "subject": "Gravel",
+      "text": "Gravel climbs through the ceiling hole and a vent tunnel onto the Temple roof.",
+      "storyTime": "night, around midnight",
+      "order": 1,
+      "from": "Temple toy shop",
+      "to": "Temple roof",
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/03-roof",
+        "quote": "I found myself on what I gathered was the roof of the Temple, faintly lit by the full Moon."
+      },
+      "updatedAt": "2026-12-10T07:25:38.312Z"
+    },
+    {
+      "id": "bmxh8g22wl",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "Gravel howls to alert the city patrol, and howls from the south and east reply.",
+      "storyTime": "night, around midnight",
+      "order": 2,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/03-roof",
+        "quote": "Shortly, a howl from the south came in reply and another one from the east."
+      },
+      "updatedAt": "2026-12-10T07:25:38.312Z"
+    },
+    {
+      "id": "bmxh8g22wm",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "Gravel pounces on the last cat, who slashes his nose and falls through the glass dome before he pulls her back up.",
+      "storyTime": "night, around midnight",
+      "order": 3,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/03-roof",
+        "quote": "With claws desperately holding on to the remaining piece of glass, the cat was hanging on for its life. I quickly grabbed it and pulled, blessing my strong, prehensile thumbs."
+      },
+      "updatedAt": "2026-12-10T07:25:38.312Z"
+    },
+    {
+      "id": "bmxh8g22wn",
+      "type": "character",
+      "subject": "Saba",
+      "text": "Saba is a white-socked gray tabby with olive eyes, Gravel's adoptive sister.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/03-roof",
+        "quote": "The cat before me was a white-socked gray tabby with a hint of tiger stripes. Her eyes were olive and her normally beige nose was bright pink from agitation."
+      },
+      "updatedAt": "2026-12-10T07:25:38.312Z"
+    },
+    {
+      "id": "bmxh8g22wo",
+      "type": "character",
+      "subject": "Agadir",
+      "text": "Agadir is a totally black cat with a white tail tip, Saba's boyfriend.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/03-roof",
+        "quote": "He was totally black, except for his moonlit pupils and the white spot on the tip of his tail."
+      },
+      "updatedAt": "2026-12-10T07:25:38.312Z"
+    },
+    {
+      "id": "bmxh8g22wp",
+      "type": "character",
+      "subject": "Gravel",
+      "text": "Gravel's secret is that he was adopted by cats.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/03-roof",
+        "quote": "That's my secret that no other dog can ever know about. I was adopted by cats."
+      },
+      "updatedAt": "2026-12-10T07:25:38.312Z"
+    },
+    {
+      "id": "bmxh8g22wq",
+      "type": "character",
+      "subject": "Gravel",
+      "text": "Gravel was the biggest and clumsiest of his siblings and learned to climb, jump and crawl through hide and seek.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/03-roof",
+        "quote": "As the biggest, heaviest and by far the clumsiest of my siblings, I could never hide well enough."
+      },
+      "updatedAt": "2026-12-10T07:25:38.312Z"
+    },
+    {
+      "id": "bmxh8g22wr",
+      "type": "movement",
+      "subject": "Agadir",
+      "text": "Agadir leaves down the tree after the pack.",
+      "storyTime": "night, around midnight",
+      "order": 4,
+      "from": "Temple roof",
+      "to": "tree by Temple entrance",
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/03-roof",
+        "quote": "Agadir gave me a glare, winked at Saba and disappeared down the tree."
+      },
+      "updatedAt": "2026-12-10T07:25:38.312Z"
+    },
+    {
+      "id": "bmxh8g22ws",
+      "type": "place",
+      "subject": "Temple roof",
+      "text": "The Temple roof has metal air vent boxes connected by pipes and the glass dome in the middle; trees reach it near the entrance.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/01-gods/03-roof",
+        "quote": "The place I crawled out of was one of many metal boxes standing here and there, connected with pipes, with the wind howling inside."
+      },
+      "updatedAt": "2026-12-10T07:25:38.312Z"
+    },
+    {
+      "id": "bmxh8gb3rt",
+      "type": "character",
+      "subject": "Gravel",
+      "text": "Gravel learned the canine dialect after leaving home to hide his feline dialect, and was bullied for it.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/01-argument",
+        "quote": "Since any hint of feline dialect got me bullied in the streets."
+      },
+      "updatedAt": "2026-12-10T07:25:50.007Z"
+    },
+    {
+      "id": "bmxh8gb3ru",
+      "type": "character",
+      "subject": "Gravel",
+      "text": "Gravel feels awe toward the Gods and an emptiness at their absence.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/01-argument",
+        "quote": "But even before I left home, I felt awe when looking at the faces of the Gods, in the images they left of themselves."
+      },
+      "updatedAt": "2026-12-10T07:25:50.007Z"
+    },
+    {
+      "id": "bmxh8gb3rv",
+      "type": "character",
+      "subject": "Saba",
+      "text": "Saba believes the Gods were just humans, an extinct species that abandoned them.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/01-argument",
+        "quote": "There are no Gods. Call them for what they were: humans."
+      },
+      "updatedAt": "2026-12-10T07:25:50.007Z"
+    },
+    {
+      "id": "bmxh8gb3rw",
+      "type": "world",
+      "subject": "Gods",
+      "text": "Dogs generally believe, as the Abbess preaches, that the Gods left because they were disappointed in disobedient cats.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/01-argument",
+        "quote": "Was it true, what the Abbess preached, that the Gods disappeared because they were disappointed in how the cats disobeyed them?"
+      },
+      "updatedAt": "2026-12-10T07:25:50.007Z"
+    },
+    {
+      "id": "bmxh8gb3rx",
+      "type": "character",
+      "subject": "Gravel",
+      "text": "Gravel was raised by a cat he calls Momma, without religion at home.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/01-argument",
+        "quote": "Momma, being a cat, didn't raise us in canine culture and we had never discussed religion at home."
+      },
+      "updatedAt": "2026-12-10T07:25:50.007Z"
+    },
+    {
+      "id": "bmxh8gb3ry",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "Gravel lets Saba go and promises not to turn her in.",
+      "storyTime": "night, around midnight",
+      "order": 1,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/01-argument",
+        "quote": "\"Go,\" I said, pointing at the tree with my nose. \"I won't turn you in.\""
+      },
+      "updatedAt": "2026-12-10T07:25:50.007Z"
+    },
+    {
+      "id": "bmxh8gb3rz",
+      "type": "movement",
+      "subject": "Saba",
+      "text": "Saba leaves the roof toward the tree.",
+      "storyTime": "night, around midnight",
+      "order": 2,
+      "from": "Temple roof",
+      "to": "tree by Temple entrance",
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/01-argument",
+        "quote": "She pounced in the direction of the tree, not looking back once."
+      },
+      "updatedAt": "2026-12-10T07:25:50.007Z"
+    },
+    {
+      "id": "bmxh8gb3r10",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "Gravel rehearses a false report for the Abbess and turns back to the vent.",
+      "storyTime": "night, around midnight",
+      "order": 3,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/01-argument",
+        "quote": "I shuddered at the thought and turned to the vent, through which I had climbed moments ago."
+      },
+      "updatedAt": "2026-12-10T07:25:50.007Z"
+    },
+    {
+      "id": "bmxh8gls211",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "Lightning sets the big tree by the Temple entrance on fire, and burning twigs fall through the hole in the dome.",
+      "storyTime": "night, around midnight",
+      "order": 1,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/02-fire",
+        "quote": "When I looked up, the big tree by the entrance was on fire."
+      },
+      "updatedAt": "2026-12-10T07:26:03.842Z"
+    },
+    {
+      "id": "bmxh8gls212",
+      "type": "event",
+      "subject": "Saba",
+      "text": "Saba is trapped on the roof because her tree is burning and the other trees are too far.",
+      "storyTime": "night, around midnight",
+      "order": 2,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/02-fire",
+        "quote": "She ran along the edge, looking for another tree, but the others were too far from the roof, even for a cat."
+      },
+      "updatedAt": "2026-12-10T07:26:03.842Z"
+    },
+    {
+      "id": "bmxh8gls213",
+      "type": "world",
+      "subject": "Fire alarm",
+      "text": "The fire alarm howl is three short and one long, taught at the Academy.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/02-fire",
+        "quote": "Three short and one long, over and over. The fire alarm."
+      },
+      "updatedAt": "2026-12-10T07:26:03.842Z"
+    },
+    {
+      "id": "bmxh8gls214",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "The patrol arrives and sounds the fire alarm.",
+      "storyTime": "night, around midnight",
+      "order": 3,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/02-fire",
+        "quote": "The patrol had arrived, and somebody had smelled smoke."
+      },
+      "updatedAt": "2026-12-10T07:26:03.842Z"
+    },
+    {
+      "id": "bmxh8gls215",
+      "type": "movement",
+      "subject": "Gravel",
+      "text": "Gravel and Saba climb down the smoky vent into the toy shop.",
+      "storyTime": "night, around midnight",
+      "order": 4,
+      "from": "Temple roof",
+      "to": "Temple toy shop",
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/02-fire",
+        "quote": "When we reached the hole above the toy shop, Saba dropped through it without waiting for me."
+      },
+      "updatedAt": "2026-12-10T07:26:03.842Z"
+    },
+    {
+      "id": "bmxh8gls216",
+      "type": "movement",
+      "subject": "Saba",
+      "text": "Saba goes down the vent ahead of Gravel into the toy shop.",
+      "storyTime": "night, around midnight",
+      "order": 4,
+      "from": "Temple roof",
+      "to": "Temple toy shop",
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/02-fire",
+        "quote": "She landed on the leaning shelf, bounced off the top of it and was on the floor among the scattered toys without making a sound."
+      },
+      "updatedAt": "2026-12-10T07:26:03.842Z"
+    },
+    {
+      "id": "bmxh8gls217",
+      "type": "character",
+      "subject": "Saba",
+      "text": "Saba is Gravel's big sister.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/02-fire",
+        "quote": "I followed the blurry white socks of my big sister."
+      },
+      "updatedAt": "2026-12-10T07:26:03.842Z"
+    },
+    {
+      "id": "bmxh8gls218",
+      "type": "place",
+      "subject": "Temple",
+      "text": "The atrium's old tree is dry, its branches wrapped around the wooden staircases, three floors below the dome.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/02-fire",
+        "quote": "Three floors below it stood the old tree in the atrium, dry as a bone, its branches wrapped around the wooden staircases."
+      },
+      "updatedAt": "2026-12-10T07:26:03.842Z"
+    },
+    {
+      "id": "bmxh8gls219",
+      "type": "event",
+      "subject": "Abbess",
+      "text": "The atrium tree smoulders, and the Abbess and Sarge order patrol dogs to save the library books.",
+      "storyTime": "night, around midnight",
+      "order": 5,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/02-fire",
+        "quote": "\"Library first! Get her books out! Two at a time! Move, move, move!\""
+      },
+      "updatedAt": "2026-12-10T07:26:03.842Z"
+    },
+    {
+      "id": "bmxh8gruz1e",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "Gravel unwraps the fabric from a lady God statue and breaks off its right arm.",
+      "storyTime": "night, around midnight",
+      "order": 1,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/03-bundle",
+        "quote": "When I finally tugged the last of it off her shoulders, her whole right arm came off with it and fell on the floor with a loud clonk."
+      },
+      "updatedAt": "2026-12-10T07:26:11.723Z"
+    },
+    {
+      "id": "bmxh8gruz1f",
+      "type": "event",
+      "subject": "Saba",
+      "text": "Flames shoot up the atrium tree and Saba gets into the fabric, which Gravel rolls into a bundle.",
+      "storyTime": "night, around midnight",
+      "order": 2,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/03-bundle",
+        "quote": "Down in the atrium, something cracked, and the first flames shot up the old tree."
+      },
+      "updatedAt": "2026-12-10T07:26:11.723Z"
+    },
+    {
+      "id": "bmxh8gruz1g",
+      "type": "movement",
+      "subject": "Gravel",
+      "text": "Gravel carries Saba along the mezzanine and down the south wing back stairs to the library.",
+      "storyTime": "night, around midnight",
+      "order": 3,
+      "from": "Temple toy shop",
+      "to": "Abbess's office",
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/03-bundle",
+        "quote": "The main stairs wound around the burning tree, so I went the long way, along the mezzanine to the back stairs in the south wing and down to the first floor."
+      },
+      "updatedAt": "2026-12-10T07:26:11.723Z"
+    },
+    {
+      "id": "bmxh8gruz1h",
+      "type": "event",
+      "subject": "Biscuit",
+      "text": "Biscuit sniffs toward the bundle, then his burning magazine singes his whiskers and he runs.",
+      "storyTime": "night, around midnight",
+      "order": 4,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/03-bundle",
+        "quote": "He trotted out of the library behind Sarge with a single magazine flapping in his mouth, its edges on fire, and as he passed me, his long nose twitched toward the bundle. Then the flames on his magazine reached his whiskers."
+      },
+      "updatedAt": "2026-12-10T07:26:11.723Z"
+    },
+    {
+      "id": "bmxh8gruz1i",
+      "type": "place",
+      "subject": "Temple",
+      "text": "A statue of a lady God wrapped in fabric stands in front of the toy shop.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/03-bundle",
+        "quote": "Right in front of the toy shop stood a statue of a God, a lady, with a long piece of soft fabric wound around and around her."
+      },
+      "updatedAt": "2026-12-10T07:26:11.723Z"
+    },
+    {
+      "id": "bmxh8gruz1j",
+      "type": "character",
+      "subject": "Saba",
+      "text": "Saba threatens to claw Gravel's eyes out if he drops her.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/03-bundle",
+        "quote": "\"If you drop me,\" came a muffled voice from inside the bundle, \"I will claw your eyes out.\""
+      },
+      "updatedAt": "2026-12-10T07:26:11.723Z"
+    },
+    {
+      "id": "bmxh8h3sq1k",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "A burning shelf falls across the hallway, cutting off the way to the main entrance.",
+      "storyTime": "night, around midnight",
+      "order": 1,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/04-library",
+        "quote": "I was right behind him when a burning shelf tipped out through the library door with a crash and fell across the hallway, books and flames everywhere. The way to the main entrance was gone."
+      },
+      "updatedAt": "2026-12-10T07:26:27.194Z"
+    },
+    {
+      "id": "bmxh8h3sq1l",
+      "type": "place",
+      "subject": "Temple",
+      "text": "The library has a second door on the far side opening onto the atrium.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/04-library",
+        "quote": "But the library had another door, on the far side, that opened onto the atrium."
+      },
+      "updatedAt": "2026-12-10T07:26:27.194Z"
+    },
+    {
+      "id": "bmxh8h3sq1m",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "The library burns faster than elsewhere, with a strong sour, fruity smell from the Abbess's office.",
+      "storyTime": "night, around midnight",
+      "order": 2,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/04-library",
+        "quote": "The library was burning faster than the hallway, faster even than the atrium, where the fire had started, and under the smoke there was that sour, fruity smell from the Abbess's office, stronger than I had ever smelled it."
+      },
+      "updatedAt": "2026-12-10T07:26:27.194Z"
+    },
+    {
+      "id": "bmxh8h3sq1n",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "Gravel sees a City map with a God poster pointing at a line running from the Towers through the Temple and Suburbs far beyond the City, before it burns.",
+      "storyTime": "night, around midnight",
+      "order": 3,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/04-library",
+        "quote": "And right where the God's finger pointed, one line started at the Towers, ran through the Temple, out through the Suburbs, and then kept going. Far, far away."
+      },
+      "updatedAt": "2026-12-10T07:26:27.194Z"
+    },
+    {
+      "id": "bmxh8h3sq1o",
+      "type": "character",
+      "subject": "Gravel",
+      "text": "Gravel had never thought there was anywhere outside the City to go.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/04-library",
+        "quote": "The Gods had drawn a line out of the City. I had never even thought there was anywhere else to go."
+      },
+      "updatedAt": "2026-12-10T07:26:27.194Z"
+    },
+    {
+      "id": "bmxh8h3sq1p",
+      "type": "world",
+      "subject": "City",
+      "text": "The City includes the Towers, the Temple and the Suburbs.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/04-library",
+        "quote": "one line started at the Towers, ran through the Temple, out through the Suburbs, and then kept going."
+      },
+      "updatedAt": "2026-12-10T07:26:27.194Z"
+    },
+    {
+      "id": "bmxh8h3sq1q",
+      "type": "movement",
+      "subject": "Gravel",
+      "text": "Gravel runs through the library's far door into the atrium.",
+      "storyTime": "night, around midnight",
+      "order": 4,
+      "from": "Abbess's office",
+      "to": "Temple atrium",
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/04-library",
+        "quote": "I ran out through the far door and into the atrium, right into a mess of dogs."
+      },
+      "updatedAt": "2026-12-10T07:26:27.194Z"
+    },
+    {
+      "id": "bmxh8h3sq1r",
+      "type": "event",
+      "subject": "Sarge",
+      "text": "Sarge orders everybody to drop the books and get out.",
+      "storyTime": "night, around midnight",
+      "order": 5,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/04-library",
+        "quote": "\"EVERYBODY OUT!\" Sarge's voice shook the Temple harder than any thunder."
+      },
+      "updatedAt": "2026-12-10T07:26:27.194Z"
+    },
+    {
+      "id": "bmxh8h3sq1s",
+      "type": "event",
+      "subject": "Abbess",
+      "text": "The Abbess howls in despair and tramples out of the library toward the main entrance ahead of everybody.",
+      "storyTime": "night, around midnight",
+      "order": 6,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/04-library",
+        "quote": "Somewhere in the smoke, the Abbess let out a howl of pure despair, louder than Sarge, louder than the thunder."
+      },
+      "updatedAt": "2026-12-10T07:26:27.194Z"
+    },
+    {
+      "id": "bmxh8h3sq1t",
+      "type": "movement",
+      "subject": "Gravel",
+      "text": "Gravel carries Saba across the atrium and out the main entrance; they are the last ones out.",
+      "storyTime": "night, around midnight",
+      "order": 7,
+      "from": "Temple atrium",
+      "to": "outside Temple main entrance",
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/04-library",
+        "quote": "Saba and I were the last ones out."
+      },
+      "updatedAt": "2026-12-10T07:26:27.194Z"
+    },
+    {
+      "id": "bmxh8hj8e2a",
+      "type": "character",
+      "subject": "Gravel",
+      "text": "Gravel came up with the over-under plan by himself in about one heartbeat.",
+      "order": 1,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "I had a plan, and it was a good plan, and I came up with it all by myself in about one heartbeat"
+      },
+      "updatedAt": "2026-12-10T07:44:00.640Z",
+      "storyTime": "night, around midnight",
+      "history": [
+        {
+          "text": "Gravel and Saba have a childhood trick called over-under.",
+          "at": "2026-12-10T07:26:47.198Z"
+        },
+        {
+          "text": "Gravel whispers 'over-under' to Saba, a plan he came up with himself.",
+          "at": "2026-12-10T07:41:09.627Z"
+        }
+      ]
+    },
+    {
+      "id": "bmxh8hj8e24",
+      "type": "event",
+      "subject": "Saba",
+      "text": "Saba springs off Gravel's back and lands on the Abbess's head, holding her neck fur.",
+      "storyTime": "night, around midnight",
+      "order": 2,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "Above me, Saba landed on the Abbess's head."
+      },
+      "updatedAt": "2026-12-10T07:44:00.640Z",
+      "history": [
+        {
+          "text": "Saba springs off Gravel's back and lands on the Abbess's head, holding on to her neck fur.",
+          "at": "2026-12-10T07:26:47.198Z"
+        }
+      ]
+    },
+    {
+      "id": "bmxh8hj8e25",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "Gravel slides on his belly under the Abbess between her front paws.",
+      "storyTime": "night, around midnight",
+      "order": 3,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "I went right under the Abbess's chin, between her front paws, through the curtain of wet gray fur that smelled of smoke and wet dust."
+      },
+      "updatedAt": "2026-12-10T07:44:00.640Z",
+      "history": [
+        {
+          "text": "Gravel slides on his belly under the Abbess, between her front paws.",
+          "at": "2026-12-10T07:26:47.198Z"
+        }
+      ]
+    },
+    {
+      "id": "bmxh8hj8e26",
+      "type": "event",
+      "subject": "Abbess",
+      "text": "The dogs jump at the Abbess to get the cat, and a brawl breaks out.",
+      "storyTime": "night, around midnight",
+      "order": 4,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "But this cat was on the back Abbess's neck, so they jumped at the Abbess'."
+      },
+      "updatedAt": "2026-12-10T07:26:47.198Z"
+    },
+    {
+      "id": "bmxh8hj8e27",
+      "type": "movement",
+      "subject": "Gravel",
+      "text": "Gravel and Saba escape under the cars and up a tree in the car park.",
+      "storyTime": "night, around midnight",
+      "order": 5,
+      "from": "Temple forecourt",
+      "to": "tree in the car park",
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "A few cars down, we were up a tree that had grown from a crack in the concrete."
+      },
+      "updatedAt": "2026-12-10T07:44:00.640Z",
+      "history": [
+        {
+          "text": "Gravel and Saba escape under the cars to a tree growing in the car park.",
+          "at": "2026-12-10T07:26:47.198Z"
+        },
+        {
+          "text": "Gravel and Saba escape under the cars to a tree in the car park.",
+          "at": "2026-12-10T07:34:36.457Z"
+        }
+      ]
+    },
+    {
+      "id": "bmxh8hj8e28",
+      "type": "movement",
+      "subject": "Saba",
+      "text": "Saba escapes with Gravel up a tree in the car park.",
+      "storyTime": "night, around midnight",
+      "order": 5,
+      "from": "Temple forecourt",
+      "to": "tree in the car park",
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "A few cars down, we were up a tree that had grown from a crack in the concrete."
+      },
+      "updatedAt": "2026-12-10T07:44:00.640Z",
+      "history": [
+        {
+          "text": "Saba escapes with Gravel up a tree among the cars.",
+          "at": "2026-12-10T07:26:47.198Z"
+        }
+      ]
+    },
+    {
+      "id": "bmxh900ov32",
+      "type": "event",
+      "subject": "Sarge",
+      "text": "Sarge rallies the patrol dogs by the main entrance as dogs search the forecourt.",
+      "storyTime": "night, around midnight",
+      "order": 6,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "By the main entrance, Sarge was rallying the patrol dogs."
+      },
+      "updatedAt": "2026-12-10T07:44:00.640Z",
+      "history": [
+        {
+          "text": "Sarge rallies the patrol dogs by the main entrance while dogs search the forecourt.",
+          "at": "2026-12-10T07:41:09.627Z"
+        }
+      ]
+    },
+    {
+      "id": "bmxh8hj8e2b",
+      "type": "character",
+      "subject": "Abbess",
+      "text": "The Abbess is the biggest and slowest dog in the forecourt, with long gray fur.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "The Abbess was the biggest dog in the forecourt. She was also the slowest."
+      },
+      "updatedAt": "2026-12-10T07:26:47.198Z"
+    },
+    {
+      "id": "bmxh900ov33",
+      "type": "character",
+      "subject": "Saba",
+      "text": "Saba thinks the over-under plan was stupid.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "\"That,\" she said, \"was a stupid idea.\""
+      },
+      "updatedAt": "2026-12-10T07:41:09.627Z"
+    },
+    {
+      "id": "bmxh8hj8e2c",
+      "type": "world",
+      "subject": "Dogs",
+      "text": "Dogs reflexively jump at cats, and don't know Gravel can climb trees.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "A dog sees a cat, and jumps."
+      },
+      "updatedAt": "2026-12-10T07:41:09.627Z",
+      "history": [
+        {
+          "text": "Dogs reflexively jump at cats, and don't know Gravel can climb.",
+          "at": "2026-12-10T07:26:47.198Z"
+        }
+      ]
+    },
+    {
+      "id": "bmxh8hbpt1w",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "Flames come out through the dome while no rain has yet fallen.",
+      "storyTime": "night, around midnight",
+      "order": 1,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/05-forecourt",
+        "quote": "Behind me, flames were coming out through the dome now."
+      },
+      "updatedAt": "2026-12-10T07:56:41.843Z",
+      "history": [
+        {
+          "text": "The crowd cheers Gravel as the night guard who howled and saved the Temple, and Sarge gives him a tiny nod.",
+          "at": "2026-12-10T07:26:37.457Z"
+        }
+      ]
+    },
+    {
+      "id": "bmxh8hbpt1z",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "Sarge, gray with ash, gives Gravel a tiny nod as the crowd cheers him.",
+      "storyTime": "night, around midnight",
+      "order": 2,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/05-forecourt",
+        "quote": "Even Sarge, standing by the main entrance with his fur gray with ash, looked at me and gave a tiny nod."
+      },
+      "updatedAt": "2026-12-10T07:56:41.843Z",
+      "history": [
+        {
+          "text": "The crowd believes a cat burned the Temple, and Gravel lies on top of Saba to shield her.",
+          "at": "2026-12-10T07:26:37.457Z"
+        }
+      ]
+    },
+    {
+      "id": "bmxh8hbpt20",
+      "type": "event",
+      "subject": "Abbess",
+      "text": "The Abbess calls Gravel 'our little guardian' and asks someone to take the artifact off him.",
+      "storyTime": "night, around midnight",
+      "order": 3,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/05-forecourt",
+        "quote": "\"Can someone take that artifact off him and let our hero rest?\""
+      },
+      "updatedAt": "2026-12-10T07:56:41.843Z",
+      "history": [
+        {
+          "text": "The Abbess smells Gravel's fear for the cat and calls him a traitor.",
+          "at": "2026-12-10T07:26:37.457Z"
+        }
+      ]
+    },
+    {
+      "id": "bmxh9jzzo4a",
+      "type": "character",
+      "subject": "Sarge",
+      "text": "Sarge's tail always hangs straight down.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/05-forecourt",
+        "quote": "His tail hung straight down. It always did."
+      },
+      "updatedAt": "2026-12-10T07:56:41.843Z"
+    },
+    {
+      "id": "bmxh8hbpt23",
+      "type": "character",
+      "subject": "Gravel",
+      "text": "Gravel's fear shows in his smell, sharp and bitter, which he cannot hold back.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/05-forecourt",
+        "quote": "Something sharp and bitter. Fear."
+      },
+      "updatedAt": "2026-12-10T07:56:41.843Z",
+      "history": [
+        {
+          "text": "Gravel's accent got him laughed at by Academy cadets.",
+          "at": "2026-12-10T07:26:37.457Z"
+        }
+      ]
+    },
+    {
+      "id": "bmxh9jzzp4b",
+      "type": "event",
+      "subject": "Abbess",
+      "text": "The Abbess roars 'TRAITOR' at Gravel.",
+      "storyTime": "night, around midnight",
+      "order": 4,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/02-dogs/05-forecourt",
+        "quote": "\"TRAITOR!\" the Abbess roared."
+      },
+      "updatedAt": "2026-12-10T07:56:41.843Z"
+    }
+  ],
+  "written": {
+    "bmxh8fmvu0": {
+      "subject": "Gravel",
+      "line": "- Gravel is a poodle-terrier cadet, top of his class in guarding. _(from “Interview”)_"
+    },
+    "bmxh8fmvu1": {
+      "subject": "Gravel",
+      "line": "- Gravel's parents got sick and died when he was too little to remember. _(from “Interview”)_"
+    },
+    "bmxh8fmvu2": {
+      "subject": "Gravel",
+      "line": "- Gravel calls himself the Last Guardian of the Temple. _(from “Interview”)_"
+    },
+    "bmxh8fuf6e": {
+      "subject": "Gravel",
+      "line": "- Gravel is a medium-size mix-breed with floppy ears, curling fur and an apparent dust allergy. _(from “Whiskers”)_"
+    },
+    "bmxh8fuf6f": {
+      "subject": "Gravel",
+      "line": "- Gravel is scared of anything that might jump out at him at night, and hides a secret he fears the Gods know. _(from “Whiskers”)_"
+    },
+    "bmxh8g22wp": {
+      "subject": "Gravel",
+      "line": "- Gravel's secret is that he was adopted by cats. _(from “Roof”)_"
+    },
+    "bmxh8g22wq": {
+      "subject": "Gravel",
+      "line": "- Gravel was the biggest and clumsiest of his siblings and learned to climb, jump and crawl through hide and seek. _(from “Roof”)_"
+    },
+    "bmxh8gb3rt": {
+      "subject": "Gravel",
+      "line": "- Gravel learned the canine dialect after leaving home to hide his feline dialect, and was bullied for it. _(from “Argument”)_"
+    },
+    "bmxh8gb3ru": {
+      "subject": "Gravel",
+      "line": "- Gravel feels awe toward the Gods and an emptiness at their absence. _(from “Argument”)_"
+    },
+    "bmxh8gb3rx": {
+      "subject": "Gravel",
+      "line": "- Gravel was raised by a cat he calls Momma, without religion at home. _(from “Argument”)_"
+    },
+    "bmxh8h3sq1o": {
+      "subject": "Gravel",
+      "line": "- Gravel had never thought there was anywhere outside the City to go. _(from “Library”)_"
+    },
+    "bmxh8hj8e2a": {
+      "subject": "Gravel",
+      "line": "- Gravel came up with the over-under plan by himself in about one heartbeat. _(night, around midnight · from “Escape”)_"
+    },
+    "bmxh8hbpt23": {
+      "subject": "Gravel",
+      "line": "- Gravel's fear shows in his smell, sharp and bitter, which he cannot hold back. _(from “Forecourt”)_"
+    },
+    "bmxh8fmvu3": {
+      "subject": "Sarge",
+      "line": "- Sarge, named Azan, is a large black and brown German Shepherd with a scar on his left eye. _(from “Interview”)_"
+    },
+    "bmxh9jzzo4a": {
+      "subject": "Sarge",
+      "line": "- Sarge's tail always hangs straight down. _(from “Forecourt”)_"
+    },
+    "bmxh8fmvu4": {
+      "subject": "Abbess",
+      "line": "- The Abbess is a huge pure-blooded Saint Bernard who can read lowercase letters and despises mongrels and cats. _(from “Interview”)_"
+    },
+    "bmxh8hj8e2b": {
+      "subject": "Abbess",
+      "line": "- The Abbess is the biggest and slowest dog in the forecourt, with long gray fur. _(from “Escape”)_"
+    },
+    "bmxh8fmvu5": {
+      "subject": "Buksi and Bramble",
+      "line": "- Buksi and Bramble are Doberman siblings guarding the Temple entrance by day. _(from “Interview”)_"
+    },
+    "bmxh8fuf6g": {
+      "subject": "Biscuit",
+      "line": "- Biscuit is a cunning sausage-dog from the Academy. _(from “Whiskers”)_"
+    },
+    "bmxh8g22wn": {
+      "subject": "Saba",
+      "line": "- Saba is a white-socked gray tabby with olive eyes, Gravel's adoptive sister. _(from “Roof”)_"
+    },
+    "bmxh8gb3rv": {
+      "subject": "Saba",
+      "line": "- Saba believes the Gods were just humans, an extinct species that abandoned them. _(from “Argument”)_"
+    },
+    "bmxh8gls217": {
+      "subject": "Saba",
+      "line": "- Saba is Gravel's big sister. _(from “Fire”)_"
+    },
+    "bmxh8gruz1j": {
+      "subject": "Saba",
+      "line": "- Saba threatens to claw Gravel's eyes out if he drops her. _(from “Bundle”)_"
+    },
+    "bmxh900ov33": {
+      "subject": "Saba",
+      "line": "- Saba thinks the over-under plan was stupid. _(from “Escape”)_"
+    },
+    "bmxh8g22wo": {
+      "subject": "Agadir",
+      "line": "- Agadir is a totally black cat with a white tail tip, Saba's boyfriend. _(from “Roof”)_"
+    },
+    "bmxh8fuf5b": {
+      "subject": "Gravel",
+      "line": "- Lightning reveals cat-like whiskers scratched onto the Temple's statues during Gravel's shift. _(night, around midnight · from “Whiskers”)_"
+    },
+    "bmxh8gb3ry": {
+      "subject": "Gravel",
+      "line": "- Gravel lets Saba go and promises not to turn her in. _(night, around midnight · from “Argument”)_"
+    },
+    "bmxh8gls211": {
+      "subject": "Gravel",
+      "line": "- Lightning sets the big tree by the Temple entrance on fire, and burning twigs fall through the hole in the dome. _(night, around midnight · from “Fire”)_"
+    },
+    "bmxh8gruz1e": {
+      "subject": "Gravel",
+      "line": "- Gravel unwraps the fabric from a lady God statue and breaks off its right arm. _(night, around midnight · from “Bundle”)_"
+    },
+    "bmxh8h3sq1k": {
+      "subject": "Gravel",
+      "line": "- A burning shelf falls across the hallway, cutting off the way to the main entrance. _(night, around midnight · from “Library”)_"
+    },
+    "bmxh8hbpt1w": {
+      "subject": "Gravel",
+      "line": "- Flames come out through the dome while no rain has yet fallen. _(night, around midnight · from “Forecourt”)_"
+    },
+    "bmxh8fmvu7": {
+      "subject": "Gravel",
+      "line": "- The Abbess inspects Gravel's thumbs and hires him as night guard, on condition he is not seen. _(from “Interview”)_"
+    },
+    "bmxh8g22wl": {
+      "subject": "Gravel",
+      "line": "- Gravel howls to alert the city patrol, and howls from the south and east reply. _(night, around midnight · from “Roof”)_"
+    },
+    "bmxh8h3sq1m": {
+      "subject": "Gravel",
+      "line": "- The library burns faster than elsewhere, with a strong sour, fruity smell from the Abbess's office. _(night, around midnight · from “Library”)_"
+    },
+    "bmxh8hbpt1z": {
+      "subject": "Gravel",
+      "line": "- Sarge, gray with ash, gives Gravel a tiny nod as the crowd cheers him. _(night, around midnight · from “Forecourt”)_"
+    },
+    "bmxh8fuf6d": {
+      "subject": "Gravel",
+      "line": "- Gravel finds a whiskered doll and the scent of several cats in the toy shop, and a ceiling hole used as their getaway route. _(night, around midnight · from “Whiskers”)_"
+    },
+    "bmxh8g22wm": {
+      "subject": "Gravel",
+      "line": "- Gravel pounces on the last cat, who slashes his nose and falls through the glass dome before he pulls her back up. _(night, around midnight · from “Roof”)_"
+    },
+    "bmxh8gb3r10": {
+      "subject": "Gravel",
+      "line": "- Gravel rehearses a false report for the Abbess and turns back to the vent. _(night, around midnight · from “Argument”)_"
+    },
+    "bmxh8gls214": {
+      "subject": "Gravel",
+      "line": "- The patrol arrives and sounds the fire alarm. _(night, around midnight · from “Fire”)_"
+    },
+    "bmxh8h3sq1n": {
+      "subject": "Gravel",
+      "line": "- Gravel sees a City map with a God poster pointing at a line running from the Towers through the Temple and Suburbs far beyond the City, before it burns. _(night, around midnight · from “Library”)_"
+    },
+    "bmxh8hj8e25": {
+      "subject": "Gravel",
+      "line": "- Gravel slides on his belly under the Abbess between her front paws. _(night, around midnight · from “Escape”)_"
+    },
+    "bmxh8gls212": {
+      "subject": "Saba",
+      "line": "- Saba is trapped on the roof because her tree is burning and the other trees are too far. _(night, around midnight · from “Fire”)_"
+    },
+    "bmxh8gruz1f": {
+      "subject": "Saba",
+      "line": "- Flames shoot up the atrium tree and Saba gets into the fabric, which Gravel rolls into a bundle. _(night, around midnight · from “Bundle”)_"
+    },
+    "bmxh8hj8e24": {
+      "subject": "Saba",
+      "line": "- Saba springs off Gravel's back and lands on the Abbess's head, holding her neck fur. _(night, around midnight · from “Escape”)_"
+    },
+    "bmxh8hbpt20": {
+      "subject": "Abbess",
+      "line": "- The Abbess calls Gravel 'our little guardian' and asks someone to take the artifact off him. _(night, around midnight · from “Forecourt”)_"
+    },
+    "bmxh8hj8e26": {
+      "subject": "Abbess",
+      "line": "- The dogs jump at the Abbess to get the cat, and a brawl breaks out. _(night, around midnight · from “Escape”)_"
+    },
+    "bmxh9jzzp4b": {
+      "subject": "Abbess",
+      "line": "- The Abbess roars 'TRAITOR' at Gravel. _(night, around midnight · from “Forecourt”)_"
+    },
+    "bmxh8gls219": {
+      "subject": "Abbess",
+      "line": "- The atrium tree smoulders, and the Abbess and Sarge order patrol dogs to save the library books. _(night, around midnight · from “Fire”)_"
+    },
+    "bmxh8h3sq1s": {
+      "subject": "Abbess",
+      "line": "- The Abbess howls in despair and tramples out of the library toward the main entrance ahead of everybody. _(night, around midnight · from “Library”)_"
+    },
+    "bmxh8gruz1h": {
+      "subject": "Biscuit",
+      "line": "- Biscuit sniffs toward the bundle, then his burning magazine singes his whiskers and he runs. _(night, around midnight · from “Bundle”)_"
+    },
+    "bmxh8h3sq1r": {
+      "subject": "Sarge",
+      "line": "- Sarge orders everybody to drop the books and get out. _(night, around midnight · from “Library”)_"
+    },
+    "bmxh900ov32": {
+      "subject": "Sarge",
+      "line": "- Sarge rallies the patrol dogs by the main entrance as dogs search the forecourt. _(night, around midnight · from “Escape”)_"
+    },
+    "bmxh8fmvu6": {
+      "subject": "Gravel",
+      "line": "- Sarge leads Gravel into the Temple and to the Abbess's office in the south wing library. _(Temple forecourt → Abbess's office · from “Interview”)_"
+    },
+    "bmxh8fuf6c": {
+      "subject": "Gravel",
+      "line": "- Gravel runs from the third floor toward a noise in a corner toy shop. _(Temple third floor → Temple toy shop · night, around midnight · from “Whiskers”)_"
+    },
+    "bmxh8g22wk": {
+      "subject": "Gravel",
+      "line": "- Gravel climbs through the ceiling hole and a vent tunnel onto the Temple roof. _(Temple toy shop → Temple roof · night, around midnight · from “Roof”)_"
+    },
+    "bmxh8gls215": {
+      "subject": "Gravel",
+      "line": "- Gravel and Saba climb down the smoky vent into the toy shop. _(Temple roof → Temple toy shop · night, around midnight · from “Fire”)_"
+    },
+    "bmxh8gruz1g": {
+      "subject": "Gravel",
+      "line": "- Gravel carries Saba along the mezzanine and down the south wing back stairs to the library. _(Temple toy shop → Abbess's office · night, around midnight · from “Bundle”)_"
+    },
+    "bmxh8h3sq1q": {
+      "subject": "Gravel",
+      "line": "- Gravel runs through the library's far door into the atrium. _(Abbess's office → Temple atrium · night, around midnight · from “Library”)_"
+    },
+    "bmxh8h3sq1t": {
+      "subject": "Gravel",
+      "line": "- Gravel carries Saba across the atrium and out the main entrance; they are the last ones out. _(Temple atrium → outside Temple main entrance · night, around midnight · from “Library”)_"
+    },
+    "bmxh8hj8e27": {
+      "subject": "Gravel",
+      "line": "- Gravel and Saba escape under the cars and up a tree in the car park. _(Temple forecourt → tree in the car park · night, around midnight · from “Escape”)_"
+    },
+    "bmxh8g22wr": {
+      "subject": "Agadir",
+      "line": "- Agadir leaves down the tree after the pack. _(Temple roof → tree by Temple entrance · night, around midnight · from “Roof”)_"
+    },
+    "bmxh8gb3rz": {
+      "subject": "Saba",
+      "line": "- Saba leaves the roof toward the tree. _(Temple roof → tree by Temple entrance · night, around midnight · from “Argument”)_"
+    },
+    "bmxh8gls216": {
+      "subject": "Saba",
+      "line": "- Saba goes down the vent ahead of Gravel into the toy shop. _(Temple roof → Temple toy shop · night, around midnight · from “Fire”)_"
+    },
+    "bmxh8hj8e28": {
+      "subject": "Saba",
+      "line": "- Saba escapes with Gravel up a tree in the car park. _(Temple forecourt → tree in the car park · night, around midnight · from “Escape”)_"
+    },
+    "bmxh8fmvu8": {
+      "subject": "Temple",
+      "line": "- The Temple is a wide former Gods' mall with murals, an atrium under a glass dome with an old twisted tree. _(from “Interview”)_"
+    },
+    "bmxh8fuf6h": {
+      "subject": "Temple",
+      "line": "- The Temple's glass dome has broken panes, and statues of the Gods stand on the mezzanines. _(from “Whiskers”)_"
+    },
+    "bmxh8gls218": {
+      "subject": "Temple",
+      "line": "- The atrium's old tree is dry, its branches wrapped around the wooden staircases, three floors below the dome. _(from “Fire”)_"
+    },
+    "bmxh8gruz1i": {
+      "subject": "Temple",
+      "line": "- A statue of a lady God wrapped in fabric stands in front of the toy shop. _(from “Bundle”)_"
+    },
+    "bmxh8h3sq1l": {
+      "subject": "Temple",
+      "line": "- The library has a second door on the far side opening onto the atrium. _(from “Library”)_"
+    },
+    "bmxh8fuf6i": {
+      "subject": "Temple toy shop",
+      "line": "- A corner toy shop in the Temple holds little cars, animals and miniature Gods, and has a ceiling hole above a collapsed shelf. _(from “Whiskers”)_"
+    },
+    "bmxh8g22ws": {
+      "subject": "Temple roof",
+      "line": "- The Temple roof has metal air vent boxes connected by pipes and the glass dome in the middle; trees reach it near the entrance. _(from “Roof”)_"
+    },
+    "bmxh8fmvu9": {
+      "subject": "The Gift",
+      "line": "- Dogs and cats received the Gift from the vanished Gods, shown by opposable thumbs; others are beasts. _(from “Interview”)_"
+    },
+    "bmxh8fmvua": {
+      "subject": "Reading",
+      "line": "- Average city dogs read only basic capital-letter words. _(from “Interview”)_"
+    },
+    "bmxh8fuf6j": {
+      "subject": "Cats",
+      "line": "- Cats are not supposed to be in the Temple. _(from “Whiskers”)_"
+    },
+    "bmxh8gb3rw": {
+      "subject": "Gods",
+      "line": "- Dogs generally believe, as the Abbess preaches, that the Gods left because they were disappointed in disobedient cats. _(from “Argument”)_"
+    },
+    "bmxh8gls213": {
+      "subject": "Fire alarm",
+      "line": "- The fire alarm howl is three short and one long, taught at the Academy. _(from “Fire”)_"
+    },
+    "bmxh8h3sq1p": {
+      "subject": "City",
+      "line": "- The City includes the Towers, the Temple and the Suburbs. _(from “Library”)_"
+    },
+    "bmxh8hj8e2c": {
+      "subject": "Dogs",
+      "line": "- Dogs reflexively jump at cats, and don't know Gravel can climb trees. _(from “Escape”)_"
+    }
+  }
 }
