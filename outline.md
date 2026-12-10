@@ -206,7 +206,7 @@ Status: draft written up to Saba leaving the roof; expansion planned.
 - On the way he passes Sarge and Biscuit as they run in and out with artifacts; this slows his escape.
 - At some point the dogs are ordered to evacuate the Temple. Gravel and Saba are the last ones out; by then the Temple is already heavily burned (the heavy rain comes too late to save it).
 - Dogs cheer him as the one whose howling alerted them.
-- Biscuit pulls the coat; Saba rolls out; Gravel's breath betrays him in front of the Abbess.
+- A dog pulls the coat; Saba rolls out; Gravel's breath betrays him in front of the Abbess.
 - **Chapter ends (cliffhanger):** Gravel and Saba surrounded by dogs who suddenly realize Gravel is a traitor.
 - By morning the Temple is in ruins (Ch. 2+). This is why Gravel is "the Last Guardian of the Temple".
 - Secret (revealed late): the Abbess herself spread the fire to the library (south wing) that night, to destroy the old writings.

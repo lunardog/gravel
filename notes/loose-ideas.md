@@ -31,3 +31,13 @@ Open:
 
 - Gravel forgives the Hunter because he sees him as fallible, as he himself was when he let out his anger at Biscuit.
 - He also remembers what the spoiled fruit did to him, how his judgment was impaired.
+
+## "I had a plan" (saved from Ch. 3, Escape)
+
+> I had a plan.
+>
+> I want to say that first, because of how things went later. I had a plan, and it was a good plan, and I came up with it all by myself in about one heartbeat, standing in the rain over my sister with every dog in the City showing me their teeth.
+
+- Best fit: Ch. 15–16, the quiet escape. "Because of how things went later" points straight at the Abbess's fire wrecking it.
+- The Ch. 3 version, where the plan works, sets up the reader to trust Gravel's plans, so the later one hurts more.
+- Ch. 16 echo: "I had a plan" comes back once it's in ruins (he tells the reader he's improvising).

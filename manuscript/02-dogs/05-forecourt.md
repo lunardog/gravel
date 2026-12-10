@@ -6,7 +6,7 @@ The Temple's forecourt was full of dogs, crowded between the rusty old cars and 
 
 Another dog turned around. And another one.
 
-"He howled first!"
+"He's the one who howled!"
 
 "He saved the Temple!"
 
@@ -24,7 +24,7 @@ She was her calm, majestic self again, walking slowly, as if nothing in the worl
 
 "Gravel!" someone called from the crowd. "It's Gravel, isn't it?"
 
-It was Bramble, the Doberman sister from the Temple entrance. Every night she had checked out as I checked in, and she had never said a word to me. She knew my name. She actually knew my name.
+It was Bramble. Every night she had checked out as I checked in, and she had never said a word to me. She knew my name. She actually knew my name.
 
 I was so busy being amazed that I didn't step back when she walked up to me, took the loose end of the fabric in her teeth and pulled.
 
@@ -70,8 +70,8 @@ Drip. Drop. Drip-drop.
 
 Then the sky split open, and the whole storm came down on us at once, so heavy that I could hardly see the Temple through it. It hissed on the burning roof and turned into steam. It soaked the books and the magazines and the papers the dogs had carried out of the fire, and I watched the pages go dark and soft and stick together. Now the Gods sent their rain. Now, when it was too late to save anything.
 
-Under me, Saba didn't move. Sarge stood by the main entrance, very still, with rain running off his scar. His tail didn't move. It never did.
+Under me, Saba had stopped shaking and was holding her breath. Sarge stood by the main entrance, very still, with rain running off his scar. His tail hung straight down. It always did.
 
-"TrrrraaaiTORRRRRR!" roared the Abbess.
+"TRAITOR!" the Abbess roared. It came out of her mouth all rolled up and wet, more a bark than a word. "TRAI-TOR!"
 
 The Gods had wanted me out of the Temple before morning. Now they had their wish. Behind me, their Temple was burning in the rain, and in front of me, in a circle that was getting smaller and smaller, every dog in the City was showing me their teeth.

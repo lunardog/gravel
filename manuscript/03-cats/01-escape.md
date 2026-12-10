@@ -1,14 +1,14 @@
 I had a plan.
 
-I want to say that first, because of how things went later. I had a plan, and it was a good plan, and I came up with it all by myself in about one heartbeat, standing in the rain over my sister with every dog in the City showing me their teeth.
+I want to say that first, because it doesn't happen to me often. I had a plan, and it was a good plan, and I came up with it all by myself in about one heartbeat, standing in the rain over my sister with every dog in the City showing me their teeth.
 
 Here's what I could see. In front of me, the Abbess. Around her, at least two dozen wet dogs. Sarge by the main entrance. Behind me, the burning Temple. Left and right, the rusty old cars, sitting in the rain like they always did.
 
 And right in front of my nose, two gray paws as big as my head.
 
-The Abbess was the biggest dog in the forecourt. She was also the slowest. She stood with her front paws wide apart, the way big old dogs do, and her long fur hung down from her chest like a wet curtain. Under that curtain there was a dark space just about the size of a pup.
+The Abbess was the biggest dog in the forecourt. She was also the slowest. She stood with her front paws wide apart, the way big old dogs do, and her long fur hung down from her chest like a wet curtain. 
 
-I looked up. She was looking down at us, her nose so close I could feel her breath. Then I looked at her paws again. Then I put my mouth against Saba's wet ear.
+I looked up. She was looking down at us, her nose so close I could feel her breath. I put my mouth against Saba's wet ear.
 
 "Saba" I whispered. "Over-under"
 
@@ -52,20 +52,17 @@ I didn't see her jump down. One moment she was a dark lump on top of the Abbess'
 
 Behind us, the Abbess shook off the last dog with a roar. Her nose went up into the rain and sniffed.
 
-We didn't wait for it to find us. Low, from one pair of legs to the next, then flat on our bellies and under the first car. Then the next one. Nobody looked under the cars.
+We didn't wait for it to find us. Low, from one pair of legs to the next, then flat on our bellies under a car. Then the next one. 
 
 A few cars down, we were up a tree that had grown from a crack in the concrete.
 
-Below us, dogs were scrambling all over the forecourt. The Abbess stood in the middle of it all, soaked and gray.
+Below us, dogs were scrambling all over the forecourt. The Abbess stood in the middle of it all, soaked and gray. By the main entrance, Sarge was rallying the patrol dogs. 
 
-"Find him!" she roared. "Find the traitor!"
+"How dumb are these dogs?" Saba whispered, "It's just a matter of time before one of them looks up."
 
-By the main entrance, Sarge was rallying the patrol dogs.
+"They don't know I can climb trees."
 
-One pair of them ran right past our tree. Neither of them looked up.
+Before the rain turned into a drizzle, the forefcourt was empty. We carefully climbed down.  
 
-"How dumb are they?" Saba whispered.
+We snuck around the narrowest of streets and climbed rooftops where we could jump from building to building. Barks echoed around the City. "Cats burned the Temple" was a common thread. My name, together with "that juvenile black doodle". I was the most wanted criminal in the City.
 
-"They don't know I can climb."
-
-"Oh."
