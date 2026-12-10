@@ -2,7 +2,7 @@
 
 ## Gravel
 
-- Gravel is a poodle-terrier cadet, top of his class in guarding. _(from “Interview”)_
+- Gravel is a poodle-terrier. As a cadet, he was top of his class in guarding. _(from “Interview”)_
 - Gravel's parents got sick and died when he was too little to remember. _(from “Interview”)_
 - Gravel calls himself the Last Guardian of the Temple. _(from “Interview”)_
 - Gravel is a medium-size mix-breed with floppy ears, curling fur and an apparent dust allergy. _(from “Whiskers”)_
