@@ -1,0 +1,14 @@
+## Exposition
+- Gravel leaves the City on his own (he runs; he isn't exiled); Saba stays in the City
+- Following the railway from the map, through the underground train tunnels to the outskirts; hoping for cats and dogs who don't know him
+- At the city limits: "DO NOT ENTER" signs facing outward, with biohazard pictograms; confusing to him (the City is safe, the outside dangerous)
+
+## Rising action
+- Outside, he realizes he's alone and can be himself: purrs and licks his paws, but also barks at birds and squirrels
+- Title: he steps off the concrete onto gravel, alone
+- Tired, he sleeps in a field
+- Maybe his first hunt in the wild
+- He meets a beast that never comes into the City
+
+## Resolution
+- Ending: he reaches the end of the railway that was supposed to lead him to another settlement: a collapsed tunnel. He'll have to go into the forest and climb the mountains

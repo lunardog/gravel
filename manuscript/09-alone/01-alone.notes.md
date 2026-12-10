@@ -1,0 +1,16 @@
+## Exposition
+- Saba, just broken up with Agadir, stumbles on Gravel in the forest; he thinks she's a hallucination
+- He brings up the old disagreement: he left home for a dog's life because he's attracted to female dogs, not female cats
+- Saba can't accept it
+- Heartbroken and raging, he tells her to go away and leave him alone; they part
+- Winter, in the forest far outside the City
+
+## Rising action
+- A bear attacks Gravel (he loses)
+
+## Resolution
+- As he thinks he's about to die: a loud BANG (the Hunter's rifle); he loses consciousness
+- First time humans appear in person
+
+## Setup
+- Off-page: the Abbess's party walks into the Town on rear paws, is leashed, caged and made to fight; the cats arrive and move freely

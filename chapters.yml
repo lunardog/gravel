@@ -1,0 +1,72 @@
+# Chapters in reading order. Each folder is in manuscript/; the build
+# (scripts/build-site.rb) reads this file for the part heading shown on the
+# chapters page, the title status, and whether the chapter is published.
+# published: false keeps the chapter out of the build (not built, not listed as a link).
+# Chapters 1 and 2 are the only published ones so far.
+chapters:
+  - folder: 01-gods
+    part: Part 1
+    title_status: final
+  - folder: 02-dogs
+    part: Part 1
+    title_status: final
+  - folder: 03-cats
+    part: Part 1
+    title_status: final
+    published: false
+  - folder: 04-gravel
+    part: Part 1
+    title_status: final
+    published: false
+  - folder: 05-acorn
+    part: Part 2
+    title_status: final
+    published: false
+  - folder: 06-mist
+    part: Part 2
+    title_status: final
+    published: false
+  - folder: 07-rock
+    part: Part 2
+    title_status: final
+    published: false
+  - folder: 08-stump
+    part: Part 2
+    title_status: final
+    published: false
+  - folder: 09-alone
+    part: Interlude
+    title_status: final
+    published: false
+  - folder: 10-heaven
+    part: Part 3
+    title_status: final
+    published: false
+  - folder: 11-hell
+    part: Part 3
+    title_status: final
+    published: false
+  - folder: 12-faith
+    part: Part 3
+    title_status: final
+    published: false
+  - folder: 13-blood
+    part: Part 3
+    title_status: final
+    published: false
+  - folder: 14-unholy
+    part: Part 4
+    title_status: final
+    published: false
+  - folder: 15-unleashed
+    part: Part 4
+    title_status: final
+    published: false
+  - folder: 16-unhinged
+    part: Part 4
+    title_status: final
+    published: false
+  - folder: 17-united
+    part: Part 4
+    title_status: final
+    published: false
