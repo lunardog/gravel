@@ -20,8 +20,8 @@ POLL_SECONDS = 1
 
 # Folders and files the build reads. Changes elsewhere (the notebook, the bible,
 # scripts) do not affect the site, so they are not watched.
-WATCHED_DIRS = %w[manuscript notes/characters css img _layouts _includes _plugins].freeze
-WATCHED_FILES = %w[_config.yml chapters.yml index.html chapters.html characters.html outline.md license.md].freeze
+WATCHED_DIRS = %w[notes/characters css img _layouts _includes _plugins].freeze
+WATCHED_FILES = %w[_config.yml index.html chapters.html characters.html outline.md license.md].freeze
 
 # Maps each watched file to its modification time and size.
 def snapshot
