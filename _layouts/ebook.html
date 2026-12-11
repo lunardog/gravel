@@ -7,16 +7,20 @@ layout: default
       <h1 class="title is-font-heading">Ch {{ page.chapter }}: {{ page.title }}</h1>
   </header>
 
-  <div class="ebook-viewport" id="ebook-viewport" tabindex="0" aria-label="Chapter text, one page per screen">
-    <div class="content ebook-pages">
-      {{ content }}
+  <div class="ebook-reading" id="ebook-reading">
+    <div class="ebook-viewport" id="ebook-viewport" tabindex="0" aria-label="Chapter text, one page per screen. Tap the sides or use the left and right arrow keys to turn pages.">
+      <div class="content ebook-pages">
+        {{ content }}
+      </div>
     </div>
+    <span class="ebook-arrow ebook-arrow-prev" aria-hidden="true">&lt;</span>
+    <span class="ebook-arrow ebook-arrow-next" aria-hidden="true">&gt;</span>
   </div>
 
   <nav class="ebook-nav is-font-heading" aria-label="Page navigation">
-    <button type="button" id="ebook-prev" aria-label="Previous page">&lt; <span class="is-hidden-mobile">Previous</span></button>
+    <button type="button" id="ebook-prev">Previous page</button>
     <span class="ebook-status">Page <span id="ebook-current">1</span> of <span id="ebook-total">1</span></span>
-    <button type="button" id="ebook-next" aria-label="Next page"><span class="is-hidden-mobile">Next </span>&gt;</button>
+    <button type="button" id="ebook-next">Next page</button>
   </nav>
 </article>
 
@@ -24,6 +28,7 @@ layout: default
 (function () {
   var view = document.getElementById('ebook-viewport');
   if (!view) { return; }
+  var reading = document.getElementById('ebook-reading');
   var prev = document.getElementById('ebook-prev');
   var next = document.getElementById('ebook-next');
   var current = document.getElementById('ebook-current');
@@ -54,10 +59,32 @@ layout: default
     total.textContent = pageCount();
     prev.disabled = index <= 0;
     next.disabled = index >= pageCount() - 1;
+    reading.classList.toggle('can-prev', index > 0);
+    reading.classList.toggle('can-next', index < pageCount() - 1);
   }
 
   prev.addEventListener('click', function () { go(currentPage() - 1); });
   next.addEventListener('click', function () { go(currentPage() + 1); });
+
+  function side(event) {
+    var bounds = view.getBoundingClientRect();
+    var x = (event.clientX - bounds.left) / bounds.width;
+    return x < 0.4 ? -1 : x >= 0.6 ? 1 : 0;
+  }
+
+  view.addEventListener('click', function (event) {
+    if (event.target.closest('a, button, input, select, textarea') || !window.getSelection().isCollapsed) { return; }
+    var direction = side(event);
+    if (direction) { go(currentPage() + direction); }
+  });
+  view.addEventListener('mousemove', function (event) {
+    var direction = side(event);
+    reading.classList.toggle('hover-prev', direction < 0);
+    reading.classList.toggle('hover-next', direction > 0);
+  });
+  view.addEventListener('mouseleave', function () {
+    reading.classList.remove('hover-prev', 'hover-next');
+  });
   // Gravity: when the user lets go, the text falls to the nearest page, speeding up as it goes.
   var snapTimer, glideId, gliding = false;
   var FALL_MS = 450;
