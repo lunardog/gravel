@@ -10,6 +10,7 @@
 - Gravel runs through the library's far door into the atrium. _(Abbess's office → Temple atrium · night, around midnight · from “Library”)_
 - Gravel carries Saba across the atrium and out the main entrance; they are the last ones out. _(Temple atrium → outside Temple main entrance · night, around midnight · from “Library”)_
 - Gravel and Saba escape under the cars and up a tree in the car park. _(Temple forecourt → tree in the car park · night, around midnight · from “Escape”)_
+- Gravel and Saba reach the large car park where they grew up, at almost dawn. _(Temple car park → Momma's bus · day 1, dawn · from “Momma”)_
 
 ## Agadir
 

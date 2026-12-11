@@ -15,3 +15,7 @@
 ## Temple roof
 
 - The Temple roof has metal air vent boxes connected by pipes and the glass dome in the middle; trees reach it near the entrance. _(from “Roof”)_
+
+## Temple car park
+
+- The large car park where the cats grew up was once home to both cat and dog families, with cars, buses and trailers, and trees that Gravel climbed. _(from “Momma”)_

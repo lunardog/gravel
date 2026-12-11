@@ -13,7 +13,6 @@
 - Gravel feels awe toward the Gods and an emptiness at their absence. _(from “Argument”)_
 - Gravel was raised by a cat he calls Momma, without religion at home. _(from “Argument”)_
 - Gravel had never thought there was anywhere outside the City to go. _(from “Library”)_
-- Gravel came up with the over-under plan by himself in about one heartbeat. _(night, around midnight · from “Escape”)_
 - Gravel's fear shows in his smell, sharp and bitter, which he cannot hold back. _(from “Forecourt”)_
 
 ## Sarge
@@ -33,6 +32,7 @@
 ## Biscuit
 
 - Biscuit is a cunning sausage-dog from the Academy. _(from “Whiskers”)_
+- Biscuit knows Gravel's scent and is the dog most likely to sniff him out. _(from “Momma”)_
 
 ## Saba
 
@@ -45,3 +45,23 @@
 ## Agadir
 
 - Agadir is a totally black cat with a white tail tip, Saba's boyfriend. _(from “Roof”)_
+
+## Momma
+
+- Momma is a white and fluffy cat who raised Gravel and Saba. _(from “Momma”)_
+
+## Piggy
+
+- Piggy is Gravel's rubber squeaky toy, dusty and cracked. _(from “Momma”)_
+
+## Hamachi
+
+- Hamachi is a black and white cat who squeezes through the tarp. _(from “Momma”)_
+
+## Kanpachi
+
+- Kanpachi is a twin cat of Hamachi who pulls a ball of white fur through the window slit. _(from “Momma”)_
+
+## Uni
+
+- Uni is a petite white cat, Gravel's sister, who wants to be called petite rather than little. _(from “Momma”)_

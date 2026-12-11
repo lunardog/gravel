@@ -23,6 +23,7 @@
 ## City
 
 - The City includes the Towers, the Temple and the Suburbs. _(from “Library”)_
+- The tunnels go everywhere in the City, and an entrance to the underground lies east of the car park. _(from “Momma”)_
 
 ## Dogs
 
