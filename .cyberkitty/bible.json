@@ -5,14 +5,21 @@
       "id": "bmxh8fmvu0",
       "type": "character",
       "subject": "Gravel",
-      "text": "Gravel is a poodle-terrier cadet, top of his class in guarding.",
+      "text": "Gravel is a poodle-terrier. As a cadet, he was top of his class in guarding.",
       "order": 0,
       "source": {
         "kind": "text",
         "sceneId": "manuscript/01-gods/01-interview",
         "quote": "\"Poodle-terrier,\" Sarge offered swiftly, his eyes fixed on the bookshelf in front of him."
       },
-      "updatedAt": "2026-12-10T07:25:18.618Z"
+      "updatedAt": "2026-12-10T11:46:15.006Z",
+      "history": [
+        {
+          "text": "Gravel is a poodle-terrier cadet, top of his class in guarding.",
+          "at": "2026-12-10T07:25:18.618Z"
+        }
+      ],
+      "corrected": true
     },
     {
       "id": "bmxh8fmvu1",
@@ -25,7 +32,7 @@
         "sceneId": "manuscript/01-gods/01-interview",
         "quote": "\"They got sick and died when I was too little to remember.\""
       },
-      "updatedAt": "2026-12-10T07:25:18.618Z"
+      "updatedAt": "2026-12-10T11:46:00.936Z"
     },
     {
       "id": "bmxh8fmvu2",
@@ -855,197 +862,6 @@
       "updatedAt": "2026-12-10T07:26:27.194Z"
     },
     {
-      "id": "bmxh8hj8e2a",
-      "type": "character",
-      "subject": "Gravel",
-      "text": "Gravel came up with the over-under plan by himself in about one heartbeat.",
-      "order": 1,
-      "source": {
-        "kind": "text",
-        "sceneId": "manuscript/03-cats/01-escape",
-        "quote": "I had a plan, and it was a good plan, and I came up with it all by myself in about one heartbeat"
-      },
-      "updatedAt": "2026-12-10T07:44:00.640Z",
-      "storyTime": "night, around midnight",
-      "history": [
-        {
-          "text": "Gravel and Saba have a childhood trick called over-under.",
-          "at": "2026-12-10T07:26:47.198Z"
-        },
-        {
-          "text": "Gravel whispers 'over-under' to Saba, a plan he came up with himself.",
-          "at": "2026-12-10T07:41:09.627Z"
-        }
-      ]
-    },
-    {
-      "id": "bmxh8hj8e24",
-      "type": "event",
-      "subject": "Saba",
-      "text": "Saba springs off Gravel's back and lands on the Abbess's head, holding her neck fur.",
-      "storyTime": "night, around midnight",
-      "order": 2,
-      "source": {
-        "kind": "text",
-        "sceneId": "manuscript/03-cats/01-escape",
-        "quote": "Above me, Saba landed on the Abbess's head."
-      },
-      "updatedAt": "2026-12-10T07:44:00.640Z",
-      "history": [
-        {
-          "text": "Saba springs off Gravel's back and lands on the Abbess's head, holding on to her neck fur.",
-          "at": "2026-12-10T07:26:47.198Z"
-        }
-      ]
-    },
-    {
-      "id": "bmxh8hj8e25",
-      "type": "event",
-      "subject": "Gravel",
-      "text": "Gravel slides on his belly under the Abbess between her front paws.",
-      "storyTime": "night, around midnight",
-      "order": 3,
-      "source": {
-        "kind": "text",
-        "sceneId": "manuscript/03-cats/01-escape",
-        "quote": "I went right under the Abbess's chin, between her front paws, through the curtain of wet gray fur that smelled of smoke and wet dust."
-      },
-      "updatedAt": "2026-12-10T07:44:00.640Z",
-      "history": [
-        {
-          "text": "Gravel slides on his belly under the Abbess, between her front paws.",
-          "at": "2026-12-10T07:26:47.198Z"
-        }
-      ]
-    },
-    {
-      "id": "bmxh8hj8e26",
-      "type": "event",
-      "subject": "Abbess",
-      "text": "The dogs jump at the Abbess to get the cat, and a brawl breaks out.",
-      "storyTime": "night, around midnight",
-      "order": 4,
-      "source": {
-        "kind": "text",
-        "sceneId": "manuscript/03-cats/01-escape",
-        "quote": "But this cat was on the back Abbess's neck, so they jumped at the Abbess'."
-      },
-      "updatedAt": "2026-12-10T07:26:47.198Z"
-    },
-    {
-      "id": "bmxh8hj8e27",
-      "type": "movement",
-      "subject": "Gravel",
-      "text": "Gravel and Saba escape under the cars and up a tree in the car park.",
-      "storyTime": "night, around midnight",
-      "order": 5,
-      "from": "Temple forecourt",
-      "to": "tree in the car park",
-      "source": {
-        "kind": "text",
-        "sceneId": "manuscript/03-cats/01-escape",
-        "quote": "A few cars down, we were up a tree that had grown from a crack in the concrete."
-      },
-      "updatedAt": "2026-12-10T07:44:00.640Z",
-      "history": [
-        {
-          "text": "Gravel and Saba escape under the cars to a tree growing in the car park.",
-          "at": "2026-12-10T07:26:47.198Z"
-        },
-        {
-          "text": "Gravel and Saba escape under the cars to a tree in the car park.",
-          "at": "2026-12-10T07:34:36.457Z"
-        }
-      ]
-    },
-    {
-      "id": "bmxh8hj8e28",
-      "type": "movement",
-      "subject": "Saba",
-      "text": "Saba escapes with Gravel up a tree in the car park.",
-      "storyTime": "night, around midnight",
-      "order": 5,
-      "from": "Temple forecourt",
-      "to": "tree in the car park",
-      "source": {
-        "kind": "text",
-        "sceneId": "manuscript/03-cats/01-escape",
-        "quote": "A few cars down, we were up a tree that had grown from a crack in the concrete."
-      },
-      "updatedAt": "2026-12-10T07:44:00.640Z",
-      "history": [
-        {
-          "text": "Saba escapes with Gravel up a tree among the cars.",
-          "at": "2026-12-10T07:26:47.198Z"
-        }
-      ]
-    },
-    {
-      "id": "bmxh900ov32",
-      "type": "event",
-      "subject": "Sarge",
-      "text": "Sarge rallies the patrol dogs by the main entrance as dogs search the forecourt.",
-      "storyTime": "night, around midnight",
-      "order": 6,
-      "source": {
-        "kind": "text",
-        "sceneId": "manuscript/03-cats/01-escape",
-        "quote": "By the main entrance, Sarge was rallying the patrol dogs."
-      },
-      "updatedAt": "2026-12-10T07:44:00.640Z",
-      "history": [
-        {
-          "text": "Sarge rallies the patrol dogs by the main entrance while dogs search the forecourt.",
-          "at": "2026-12-10T07:41:09.627Z"
-        }
-      ]
-    },
-    {
-      "id": "bmxh8hj8e2b",
-      "type": "character",
-      "subject": "Abbess",
-      "text": "The Abbess is the biggest and slowest dog in the forecourt, with long gray fur.",
-      "order": 0,
-      "source": {
-        "kind": "text",
-        "sceneId": "manuscript/03-cats/01-escape",
-        "quote": "The Abbess was the biggest dog in the forecourt. She was also the slowest."
-      },
-      "updatedAt": "2026-12-10T07:26:47.198Z"
-    },
-    {
-      "id": "bmxh900ov33",
-      "type": "character",
-      "subject": "Saba",
-      "text": "Saba thinks the over-under plan was stupid.",
-      "order": 0,
-      "source": {
-        "kind": "text",
-        "sceneId": "manuscript/03-cats/01-escape",
-        "quote": "\"That,\" she said, \"was a stupid idea.\""
-      },
-      "updatedAt": "2026-12-10T07:41:09.627Z"
-    },
-    {
-      "id": "bmxh8hj8e2c",
-      "type": "world",
-      "subject": "Dogs",
-      "text": "Dogs reflexively jump at cats, and don't know Gravel can climb trees.",
-      "order": 0,
-      "source": {
-        "kind": "text",
-        "sceneId": "manuscript/03-cats/01-escape",
-        "quote": "A dog sees a cat, and jumps."
-      },
-      "updatedAt": "2026-12-10T07:41:09.627Z",
-      "history": [
-        {
-          "text": "Dogs reflexively jump at cats, and don't know Gravel can climb.",
-          "at": "2026-12-10T07:26:47.198Z"
-        }
-      ]
-    },
-    {
       "id": "bmxh8hbpt1w",
       "type": "event",
       "subject": "Gravel",
@@ -1150,12 +966,373 @@
         "quote": "\"TRAITOR!\" the Abbess roared."
       },
       "updatedAt": "2026-12-10T07:56:41.843Z"
+    },
+    {
+      "id": "bmxh8hj8e25",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "Gravel came up with the over-under plan by himself in about one heartbeat.",
+      "storyTime": "night, around midnight",
+      "order": 1,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "I had a plan, and it was a good plan, and I came up with it all by myself in about one heartbeat, standing in the rain over my sister with every dog in the City showing me their teeth."
+      },
+      "updatedAt": "2026-12-11T02:20:42.296Z",
+      "history": [
+        {
+          "text": "Gravel slides on his belly under the Abbess, between her front paws.",
+          "at": "2026-12-10T07:26:47.198Z"
+        },
+        {
+          "text": "Gravel slides on his belly under the Abbess between her front paws.",
+          "at": "2026-12-10T07:44:00.640Z"
+        }
+      ]
+    },
+    {
+      "id": "bmxh8hj8e24",
+      "type": "event",
+      "subject": "Saba",
+      "text": "Saba springs off Gravel's back and lands on the Abbess's head, holding her neck fur.",
+      "storyTime": "night, around midnight",
+      "order": 2,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "I know because the Abbess screamed, and the whole big body above me jerked so hard I thought she would sit on me. She shook her head, but Saba held on to the fur behind her neck and didn't let go."
+      },
+      "updatedAt": "2026-12-10T07:44:00.640Z",
+      "history": [
+        {
+          "text": "Saba springs off Gravel's back and lands on the Abbess's head, holding on to her neck fur.",
+          "at": "2026-12-10T07:26:47.198Z"
+        }
+      ]
+    },
+    {
+      "id": "bmxiczrg86n",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "Gravel slides on his belly under the Abbess between her front paws.",
+      "storyTime": "night, around midnight",
+      "order": 3,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "I threw myself forward on my belly and slid. The concrete was slick with old mud, and I didn't even have to push. I went right under the Abbess's chin, between her front paws, through the curtain of wet gray fur that smelled of smoke and wet dust."
+      },
+      "updatedAt": "2026-12-11T02:20:42.296Z"
+    },
+    {
+      "id": "bmxh8hj8e26",
+      "type": "event",
+      "subject": "Abbess",
+      "text": "The dogs jump at the Abbess to get the cat, and a brawl breaks out.",
+      "storyTime": "night, around midnight",
+      "order": 4,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "It's a reflex, you know. A dog sees a cat, and jumps. That's all. But this cat was on the back Abbess's neck, so they jumped at the Abbess'."
+      },
+      "updatedAt": "2026-12-10T07:26:47.198Z"
+    },
+    {
+      "id": "bmxh8hj8e27",
+      "type": "movement",
+      "subject": "Gravel",
+      "text": "Gravel and Saba escape under the cars and up a tree in the car park.",
+      "storyTime": "night, around midnight",
+      "order": 5,
+      "from": "Temple forecourt",
+      "to": "tree in the car park",
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "A few cars down, we were up a tree that had grown from a crack in the concrete."
+      },
+      "updatedAt": "2026-12-10T07:44:00.640Z",
+      "history": [
+        {
+          "text": "Gravel and Saba escape under the cars to a tree growing in the car park.",
+          "at": "2026-12-10T07:26:47.198Z"
+        },
+        {
+          "text": "Gravel and Saba escape under the cars to a tree in the car park.",
+          "at": "2026-12-10T07:34:36.457Z"
+        }
+      ]
+    },
+    {
+      "id": "bmxh8hj8e28",
+      "type": "movement",
+      "subject": "Saba",
+      "text": "Saba escapes with Gravel up a tree in the car park.",
+      "storyTime": "night, around midnight",
+      "order": 5,
+      "from": "Temple forecourt",
+      "to": "tree in the car park",
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "A few cars down, we were up a tree that had grown from a crack in the concrete."
+      },
+      "updatedAt": "2026-12-10T07:44:00.640Z",
+      "history": [
+        {
+          "text": "Saba escapes with Gravel up a tree among the cars.",
+          "at": "2026-12-10T07:26:47.198Z"
+        }
+      ]
+    },
+    {
+      "id": "bmxh900ov32",
+      "type": "event",
+      "subject": "Sarge",
+      "text": "Sarge rallies the patrol dogs by the main entrance as dogs search the forecourt.",
+      "storyTime": "night, around midnight",
+      "order": 6,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "Below us, dogs were scrambling all over the forecourt. The Abbess stood in the middle of it all, soaked and gray. By the main entrance, Sarge was rallying the patrol dogs."
+      },
+      "updatedAt": "2026-12-10T07:44:00.640Z",
+      "history": [
+        {
+          "text": "Sarge rallies the patrol dogs by the main entrance while dogs search the forecourt.",
+          "at": "2026-12-10T07:41:09.627Z"
+        }
+      ]
+    },
+    {
+      "id": "bmxh8hj8e2b",
+      "type": "character",
+      "subject": "Abbess",
+      "text": "The Abbess is the biggest and slowest dog in the forecourt, with long gray fur.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "The Abbess was the biggest dog in the forecourt. She was also the slowest."
+      },
+      "updatedAt": "2026-12-10T07:26:47.198Z"
+    },
+    {
+      "id": "bmxh900ov33",
+      "type": "character",
+      "subject": "Saba",
+      "text": "Saba thinks the over-under plan was stupid.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "\"That,\" she said, \"was a stupid idea.\""
+      },
+      "updatedAt": "2026-12-10T07:41:09.627Z"
+    },
+    {
+      "id": "bmxh8hj8e2c",
+      "type": "world",
+      "subject": "Dogs",
+      "text": "Dogs reflexively jump at cats, and don't know Gravel can climb trees.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "\"They don't know I can climb trees.\""
+      },
+      "updatedAt": "2026-12-10T07:41:09.627Z",
+      "history": [
+        {
+          "text": "Dogs reflexively jump at cats, and don't know Gravel can climb.",
+          "at": "2026-12-10T07:26:47.198Z"
+        }
+      ]
+    },
+    {
+      "id": "bmxiczrg86o",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "Gravel and Saba climb rooftops and jump from building to building, and Gravel becomes the City's most wanted criminal.",
+      "storyTime": "night, around midnight",
+      "order": 7,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/01-escape",
+        "quote": "We snuck around the narrowest of streets and climbed rooftops where we could jump from building to building. Barks echoed around the City. \"Cats burned the Temple\" was a common thread. My name, together with \"that juvenile black doodle\". I was the most wanted criminal in the City."
+      },
+      "updatedAt": "2026-12-11T02:20:42.296Z"
+    },
+    {
+      "id": "bmxiczwmp76",
+      "type": "place",
+      "subject": "Temple car park",
+      "text": "The large car park where the cats grew up was once home to both cat and dog families, with cars, buses and trailers, and trees that Gravel climbed.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/02-momma",
+        "quote": "It was almost dawn when we reached the large car park where we grew up. Momma used to tell us that it used to be home to both cat and dog families, before we were born."
+      },
+      "updatedAt": "2026-12-11T02:20:49.009Z"
+    },
+    {
+      "id": "bmxiczwmp77",
+      "type": "movement",
+      "subject": "Gravel",
+      "text": "Gravel and Saba reach the large car park where they grew up, at almost dawn.",
+      "storyTime": "day 1, dawn",
+      "order": 10,
+      "from": "Temple car park",
+      "to": "Momma's bus",
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/02-momma",
+        "quote": "It was almost dawn when we reached the large car park where we grew up."
+      },
+      "updatedAt": "2026-12-11T02:20:49.009Z"
+    },
+    {
+      "id": "bmxiczwmp78",
+      "type": "character",
+      "subject": "Momma",
+      "text": "Momma is a white and fluffy cat who raised Gravel and Saba.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/02-momma",
+        "quote": "Other than Momma being white and fluffy and Saba being slender and striped, they looked so alike to me right now."
+      },
+      "updatedAt": "2026-12-11T02:20:49.009Z"
+    },
+    {
+      "id": "bmxiczwmp79",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "Momma scolds Saba for the fire, and Saba says it was the lightning.",
+      "storyTime": "day 1, dawn",
+      "order": 11,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/02-momma",
+        "quote": "\"I have nothing to do with the fire! It was the lightning!\""
+      },
+      "updatedAt": "2026-12-11T02:20:49.009Z"
+    },
+    {
+      "id": "bmxiczwmp7a",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "Gravel draws the whiskers on the statues, according to Momma's scolding.",
+      "storyTime": "day 1, dawn",
+      "order": 12,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/02-momma",
+        "quote": "\"Don't give me that excuse, young lady! I don't remember raising you to draw whiskers on stuff.\""
+      },
+      "updatedAt": "2026-12-11T02:20:49.009Z"
+    },
+    {
+      "id": "bmxiczwmp7b",
+      "type": "character",
+      "subject": "Piggy",
+      "text": "Piggy is Gravel's rubber squeaky toy, dusty and cracked.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/02-momma",
+        "quote": "There she was. Dusty, cracked, and discolored, but as happy as ever to play with me. My Piggy!"
+      },
+      "updatedAt": "2026-12-11T02:20:49.009Z"
+    },
+    {
+      "id": "bmxiczwmp7c",
+      "type": "character",
+      "subject": "Hamachi",
+      "text": "Hamachi is a black and white cat who squeezes through the tarp.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/02-momma",
+        "quote": "\"Hamachi! Will you ever learn to use the door?\", meowed Momma at the black and white cat, who was squeezing through the tarp that covered the other opening."
+      },
+      "updatedAt": "2026-12-11T02:20:49.009Z"
+    },
+    {
+      "id": "bmxiczwmp7d",
+      "type": "character",
+      "subject": "Kanpachi",
+      "text": "Kanpachi is a twin cat of Hamachi who pulls a ball of white fur through the window slit.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/02-momma",
+        "quote": "\"They're looking for Gravel.\", added Kanpachi, while pulling a ball of white fur through the window slit and into our bus."
+      },
+      "updatedAt": "2026-12-11T02:20:49.009Z"
+    },
+    {
+      "id": "bmxiczwmp7e",
+      "type": "character",
+      "subject": "Uni",
+      "text": "Uni is a petite white cat, Gravel's sister, who wants to be called petite rather than little.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/02-momma",
+        "quote": "The fur ball unrolled into a petite cat (never call Uni \"little\", she's \"petite\")"
+      },
+      "updatedAt": "2026-12-11T02:20:49.009Z"
+    },
+    {
+      "id": "bmxiczwmp7f",
+      "type": "event",
+      "subject": "Gravel",
+      "text": "Uni reports a Dachshund sniffing around the edge of the park, and Gravel guesses it is Biscuit.",
+      "storyTime": "day 1, dawn",
+      "order": 13,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/02-momma",
+        "quote": "\"There's a Dachshund sniffing around the edge of the park. Friend of yours?\""
+      },
+      "updatedAt": "2026-12-11T02:20:49.009Z"
+    },
+    {
+      "id": "bmxiczwmp7g",
+      "type": "character",
+      "subject": "Biscuit",
+      "text": "Biscuit knows Gravel's scent and is the dog most likely to sniff him out.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/02-momma",
+        "quote": "Biscuit, knowing my scent, was the most likely to sniff me out, and lead the dogs to Momma and the sibs."
+      },
+      "updatedAt": "2026-12-11T02:20:49.009Z"
+    },
+    {
+      "id": "bmxiczwmp7h",
+      "type": "world",
+      "subject": "City",
+      "text": "The tunnels go everywhere in the City, and an entrance to the underground lies east of the car park.",
+      "order": 0,
+      "source": {
+        "kind": "text",
+        "sceneId": "manuscript/03-cats/02-momma",
+        "quote": "There's an entrance to the underground east from here. The tunnels go everywhere in the City."
+      },
+      "updatedAt": "2026-12-11T02:20:49.009Z"
     }
   ],
   "written": {
     "bmxh8fmvu0": {
       "subject": "Gravel",
-      "line": "- Gravel is a poodle-terrier cadet, top of his class in guarding. _(from “Interview”)_"
+      "line": "- Gravel is a poodle-terrier. As a cadet, he was top of his class in guarding. _(from “Interview”)_"
     },
     "bmxh8fmvu1": {
       "subject": "Gravel",
@@ -1197,10 +1374,6 @@
       "subject": "Gravel",
       "line": "- Gravel had never thought there was anywhere outside the City to go. _(from “Library”)_"
     },
-    "bmxh8hj8e2a": {
-      "subject": "Gravel",
-      "line": "- Gravel came up with the over-under plan by himself in about one heartbeat. _(night, around midnight · from “Escape”)_"
-    },
     "bmxh8hbpt23": {
       "subject": "Gravel",
       "line": "- Gravel's fear shows in his smell, sharp and bitter, which he cannot hold back. _(from “Forecourt”)_"
@@ -1229,6 +1402,10 @@
       "subject": "Biscuit",
       "line": "- Biscuit is a cunning sausage-dog from the Academy. _(from “Whiskers”)_"
     },
+    "bmxiczwmp7g": {
+      "subject": "Biscuit",
+      "line": "- Biscuit knows Gravel's scent and is the dog most likely to sniff him out. _(from “Momma”)_"
+    },
     "bmxh8g22wn": {
       "subject": "Saba",
       "line": "- Saba is a white-socked gray tabby with olive eyes, Gravel's adoptive sister. _(from “Roof”)_"
@@ -1253,6 +1430,26 @@
       "subject": "Agadir",
       "line": "- Agadir is a totally black cat with a white tail tip, Saba's boyfriend. _(from “Roof”)_"
     },
+    "bmxiczwmp78": {
+      "subject": "Momma",
+      "line": "- Momma is a white and fluffy cat who raised Gravel and Saba. _(from “Momma”)_"
+    },
+    "bmxiczwmp7b": {
+      "subject": "Piggy",
+      "line": "- Piggy is Gravel's rubber squeaky toy, dusty and cracked. _(from “Momma”)_"
+    },
+    "bmxiczwmp7c": {
+      "subject": "Hamachi",
+      "line": "- Hamachi is a black and white cat who squeezes through the tarp. _(from “Momma”)_"
+    },
+    "bmxiczwmp7d": {
+      "subject": "Kanpachi",
+      "line": "- Kanpachi is a twin cat of Hamachi who pulls a ball of white fur through the window slit. _(from “Momma”)_"
+    },
+    "bmxiczwmp7e": {
+      "subject": "Uni",
+      "line": "- Uni is a petite white cat, Gravel's sister, who wants to be called petite rather than little. _(from “Momma”)_"
+    },
     "bmxh8fuf5b": {
       "subject": "Gravel",
       "line": "- Lightning reveals cat-like whiskers scratched onto the Temple's statues during Gravel's shift. _(night, around midnight · from “Whiskers”)_"
@@ -1276,6 +1473,10 @@
     "bmxh8hbpt1w": {
       "subject": "Gravel",
       "line": "- Flames come out through the dome while no rain has yet fallen. _(night, around midnight · from “Forecourt”)_"
+    },
+    "bmxh8hj8e25": {
+      "subject": "Gravel",
+      "line": "- Gravel came up with the over-under plan by himself in about one heartbeat. _(night, around midnight · from “Escape”)_"
     },
     "bmxh8fmvu7": {
       "subject": "Gravel",
@@ -1313,9 +1514,25 @@
       "subject": "Gravel",
       "line": "- Gravel sees a City map with a God poster pointing at a line running from the Towers through the Temple and Suburbs far beyond the City, before it burns. _(night, around midnight · from “Library”)_"
     },
-    "bmxh8hj8e25": {
+    "bmxiczrg86n": {
       "subject": "Gravel",
       "line": "- Gravel slides on his belly under the Abbess between her front paws. _(night, around midnight · from “Escape”)_"
+    },
+    "bmxiczrg86o": {
+      "subject": "Gravel",
+      "line": "- Gravel and Saba climb rooftops and jump from building to building, and Gravel becomes the City's most wanted criminal. _(night, around midnight · from “Escape”)_"
+    },
+    "bmxiczwmp79": {
+      "subject": "Gravel",
+      "line": "- Momma scolds Saba for the fire, and Saba says it was the lightning. _(day 1, dawn · from “Momma”)_"
+    },
+    "bmxiczwmp7a": {
+      "subject": "Gravel",
+      "line": "- Gravel draws the whiskers on the statues, according to Momma's scolding. _(day 1, dawn · from “Momma”)_"
+    },
+    "bmxiczwmp7f": {
+      "subject": "Gravel",
+      "line": "- Uni reports a Dachshund sniffing around the edge of the park, and Gravel guesses it is Biscuit. _(day 1, dawn · from “Momma”)_"
     },
     "bmxh8gls212": {
       "subject": "Saba",
@@ -1333,13 +1550,13 @@
       "subject": "Abbess",
       "line": "- The Abbess calls Gravel 'our little guardian' and asks someone to take the artifact off him. _(night, around midnight · from “Forecourt”)_"
     },
-    "bmxh8hj8e26": {
-      "subject": "Abbess",
-      "line": "- The dogs jump at the Abbess to get the cat, and a brawl breaks out. _(night, around midnight · from “Escape”)_"
-    },
     "bmxh9jzzp4b": {
       "subject": "Abbess",
       "line": "- The Abbess roars 'TRAITOR' at Gravel. _(night, around midnight · from “Forecourt”)_"
+    },
+    "bmxh8hj8e26": {
+      "subject": "Abbess",
+      "line": "- The dogs jump at the Abbess to get the cat, and a brawl breaks out. _(night, around midnight · from “Escape”)_"
     },
     "bmxh8gls219": {
       "subject": "Abbess",
@@ -1393,6 +1610,10 @@
       "subject": "Gravel",
       "line": "- Gravel and Saba escape under the cars and up a tree in the car park. _(Temple forecourt → tree in the car park · night, around midnight · from “Escape”)_"
     },
+    "bmxiczwmp77": {
+      "subject": "Gravel",
+      "line": "- Gravel and Saba reach the large car park where they grew up, at almost dawn. _(Temple car park → Momma's bus · day 1, dawn · from “Momma”)_"
+    },
     "bmxh8g22wr": {
       "subject": "Agadir",
       "line": "- Agadir leaves down the tree after the pack. _(Temple roof → tree by Temple entrance · night, around midnight · from “Roof”)_"
@@ -1437,6 +1658,10 @@
       "subject": "Temple roof",
       "line": "- The Temple roof has metal air vent boxes connected by pipes and the glass dome in the middle; trees reach it near the entrance. _(from “Roof”)_"
     },
+    "bmxiczwmp76": {
+      "subject": "Temple car park",
+      "line": "- The large car park where the cats grew up was once home to both cat and dog families, with cars, buses and trailers, and trees that Gravel climbed. _(from “Momma”)_"
+    },
     "bmxh8fmvu9": {
       "subject": "The Gift",
       "line": "- Dogs and cats received the Gift from the vanished Gods, shown by opposable thumbs; others are beasts. _(from “Interview”)_"
@@ -1460,6 +1685,10 @@
     "bmxh8h3sq1p": {
       "subject": "City",
       "line": "- The City includes the Towers, the Temple and the Suburbs. _(from “Library”)_"
+    },
+    "bmxiczwmp7h": {
+      "subject": "City",
+      "line": "- The tunnels go everywhere in the City, and an entrance to the underground lies east of the car park. _(from “Momma”)_"
     },
     "bmxh8hj8e2c": {
       "subject": "Dogs",
