@@ -1,3 +1,5 @@
+# All the whiskers
+
 This one night something was different though. It was around midnight, I was on the third floor, about halfway through my shift.
 
 The Gods were furious and wanted me out of the Temple before morning. They frantically rattled the broken panes of the glass dome with gusts of cold, sharp wind, raising dust devils from the ancient artifacts. I wondered if I was about to become the first dog ever to die by smashing his snout on a marble floor in a sneezing accident. That would have been pretty mangy, just when things were looking up for me.

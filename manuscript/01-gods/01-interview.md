@@ -1,3 +1,4 @@
+# The Job Interview
 Dogs are terrible at keeping secrets. We're good at barking, chasing, sniffing, growling and guarding. Guarding isn't the same as keeping a secret, though. How can you keep a big honking Temple full of artifacts left by ancient Gods... a secret? Guarding is more about keeping uninvited visitors out and the artifacts in.
 
 My job was to guard the Temple. My official job title was "night guard", but in my head I was the Guardian of the Temple.
