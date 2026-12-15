@@ -27,6 +27,12 @@ jobs:
 
       - uses: actions/configure-pages@v5
 
+      # Refreshes the scene counts in _data/chapters.yml from manuscript/ so the
+      # progress boxes match the current text. Runs before the build; the
+      # change is only used in this build and is not committed back.
+      - name: Update progress
+        run: ruby scripts/update-progress.rb
+
       # Assembles the chapter pages from manuscript/ and runs the Jekyll build
       # (with the plugins in _plugins/) into _site/. GitHub's built-in Pages
       # build would publish the raw manuscript and notes, so it is not used.
