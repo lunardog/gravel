@@ -32,11 +32,14 @@ make sense. Cyberkitty's planner and writer roles are not needed here.
 | Movements | `bible/movements.md` | Who went from where to where, and when. |
 | Places | `bible/places.md` | One `##` per location, bullet per fact. |
 | World rules | `bible/world.md` | Rules and objects. |
-| Loose ideas | `notes/loose-ideas.md` | Ideas not yet placed in the outline. |
-| Character pages | `notes/characters/<Name>.md` | One file per character. Author-facing. |
+| Loose ideas | `bible/loose-ideas.md` | Ideas not yet placed in the outline. |
+| Planning | `bible/nine-point-structure.md`, `bible/try-fail-outline.md` | Structure and outline plans. |
+| Glossary | `bible/worldbuilding-glossary.md` | Terms and names. |
+| Character pages | `notes/characters/<Name>.md` | One file per character. Author-facing; these are site pages. |
 
-Facts in `bible/` describe what the manuscript currently says. Author plans
-go in `notes/`, not in `bible/`.
+`bible/` holds the story's notes. Facts that the manuscript states go in the
+bible files with quotes; plans and ideas sit beside them in the same folder.
+Keep the two apart: a planned event is not a fact until a scene shows it.
 
 Bible bullet format, matching the existing files:
 

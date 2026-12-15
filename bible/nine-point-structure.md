@@ -16,7 +16,7 @@ Rigid belief is the villain, not hierarchy. Power, hierarchy and rank are real, 
 1. **Hook:** Gravel hides his feline upbringing, bullied for his accent, sure of his fixed place among the dogs.
 2. **Plot Turn 1:** The Temple fire. Biscuit pulls the coat, the secret is out.
 3. **Pinch 1:** The dogs as bigots. Momma's place, Sarge's order, most wanted.
-4. **Pinch 1b:** The Acorn torture. The dogs become villains, not just misinformed bigots. (See loose-ideas.md.)
+4. **Pinch 1b:** The Acorn torture. The dogs become villains, not just misinformed bigots. (See loose-ideas.md in this folder.)
 5. **Midpoint:** Not placed yet. (The pigs are a candidate: the first world with different rules.)
 6. **Pinch 2a:** The ring. His faith in the Gods wavers.
 7. **Pinch 2b:** Biscuit's death sets up the real villain. Gravel's own belief that Biscuit's owner would nurse him back to health breaks.

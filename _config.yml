@@ -31,10 +31,7 @@ exclude:
   - CLAUDE.md
   - README.md
   - comic
-  - notes/loose-ideas.md
-  - notes/nine-point-structure.md
-  - notes/try-fail-outline.md
-  - notes/worldbuilding-glossary.md
+  - bible
 
 # Compile css/site.scss to a single expanded file, without a source map.
 sass:
