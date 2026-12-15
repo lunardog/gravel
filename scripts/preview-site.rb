@@ -5,8 +5,10 @@
 # http://localhost:4000/gravel/ so the links match the production baseurl.
 #
 # The script watches the files the site is built from. When one changes, it
-# rebuilds _site/; the browser then only needs a reload. Watching uses a timed
-# check of file times, so it needs no gems beyond the ones in the Gemfile.
+# rebuilds _site/; the browser then only needs a reload. A change in manuscript/
+# also reruns scripts/update-progress.rb first, so the scene counts stay current.
+# Watching uses a timed check of file times, so it needs no gems beyond the
+# ones in the Gemfile.
 #
 # Usage (once: bundle install):  bundle exec ruby scripts/preview-site.rb
 # Stop the server with Ctrl-C.
@@ -19,8 +21,9 @@ PORT = 4000
 POLL_SECONDS = 1
 
 # Folders and files the build reads. Changes elsewhere (the notebook, the bible,
-# scripts) do not affect the site, so they are not watched.
-WATCHED_DIRS = %w[notes/characters css img _layouts _includes _plugins].freeze
+# scripts) do not affect the site, so they are not watched. manuscript/ is the
+# source for every chapter, and _data/ holds chapters.yml, which sets the order.
+WATCHED_DIRS = %w[manuscript _data notes/characters css img _layouts _includes _plugins].freeze
 WATCHED_FILES = %w[_config.yml index.html chapters.html characters.html outline.md license.md].freeze
 
 # Maps each watched file to its modification time and size.
@@ -35,12 +38,25 @@ def snapshot
   end
 end
 
+# Runs as its own process: update-progress.rb defines a second main, which
+# would clash with build-site.rb's. It rewrites _data/chapters.yml.
+def update_progress
+  puts "Updating scene counts..."
+  warn "Scene count update failed" unless system(RbConfig.ruby, File.join(ROOT, "scripts", "update-progress.rb"))
+end
+
 def rebuild
   puts "Rebuilding..."
   main
 rescue SystemExit, StandardError => e
   # A broken build (for example, a bad chapters.yml) should not stop the preview.
   warn "Build failed: #{e.message}"
+end
+
+# True when a changed file is under manuscript/.
+def manuscript_changed?(before, after)
+  prefix = File.join(MANUSCRIPT, "")
+  (before.keys | after.keys).any? { |path| path.start_with?(prefix) && before[path] != after[path] }
 end
 
 def serve(site)
@@ -55,6 +71,7 @@ def serve(site)
       server.shutdown
     end
 
+    update_progress
     rebuild
     thread = Thread.new { server.start }
     puts "Serving #{site} at http://localhost:#{PORT}/gravel/ (Ctrl-C to stop)"
@@ -66,7 +83,10 @@ def serve(site)
       current = snapshot
       next if current == seen
 
-      seen = current
+      update_progress if manuscript_changed?(seen, current)
+      # Take the snapshot after the update, so its write to chapters.yml is not
+      # seen as a new change (which would loop).
+      seen = snapshot
       rebuild
     end
     thread.join
