@@ -25,7 +25,7 @@ MANUSCRIPT = File.join(ROOT, "manuscript")
 # build, so it cannot be published by accident.
 SITE_FILES = %w[
   _config.yml _data _includes _layouts _plugins css img
-  Gemfile Gemfile.lock index.html chapters.html characters.html license.md outline.md
+  Gemfile Gemfile.lock index.html chapters.html characters.html license.md
 ].freeze
 
 def slugify(text)
@@ -103,6 +103,8 @@ def copy_site(stage)
   # Only the character notes are pages; the other notes stay out of the build.
   FileUtils.mkdir_p(File.join(stage, "notes"))
   FileUtils.cp_r(File.join(ROOT, "notes", "characters"), File.join(stage, "notes"))
+  # The outline is the one planning note that is a page; it is copied to the stage root for write_note_pages.
+  FileUtils.cp(File.join(ROOT, "notes", "outline.md"), File.join(stage, "outline.md"))
 end
 
 def build(stage)
