@@ -27,11 +27,6 @@ Open:
 
 - Gravel is taken by the Butcher and realizes he is the prize, but still hopes it's part of a divine plan.
 
-## Forgiving the Hunter
-
-- Gravel forgives the Hunter because he sees him as fallible, as he himself was when he let out his anger at Biscuit.
-- He also remembers what the spoiled fruit did to him, how his judgment was impaired.
-
 ## "I had a plan" (saved from Ch. 3, Escape)
 
 > I had a plan.
@@ -41,3 +36,7 @@ Open:
 - Best fit: Ch. 15–16, the quiet escape. "Because of how things went later" points straight at the Abbess's fire wrecking it.
 - The Ch. 3 version, where the plan works, sets up the reader to trust Gravel's plans, so the later one hurts more.
 - Ch. 16 echo: "I had a plan" comes back once it's in ruins (he tells the reader he's improvising).
+
+## Abandoned ideas
+
+- An-na is blind. Dropped to avoid the trope of a pure character defined by a disability.

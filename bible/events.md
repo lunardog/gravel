@@ -4,7 +4,6 @@
 
 - Lightning reveals cat-like whiskers scratched onto the Temple's statues during Gravel's shift. _(night, around midnight)_
 - Gravel lets Saba go and promises not to turn her in. _(night, around midnight)_
-- Lightning sets the big tree by the Temple entrance on fire, and burning twigs fall through the hole in the dome. _(night, around midnight)_
 - Gravel unwraps the fabric from a lady God statue and breaks off its right arm. _(night, around midnight)_
 - A burning shelf falls across the hallway, cutting off the way to the main entrance. _(night, around midnight)_
 - Flames come out through the dome while no rain has yet fallen. _(night, around midnight)_
@@ -20,7 +19,7 @@
 - Gravel sees a City map with a God poster pointing at a line running from the Towers through the Temple and Suburbs far beyond the City, before it burns. _(night, around midnight)_
 - Gravel slides on his belly under the Abbess between her front paws. _(night, around midnight)_
 - Gravel and Saba climb rooftops and jump from building to building, and Gravel becomes the City's most wanted criminal. _(night, around midnight)_
-- Momma scolds Saba for the fire, and Saba says it was the lightning. _(day 1, dawn)_
+- Momma scolds Saba for the fire, and Saba denies starting it. _(day 1, dawn)_
 - Gravel draws the whiskers on the statues, according to Momma's scolding. _(day 1, dawn)_
 - Uni reports a Dachshund sniffing around the edge of the park, and Gravel guesses it is Biscuit. _(day 1, dawn)_
 

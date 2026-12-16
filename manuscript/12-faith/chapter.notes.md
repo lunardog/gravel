@@ -5,13 +5,14 @@ The Hunter's dog, still half-believing in human kindness.
 Owned by a cruel human; Biscuit is dead; his naivety is gone.
 
 ## Exposition
-- A rigged gamble, from Gravel's view: he can't follow the game but senses drink, shouting, the scent of cheating
-- He lands with the Butcher, far less kind than the Hunter, in the cages with the Abbess
+- He arrives at the Butcher's, far less kind than the Hunter, in the cages with the Abbess (the rigged bet that sent him there is at the end of Ch. 11)
 
 ## Rising action
-- The Abbess gets him up to speed: how the dogs arrived and were caged
+- The Abbess gets him up to speed: how the dogs arrived and were caged. She explains how the Butcher took her: he knows how to immobilize large animals, such as a pig or a cow, and so could hold a Saint Bernard captive
 - The Abbess's confession (nearby cages): she spread the fire to the library herself. He is the proud believer, she the one who has lost her faith
 - The Butcher shoots Biscuit in the pen for being useless in the ring; Gravel hears the yelp and a BANG
+- No body of Biscuit is shown; only the blood is left in the pen (Ch. 13).
+- Gravel sees a pig carcass, which helps him understand the Butcher's nature. It comes close to Biscuit's death, to deepen its impact; the exact order around the shooting is flexible
 
 ## Resolution
 - Gravel loses his naivety

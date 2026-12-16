@@ -17,7 +17,13 @@ Has heard humans may still exist; his identity is loosening. Biscuit has found h
 - Piggy: Gravel's childhood squeaky rubber toy (dusty pink, cracked; the squeal he loved at Momma's place, Ch. 3). Reference it when he meets the real pigs: the squeal, and the pigs' reaction to a toy shaped like one of them.
 - Gravel may get drunk on spoiled fruit with the adult pigs
 - Fight: playfight with piglets; Gravel climbs trees and jumps on them from above
-- Biscuit and the Dobermans find the pigs; while Gravel is away, the Dobermans hurt or even kill a piglet
+- Biscuit and the Dobermans find the pigs; while Gravel is away, the Dobermans torture Acorn; he survives with bruises, and no pig dies
+- Biscuit is at the torture, and Gravel is angry at him when they fight. This sets up Biscuit's death
+- Acorn keeps control of himself and is less drunk than Gravel, who is drunk for the first time
+- Why Gravel runs is left to the unreliable narrator. The torture is shown in some cutaway scenes, then Gravel wakes up hungover
+- At the pigs, Gravel passes out from drinking too much. This is not a repeat of the bear concussion (a giant wild animal knocked him out)
+- Afterward, Gravel is guilty, desperate and hopeless. He recovers by focusing on survival, and he is still wondering what to do next when he meets Mist (Ch. 6)
+- The torture of Acorn is the grievance Gravel settles with the Dobermans
 
 ## Resolution
 - The adult pigs tell Gravel to go away; he can't stay while the dogs are on his trail

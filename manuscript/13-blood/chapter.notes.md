@@ -8,7 +8,8 @@ Has thrown a fight on purpose; beaten and leashed in the pen where Biscuit died.
 - Gravel's fights are different now, less angry
 
 ## Rising action
-- Last fight: Sarge. Gravel tells him the Abbess is well and lets him win: losing as rebellion, and step one of the escape plan
+- Last fight: Sarge. Gravel tells him the Abbess is well and lets him win: losing as rebellion, and step one of the escape plan. Sarge does not fully understand the plan. He only sees his Gods making him fight other dogs, and he is enslaved and filled with rage. He recognizes Gravel, who is now a wanted figure in the City. Sarge's main concern is survival.
+- The Abbess tells Gravel how she learned, from the library's writings, that the City was where the disease started. Gravel is trying to make sense of his lost faith. This comes after Biscuit's death.
 
 ## Resolution
 - Beaten and left leashed in the pen, as planned; Biscuit's blood is still there

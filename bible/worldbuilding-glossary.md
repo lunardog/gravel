@@ -3,12 +3,13 @@
 Terms and decisions confirmed by the author. Used for consistency checks.
 
 ## Geography
-- **The City**: where dogs and cats live; the Temple is here. Surrounded by forests and mountains, and reachable only by bridge or tunnel. Once those collapsed (maybe on purpose), it was sealed: no railway or road leads out. (Whether the City is on the coast: open.)
-- **The Towers / Cat Towers**: the same place. The skyscraper district of the City, where cats live. Also called the business district (same place). Gravel calls it "Cat Towers". What it used to be may or may not be explained.
-- **Neutral zones**: before the war, parts of the City where cats and dogs lived side by side (e.g. where Momma lived and Gravel grew up). Use "neutral zone" (not "mixed zone").
-- **The dog zone**: the rest of the City, ruled by dogs and the Patrol.
-- **The underground train tunnels**: run under the City to the outskirts; Gravel's way out of the City, following the railway. Beyond the outskirts, the line ends at a collapsed tunnel (end of Ch. 4).
-- **Temple Station**: the station by the Temple, close to the suburbs (not in the business district); on the railway map Gravel sees in Ch. 1.
+- **The City**: where dogs and cats live. The Towers are at its centre, with suburbs spreading out in all directions, and a larger area of suburbs to the West. The Temple is in the Dogs' suburbs, not in the Towers (it may sit at the Towers' edge). Surrounded by forests and mountains, and reachable only by bridge or tunnel. Once those collapsed (maybe on purpose), it was sealed: no railway or road leads out. (Whether the City is on the coast: open.)
+- **The Towers / Cat Towers**: the same place. The tall-building area of the City: business, hotels and high-rise apartments. Cats gather there because they like to climb. Gravel calls it "Cat Towers". Likely not shown on the page.
+- **Neutral zones**: before the war, parts of the City where cats and dogs lived side by side, with no clear border, in the area closest to the Towers (e.g. Momma's car park, where Gravel grew up). Cats and dogs lived there in roughly equal numbers, not getting in each other's way, though not friendly either. The neutral zones were lost when the Dogs started policing the suburbs and the Cats had to flee. Use "neutral zone" (not "mixed zone").
+- **The Dogs' suburbs**: the donut-shaped suburbs around the Towers, ruled by dogs and the Patrol.
+- **The underground train tunnels**: run under the City to the outskirts; Gravel's way out of the City, following the railway. Beyond the outskirts, the line runs through suburbs, farmland and then hills, to a tunnel through the mountain range. The tunnel has collapsed (end of Ch. 4). The station Gravel can tell is outside lies beyond the collapse. Gravel must cross the forest and mountains heading west, hoping to find the other end of the tunnel and follow it to where he believes the Gods want him to go.
+- **The railway map** (Ch. 1): the Towers have several metro stations. A line runs west from the Towers through Temple Station and some suburban stations. It continues past what Gravel can recognize as the City's edge, to at least one station he can tell is outside the City. Other lines outside the City may appear on the map too, but this long line catches his eye.
+- **Temple Station**: on the western line, in the suburbs near the Temple.
 - **City limits**: marked by "DO NOT ENTER" signs facing outward, with biohazard pictograms (left over from the virus).
 - **The Forest and the Mountains**: outside the City.
 - **The Human town**: a post-apocalyptic town where humans survive, beyond the mountains: a smaller settlement over the range from the City. Its name is on the railway map but stays unclear (Gravel can't read). The Hunter lives on its outskirts.
@@ -16,7 +17,7 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 
 ## Backstory (author's private notes; not revealed in the book)
 - The City was ground zero of the disease. Now cats and dogs rule it.
-- Outside, human civilization survived, though decimated. Undecided: whether the virus was a weapon; whether it lingered in the City so people had to flee; whether the Abbess found this out (in the library's writings).
+- Outside, human civilization survived, though decimated. Undecided: whether the virus was a weapon; whether it lingered in the City so people had to flee. Decided: the Abbess found out, from the library's writings, that the City was where the disease started.
 - A virus killed most humans. As a side effect, it transferred genes to the animals closest to humans. That is the real origin of the Gift.
 - This fits the species line: dogs, cats and the partly domesticated pigs got it; wild wolves and bears didn't.
 - The survivors are a post-technological society. Humans have no concept of "the Gift".
@@ -24,7 +25,7 @@ Terms and decisions confirmed by the author. Used for consistency checks.
 
 ## The Cat–Dog war
 - Starts right after Gravel's escape from Momma's place (after Ch. 1).
-- While the expeditions are away, it's a cold war: cats are herded into the Towers, the neutral zones are gone, and dog patrols are more aggressive toward any cat in the dog zone.
+- While the expeditions are away, it's a cold war: cats are herded into the Towers, the neutral zones are gone, and dog patrols are more aggressive toward any cat in the Dogs' suburbs.
 - Gravel doesn't see this himself; Saba and his siblings tell him about it in the Town.
 - Doesn't end on the page. When the book ends, the conditions for peace are in place: without the Abbess the dogs will soon tire of the cold war, Sarge will lead the Patrol into peacekeeping, and the cats can return to the neutral zone.
 

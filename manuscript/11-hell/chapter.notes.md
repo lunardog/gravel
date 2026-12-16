@@ -17,3 +17,5 @@ A famous ring fighter whose faith in humans is under serious question.
 ## Resolution
 - Gravel keeps winning, becomes famous; the Hunter makes money
 - He starts to understand how humans think and picks up some words; his faith in their kindness and intelligence is shaken
+- At the end of the chapter, the Hunter loses Gravel in a rigged bet. Gravel can't follow the game but senses drink, shouting and the smell of cheating. The bar fight and the pull-away happen then, off-page; there is no hint of them on the page. Gravel does not see the Hunter again until the escape.
+- Gravel is sold to the Butcher. He takes it as a God providing for him, and does not yet see the Butcher's nature.

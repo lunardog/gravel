@@ -65,3 +65,8 @@
 ## Uni
 
 - Uni is a petite white cat, Gravel's sister, who wants to be called petite rather than little.
+
+## An-na
+
+- An-na is the Hunter's daughter, planned at 15 (not yet in a scene). _(planned · Ch. 10 onward)_
+- An-na is angry when her father comes home without Gravel, drunk and maybe bruised after a bar fight. She is not in Gravel's point of view for this. _(planned · off-page, Ch. 11 Hell)_

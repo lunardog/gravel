@@ -10,6 +10,7 @@ Alone and half-mad in the winter forest. Saved from a bear by a human and uncons
 - Saba can't accept it
 - Heartbroken and raging, he tells her to go away and leave him alone; they part
 - Winter, in the forest far outside the City
+- Gravel yells at the cruel world, and the noise wakes the bear. Gravel's noise draws danger, a theme that runs through the book
 
 ## Rising action
 - A bear attacks Gravel (he loses)
