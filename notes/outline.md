@@ -23,7 +23,6 @@ Chapter title status is tracked in `_data/chapters.yml`. Part names are working 
   - Howls to alert the city patrol; patrol answers from south and east.
   - Catches the last cat; she falls through the glass dome, he saves her: it's Saba, his adopted cat sister. Meets Agadir (her boyfriend).
   - Reveal: Gravel was raised by cats (secret).
-  - Argument about the Gods/humans; Gravel lets Saba go.
 - Status: drafted through the forecourt cliffhanger (end of Ch. 2). Ch. 1 ends on the roof with Gravel's secret; Ch. 2 opens with the argument.
 
 #### Notes
@@ -40,6 +39,7 @@ Chapter title status is tracked in `_data/chapters.yml`. Part names are working 
 #### Plot
 
 - The roof argument ends; lightning, the Temple fire; Saba smuggled out in a God's fabric; the burning library and the railway map; the forecourt: Saba unrolled, Gravel exposed as a traitor as the rain falls.
+- Argument about the Gods/humans; Gravel lets Saba go.
 - Planned expansion (author's notes):
   - Saba heads for the tree, but before she reaches it, lightning strikes the tree; the Temple catches fire. Her escape route is cut off.
   - Agadir and the other cats have already escaped down the tree. They will be back soon (later chapters).
