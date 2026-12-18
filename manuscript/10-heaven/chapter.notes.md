@@ -25,4 +25,3 @@ Living with humans; Saba has accepted him (though he thinks it's heaven); a two-
 
 ## Notes
 - An-na is 15 (the author had 10 to 20 in mind).
-- There is no single point where Gravel forgives the Hunter, and he holds no strong grudge: he sees a man who made a bad decision while drunk, and remembers his own drunken regret.

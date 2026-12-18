@@ -25,4 +25,4 @@ Owned by a cruel human; Biscuit is dead; his naivety is gone.
 - Gravel believes Gods may use money and alcohol as their right, which is part of why the sale doesn't look bad to him at first.
 - Gravel and the Butcher both hunt, in a sense: the wolves and Gravel hunt for food, the Butcher hunts with money and sells meat. Gravel will always feel closer to the Hunter than to the Butcher.
 - The Butcher also owns the Abbess.
-- After Biscuit's death, Gravel sees humans in general for what they are, not only the Hunter.
+- After Biscuit's death, Gravel sees humans in general for what they are.
