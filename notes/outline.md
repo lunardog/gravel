@@ -170,7 +170,6 @@ Chapter title status is tracked in `_data/chapters.yml`. Part names are working 
 
 - Ch. 1: placement of the reading remark.
 - Ch. 3: alternate route (unconfirmed): instead of the tunnels, Agadir's crew and Gravel's siblings cause chaos and help him escape to the Towers.
-- Ch. 8: whether Stump leaves before morning and Mist follows, or they leave together that morning.
 - Ch. 5 (pigs) to be made darker.
 - Ch. 14 is still fuzzy (shape), including the details of the quiet escape plan.
 - Exact timing of Saba's arrival in the pen (before Gravel unclips his leash, for now).
