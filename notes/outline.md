@@ -23,6 +23,7 @@ Chapter title status is tracked in `_data/chapters.yml`. Part names are working 
   - Howls to alert the city patrol; patrol answers from south and east.
   - Catches the last cat; she falls through the glass dome, he saves her: it's Saba, his adopted cat sister. Meets Agadir (her boyfriend).
   - Reveal: Gravel was raised by cats (secret).
+- Planned (not yet in the draft): a rusty old lightning rod on the roof, near the edge by the tree Saba uses to get down, so it is there when it is struck in Ch. 2.
 - Status: drafted through the forecourt cliffhanger (end of Ch. 2). Ch. 1 ends on the roof with Gravel's secret; Ch. 2 opens with the argument.
 
 #### Notes
@@ -40,24 +41,30 @@ Chapter title status is tracked in `_data/chapters.yml`. Part names are working 
 
 - The roof argument ends; Gravel lets Saba go; the Temple fire; Saba smuggled out in a God's fabric; the burning library and the railway map; the forecourt: Saba unrolled, Gravel exposed as a traitor as the rain falls.
 - Planned expansion (author's notes):
-  - The Temple catches fire, cutting off Saba's escape route.
+  - Lightning strikes the rusty lightning rod, not the tree. Flash and bang at the same time, pressure in the chest, ears ringing, ozone smell. The tree does not burn.
+  - Saba was nearer the rod: she is knocked unconscious, breathing shallowly. Gravel is knocked flat, slowly regains his senses, then sniffs her out. Saba stays unconscious, with no lines, until the forecourt.
+  - Off-page, the same strike starts the fire: the Abbess is awake and drunk in the library, faith shattered, pouring spirits onto the shelves of scripture (no smashing). A flash, a muted crackle, and sparks from the window (the rod is badly grounded) set them on fire. To her, the Gods finished what she started. Nobody on the roof knows this.
   - Agadir and the other cats have already escaped down the tree. They will be back soon (later chapters).
-  - Patrol dogs raise a fire alarm; Sarge comes to the scene.
-  - Gravel and Saba are stuck on the roof. The broken dome leads to a swarm of Temple staff rescuing artifacts in growing smoke, so they go back through the air vent to the toy shop (safer). Saba climbs down to the toy shop by herself.
-  - Gravel unwinds a long piece of fabric from a lady God statue (breaking off her arm), rolls Saba up in it and carries the bundle in his teeth to the main entrance.
+  - Time has passed: Gravel realizes dogs are swarming below, carrying things out of the Temple. Patrol dogs raise a fire alarm; Sarge comes to the scene.
+  - Gravel can't climb down the tree holding Saba, so he carries her back down the air vent to the toy shop (scruff carry, the way Momma carried kittens).
+  - Gravel unwinds a long piece of fabric from a lady God statue (breaking off her arm), rolls Saba up in it and carries the bundle in his teeth to the main entrance. When Biscuit sniffs the bundle, it doesn't move (an unconscious cat).
   - On the way he passes Sarge and Biscuit as they run in and out with artifacts; this slows his escape.
+  - The fire starts in the library and spreads from there; the atrium catches later, while the dogs are evacuating.
+  - The library: bottles everywhere, and it smells of spirits such as brandy (baked fruit plus a sharp sting that waters his eyes). Gravel doesn't know what alcohol is (he learns with the pigs and from the humans); he only remembers the smell and the bottles.
   - At some point the dogs are ordered to evacuate the Temple. Gravel and Saba are the last ones out; by then the Temple is already heavily burned (the heavy rain comes too late to save it).
   - Dogs cheer him as the one whose howling alerted them.
-  - The Abbess asks for "that artifact" to be taken off him; Bramble, who has never spoken to him but knows his name, pulls the fabric, and Saba rolls out at the Abbess's feet. The crowd cheers: he caught the cat who burned the Temple.
+  - The Abbess asks for "that artifact" to be taken off him; Bramble, who has never spoken to him but knows his name, pulls the fabric, and Saba rolls out at the Abbess's feet. She wakes up as she rolls out: confused, half-deaf, surrounded by dogs. The crowd cheers: he caught the cat who burned the Temple.
+  - The Abbess leads the dogs into believing the cats started the fire, though she saw it start in the library herself. Her smell in the forecourt matches the spirits smell in the library.
   - For one heartbeat Gravel is tempted to let them believe it. Then he lies down on top of Saba to shield her, ears flat, tail between his legs, and smells fear on his own breath. This time he can't hold it.
   - The Abbess sniffs him: "This one is afraid. Not of the vermin. For the vermin." The rain finally falls, too late, soaking the rescued books, and she roars "Traitor!"
+  - Under Gravel's belly, he feels Saba shift and press low (she can crawl), setting up the escape. Saba is less snarky from here until she is caught up (Ch. 3).
 - **Ch. 2 ends (cliffhanger):** Gravel and Saba surrounded by dogs who suddenly realize Gravel is a traitor.
 - By morning the Temple is in ruins (Ch. 3+). This is why Gravel is "the Last Guardian of the Temple".
 - The railway map: during the fire, Gravel sees an old railway map among the library's writings. It burns. He remembers it only roughly: the business district, Temple Station, a line from there with many names on it, and one name he doesn't recognize: a place outside the City that humans named. That place is the Town (its name stays unclear). (Now in the Ch. 2 draft: the line runs from the Towers, through the Temple and the Suburbs, and out of the City.)
 
 #### Notes
 
-- The current draft has lightning strike the tree; remove it. The fire's cause stays a mystery until the Abbess confesses (see the Ch. 2 chapter notes).
+- The current draft has lightning strike the tree, with a burning branch, sparks blowing toward the dome, and a twig falling through Saba's hole onto the atrium tree; all of that goes. Saba's lines on the roof, in the bundle and in the library go too, since she is unconscious. To the characters, the fire's cause stays a mystery until the Abbess confesses (Ch. 12).
 - The atrium does not burn at first. It starts burning later, while the dogs are evacuating. At first the message to the dogs is that the library is on fire and spreading, so they should save the artifacts. This gives both the cats and the Abbess plausible deniability.
 - An earlier version, without the strike, had Gravel and Saba trapped by Patrol dogs at the entrance, then mysterious smoke. The Patrol linked the defaced statues to cats, which made Gravel's protectiveness of Saba look like terrorism.
 - Railway map and the Human town's name:
@@ -69,7 +76,9 @@ Chapter title status is tracked in `_data/chapters.yml`. Part names are working 
 
 #### Plot
 
-- Escape from the forecourt by over-under (Saba onto the Abbess's head, Gravel beneath) and under the parked cars to a tree in the car park, then over the rooftops.
+- Escape from the forecourt by over-under: Gravel goes Over, Saba goes Under. Saba crawls out from under Gravel's belly and under the Abbess. Gravel climbs the Abbess's lowered snout; dogs start jumping at the Abbess as she tries to get him off. He jumps off at the back (cat reflexes), grabs Saba by the scruff and slides with her under a car, past dogs barking and biting each other in the rain.
+- Saba rides on Gravel's back to the tree in the car park, recovering on the way, then climbs it herself; then over the rooftops.
+- Gravel gets Saba up to speed in dialogue: she missed everything from the lightning strike to waking up among the dogs.
 - After Chapter 2 (bridge to this chapter): heavy rain starts falling. Gravel and Saba get away by climbing trees, which the dogs don't expect from Gravel. They avoid the search parties and spend the rest of the night at Momma's place.
 - At Momma's place (exposition scene): Saba and Momma have a heated discussion while Gravel plays with his old toy, a squeaky rubber pig. Comic setup for his first meeting with real pigs later.
 - Dawn at the family bus, where Momma scolds Saba and Gravel for the fire and the whiskers.
@@ -82,7 +91,7 @@ Chapter title status is tracked in `_data/chapters.yml`. Part names are working 
 #### Notes
 
 - Ch. 3 Escape: Gravel's plan works (Over-Under). The "because of how things went later" opening is saved for the quiet escape (Ch. 15–16), which the Abbess's fire wrecks.
-- At Momma's place, Saba denies starting the fire. How it began stays a mystery until the Abbess confesses. Momma asks what Saba was doing in dog territory and suggests her boyfriend is to blame. Saba blames Gravel, who pounced on her on the roof. The accusation is a deflection she knows is unfair: she chose to climb onto the roof, and Gravel only stopped her from getting away. She is being mean, and part of her knows it.
+- At Momma's place, Saba denies starting the fire. She was unconscious from the strike until the forecourt, so she genuinely doesn't know how it started; the dogs already say the cats did it. Her "It was the lightning!" line in the draft is to be rewritten so the cause stays a mystery until the Abbess confesses. Momma's scolding can stay. Momma asks what Saba was doing in dog territory and suggests her boyfriend is to blame. Saba blames Gravel, who pounced on her on the roof. The accusation is a deflection she knows is unfair: she chose to climb onto the roof, and Gravel only stopped her from getting away. She is being mean, and part of her knows it.
 - What Saba and Momma argue about at Momma's place: open (see Gaps).
 
 ### Ch. 4 Gravel
@@ -232,7 +241,7 @@ Chapter title status is tracked in `_data/chapters.yml`. Part names are working 
 #### Plot
 
 - **Arrival at the Butcher's:** Ch. 12 opens with Gravel among the Butcher's caged dogs and the Abbess. She gets him up to speed on what happened to the dogs (how they arrived and were caged).
-- **The Abbess's confession (nearby cages):** she explains what she learned from the library's writings and how it broke her faith. She is the one who has lost her faith; he is the proud believer.
+- **The Abbess's confession (nearby cages):** she no longer loses her faith: she is convinced the Gods are punishing her. She confesses that, drunk and furious, she poured spirits on the scripture; the lightning's sparks through the window set them on fire; she blamed the cats. She marched to the Town on two hind legs to be absolved, and believes the cage is her penance, and the other dogs' too.
 - **Biscuit's death (turning point):** the Butcher kills Biscuit in the pen for being useless in the ring. From the Abbess's cages, Gravel hears Biscuit's yelp and a BANG. Gravel and the reader are right to assume the blood later found in the pen is Biscuit's. This is when Gravel loses his naivety.
 - After Biscuit's death, Gravel's fights are different, less angry.
 
@@ -402,6 +411,8 @@ These run across the chapters, so they are listed here rather than under one cha
 ## Gaps to fill (open)
 
 - Ch. 1: placement of the reading remark.
+- Ch. 2: where Saba's "You broke a doll, Gravel. A big doll." line moves (the cat view of the Gods), if anywhere, now that she is unconscious in the bundle.
+- The Abbess's faith: Ch. 12 now has her keep it (the Gods are punishing her), but other notes still say she lost it: Ch. 13 Notes (she tells Gravel what she learned from the library's writings), Ch. 16 ("finally rebels against her Gods"), Ch. 17 Notes ("has lost her faith completely"). Which of these change?
 - Ch. 8: whether Stump leaves before morning and Mist follows, or they leave together that morning.
 - Ch. 5 (pigs) to be made darker.
 - Ch. 14 is still fuzzy (shape), including the details of the quiet escape plan.
