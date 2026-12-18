@@ -19,7 +19,7 @@ Alone outside the City, free to be both cat and dog. First doubt about the Gods:
 ## Resolution
 - Ending: he reaches the end of the railway that was supposed to lead him to another settlement: a collapsed tunnel. He'll have to go into the forest and climb the mountains
 
-## Notes (moved from the outline)
+## Notes
 - He hopes that, even with no humans at the end of the line, there will be cats and dogs who don't know him. He's looking for a tribe.
 - Gravel can't carry items with him on the journey.
 - The biohazard signs hint at the virus backstory; the backstory itself stays private.

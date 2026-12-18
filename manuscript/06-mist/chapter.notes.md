@@ -14,7 +14,7 @@ Bonded with Mist. The reader (not Gravel) knows living humans are near.
 ## Resolution
 - He names her Mist; they connect through scent and body language; he picks up the wolves' simple language quickly
 
-## Notes (moved from the outline)
+## Notes
 - The trap is fresh, not left over from the old days; the reader can tell before Gravel can.
 - Gravel is already bilingual (feline/canine), so he picks up the wolves' language quickly.
 - Unlike the pigs, the pack can defend him. Even with the dogs on his trail, he has found a place.

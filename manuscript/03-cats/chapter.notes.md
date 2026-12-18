@@ -14,7 +14,7 @@ The Temple is gone; the Cat–Dog war has started because of him; he's the one t
 ## To do
 - [ ] Rewrite Saba's "It was the lightning!" line in `02-momma.md` so she denies starting the fire, and the cause stays a mystery. Momma's scolding can stay.
 
-## Notes (moved from the outline)
+## Notes
 - The escape plan: reach the underground entrance east of the car park, then take the railway west out of the City.
 - Gravel's over-under plan works here. The "because of how things went later" opening is saved for the quiet escape (Ch. 15–16), which the Abbess's fire wrecks.
 - Most wanted: the dogs blame Gravel, together with the cats, for destroying the Temple. All cats except Agadir's crew and his family blame him for starting the war (Saba is in both). Neither side will take him in.

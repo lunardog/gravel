@@ -26,7 +26,7 @@
 
 - None about the whole story right now.
 
-## Story threads (moved from the outline)
+## Story threads
 
 These run across the chapters.
 

@@ -20,7 +20,7 @@ Out of the Town; the Abbess is dead; Gravel has stopped a dog and a human with h
 - Mist looks at Gravel with admiration; eye contact, a tail wag, "goodbye" in wolf language: he lets her go
 - The wolves stand in the townsfolk's way; nobody chases them
 
-## Notes (moved from the outline)
+## Notes
 - The Abbess and Sarge both act out of extreme anger and hurt. Sarge loved her.
 - Gravel's voice works two ways: dog language stops Sarge; with the Hunter, he stares him in the eyes, sees An-na behind him and says her name. He reads guilt and hope in the Hunter, not any off-page events.
 - A total flip of the scene at Momma's place, where Sarge gives the orders and Gravel can't resist.
