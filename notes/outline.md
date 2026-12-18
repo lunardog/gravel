@@ -2,7 +2,7 @@
 
 Chapters are in story order. Under each chapter, **Plot** holds what happens and **Notes** holds the decisions, reasons and open points for that chapter.
 
-Titles: working titles, all open to change. Part names are working labels.
+Chapter title status is tracked in `_data/chapters.yml`. Part names are working labels.
 
 ## Overview
 
