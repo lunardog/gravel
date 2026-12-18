@@ -12,4 +12,4 @@ The Temple is gone; the Cat–Dog war has started because of him; he's the one t
 - Momma asks what Saba was doing in dog territory and suggests her boyfriend is to blame. Saba blames Gravel, who pounced on her on the roof. The accusation is a deflection she knows is unfair: she chose to climb onto the roof, and Gravel only stopped her from getting away. She is being mean, and part of her knows it
 
 ## To do
-- Rewrite Saba's "It was the lightning!" line in `02-momma.md` so she denies starting the fire, and the cause stays a mystery. Momma's scolding can stay.
+- [ ] Rewrite Saba's "It was the lightning!" line in `02-momma.md` so she denies starting the fire, and the cause stays a mystery. Momma's scolding can stay.
