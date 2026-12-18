@@ -9,4 +9,4 @@
 - (written) Ending: "wasn't I in the middle of something?" (Saba is still in the Temple)
 
 ## To do
-- Plant the rusty old lightning rod on the roof, near the edge where Saba's way down (the tree by the entrance) is, so it is there when it is struck in Ch. 2.
+- [ ] Plant the rusty old lightning rod on the roof, near the edge where Saba's way down (the tree by the entrance) is, so it is there when it is struck in Ch. 2.

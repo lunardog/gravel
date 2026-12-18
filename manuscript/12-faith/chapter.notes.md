@@ -18,5 +18,5 @@ Owned by a cruel human; Biscuit is dead; his naivety is gone.
 - Gravel loses his naivety
 
 ## To do
-- The confession: the Abbess no longer loses her faith. She is convinced the Gods are punishing her. Rework "He is the proud believer, she the one who has lost her faith".
-- What she confesses: drunk and furious, she poured spirits on the scripture; the lightning's sparks through the window set them on fire; she blamed the cats. She marched to the Town on two hind legs to be absolved, and believes the cage is her penance, and the other dogs' too.
+- [ ] The confession: the Abbess no longer loses her faith. She is convinced the Gods are punishing her. Rework "He is the proud believer, she the one who has lost her faith".
+- [ ] What she confesses: drunk and furious, she poured spirits on the scripture; the lightning's sparks through the window set them on fire; she blamed the cats. She marched to the Town on two hind legs to be absolved, and believes the cage is her penance, and the other dogs' too.

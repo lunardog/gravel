@@ -17,8 +17,8 @@
 - The war between Cats and Dogs begins
 
 ## To do
-- Swap the over-under: Gravel goes Over, Saba goes Under. Update the whispered dialogue ("I go Over, you Under").
-- Saba crawls out from under Gravel's belly and under the Abbess.
-- Gravel climbs the Abbess's lowered snout. Dogs start jumping at the Abbess, who tries to get Gravel off; he jumps off at the back (cat reflexes), grabs Saba by the scruff and slides with her under a car, past dogs barking and biting each other in the rain.
-- Saba rides on Gravel's back to the tree in the car park and recovers on the way, then climbs it herself.
-- Dialogue to get Saba up to speed: she missed everything from the lightning strike to waking up among the dogs.
+- [ ] Swap the over-under: Gravel goes Over, Saba goes Under. Update the whispered dialogue ("I go Over, you Under").
+- [ ] Saba crawls out from under Gravel's belly and under the Abbess.
+- [ ] Gravel climbs the Abbess's lowered snout. Dogs start jumping at the Abbess, who tries to get Gravel off; he jumps off at the back (cat reflexes), grabs Saba by the scruff and slides with her under a car, past dogs barking and biting each other in the rain.
+- [ ] Saba rides on Gravel's back to the tree in the car park and recovers on the way, then climbs it herself.
+- [ ] Dialogue to get Saba up to speed: she missed everything from the lightning strike to waking up among the dogs.

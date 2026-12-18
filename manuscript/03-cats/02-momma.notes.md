@@ -21,4 +21,4 @@
 ## Continuity
 
 ## To do
-- Saba's fire line: she was unconscious from the strike until the forecourt, so she genuinely doesn't know how the fire started. The dogs already say the cats did it.
+- [ ] Saba's fire line: she was unconscious from the strike until the forecourt, so she genuinely doesn't know how the fire started. The dogs already say the cats did it.
