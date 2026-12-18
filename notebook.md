@@ -25,8 +25,3 @@
 ## Open questions
 
 - None about the whole story right now.
-
-## What I am holding
-
-- Three story conflicts are waiting for your answer: whether the Dobermans hurt a piglet or Acorn (Ch. 5 and Ch. 11); whether Ch. 2 keeps the lightning strike (`TODOs.md` says remove it); and whether Stump leaves before the morning or both leave that morning (Ch. 8).
-- Placement of the reading remark in Ch. 1 is not yet decided.

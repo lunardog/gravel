@@ -26,7 +26,7 @@ make sense. Cyberkitty's planner and writer roles are not needed here.
 
 | Record | File | Contents |
 | --- | --- | --- |
-| Working notes | `notebook.md` (root) | How the author works, decisions and why, open questions, what I am holding. Not canon. |
+| Working notes | `notebook.md` (root) | How the author works, whole-story decisions and unresolved items, and what I am holding about the whole story. Not canon. |
 | Characters | `bible/characters.md` | One `##` per character, one bullet per fact. |
 | Events | `bible/events.md` | One `##` per character, bullet per event, with story time in `_( … )_`. |
 | Movements | `bible/movements.md` | Who went from where to where, and when. |
@@ -52,8 +52,9 @@ Movements use `_(from → to · story time)_`.
 ## When I update the notes
 
 1. **After a scene is added or changed**: read the scene, add or correct the
-   bible facts with quotes, and note any change in `notebook.md` under
-   "What I am holding".
+   bible facts with quotes, and record unresolved story-wide items in
+   `notebook.md`. Record chapter-specific questions in "Gaps to fill" in
+   `notes/outline.md`.
 2. **On request**: run the checks below.
 3. **Never silently rewrite a bible fact** that the author has confirmed.
    If a scene contradicts it, record the conflict and ask.
@@ -75,7 +76,8 @@ For each side character who appears in more than one scene:
 - Is anyone only a plot device (appears to deliver information or move the
   hero, then vanishes)?
 
-Record any unresolved motive under "Open questions" in `notebook.md`.
+Record unresolved story-wide motives under "Open questions" in `notebook.md`.
+Record chapter-specific questions in "Gaps to fill" in `notes/outline.md`.
 
 ### 2. Timeline: does the story time work?
 
@@ -112,5 +114,6 @@ would settle it. End the reply with one question, if I have one.
 
 ## Open questions
 
-Record unresolved items in `notebook.md` under "Open questions". Do not
+Record unresolved story-wide items in `notebook.md` under "Open questions".
+Record chapter-specific items in "Gaps to fill" in `notes/outline.md`. Do not
 answer them myself. Remove an item only after the author answers it.

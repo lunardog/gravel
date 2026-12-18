@@ -38,10 +38,9 @@ Chapter title status is tracked in `_data/chapters.yml`. Part names are working 
 
 #### Plot
 
-- The roof argument ends; lightning, the Temple fire; Saba smuggled out in a God's fabric; the burning library and the railway map; the forecourt: Saba unrolled, Gravel exposed as a traitor as the rain falls.
-- Argument about the Gods/humans; Gravel lets Saba go.
+- The roof argument ends; Gravel lets Saba go; the Temple fire; Saba smuggled out in a God's fabric; the burning library and the railway map; the forecourt: Saba unrolled, Gravel exposed as a traitor as the rain falls.
 - Planned expansion (author's notes):
-  - Saba heads for the tree, but before she reaches it, lightning strikes the tree; the Temple catches fire. Her escape route is cut off.
+  - The Temple catches fire, cutting off Saba's escape route.
   - Agadir and the other cats have already escaped down the tree. They will be back soon (later chapters).
   - Patrol dogs raise a fire alarm; Sarge comes to the scene.
   - Gravel and Saba are stuck on the roof. The broken dome leads to a swarm of Temple staff rescuing artifacts in growing smoke, so they go back through the air vent to the toy shop (safer). Saba climbs down to the toy shop by herself.
@@ -54,13 +53,11 @@ Chapter title status is tracked in `_data/chapters.yml`. Part names are working 
   - The Abbess sniffs him: "This one is afraid. Not of the vermin. For the vermin." The rain finally falls, too late, soaking the rescued books, and she roars "Traitor!"
 - **Ch. 2 ends (cliffhanger):** Gravel and Saba surrounded by dogs who suddenly realize Gravel is a traitor.
 - By morning the Temple is in ruins (Ch. 3+). This is why Gravel is "the Last Guardian of the Temple".
-- Secret (revealed late in Ch. 12): the Abbess herself spread the fire to the library (south wing) that night, to destroy the old writings.
 - The railway map: during the fire, Gravel sees an old railway map among the library's writings. It burns. He remembers it only roughly: the business district, Temple Station, a line from there with many names on it, and one name he doesn't recognize: a place outside the City that humans named. That place is the Town (its name stays unclear). (Now in the Ch. 2 draft: the line runs from the Towers, through the Temple and the Suburbs, and out of the City.)
 
 #### Notes
 
-- Cause of the Temple fire: the Abbess started it, in the library, to burn the scriptures. She could not reconcile her beliefs with what she read there. She then blames the cats who defaced the statues that same night. Her confession (Ch. 12) already fits this.
-- The current draft has lightning strike the tree. The lightning strike is to be removed.
+- The current draft has lightning strike the tree; remove it. The fire's cause stays a mystery until the Abbess confesses (see the Ch. 2 chapter notes).
 - The atrium does not burn at first. It starts burning later, while the dogs are evacuating. At first the message to the dogs is that the library is on fire and spreading, so they should save the artifacts. This gives both the cats and the Abbess plausible deniability.
 - An earlier version, without the strike, had Gravel and Saba trapped by Patrol dogs at the entrance, then mysterious smoke. The Patrol linked the defaced statues to cats, which made Gravel's protectiveness of Saba look like terrorism.
 - Railway map and the Human town's name:
@@ -76,9 +73,9 @@ Chapter title status is tracked in `_data/chapters.yml`. Part names are working 
 - After Chapter 2 (bridge to this chapter): heavy rain starts falling. Gravel and Saba get away by climbing trees, which the dogs don't expect from Gravel. They avoid the search parties and spend the rest of the night at Momma's place.
 - At Momma's place (exposition scene): Saba and Momma have a heated discussion while Gravel plays with his old toy, a squeaky rubber pig. Comic setup for his first meeting with real pigs later.
 - Dawn at the family bus, where Momma scolds Saba and Gravel for the fire and the whiskers.
-- Biscuit tracks them by scent to Momma's place. Saba proposes using the underground entrance east of the car park. Hamachi, Kanpachi and Uni warn that Biscuit is sniffing near the park.
+- Biscuit tracks them by scent to Momma's place. Before Sarge confronts Gravel, Saba proposes their escape plan: reach the underground entrance east of the car park, then take the railway west out of the City. Hamachi, Kanpachi and Uni warn that Biscuit is sniffing near the park.
 - Sarge orders "traitor" Gravel to come out. Gravel finds the order hard to resist. The twins create a distraction while Gravel and Saba sneak out of the bus and run to the underground entrance.
-- **Alternate route (unconfirmed):** Agadir's crew and Gravel's cat siblings cause chaos and help Gravel escape to Cat Towers (the skyscraper district).
+- **Alternate route (unconfirmed):** instead of taking the tunnels out of the City, Agadir's crew and Gravel's cat siblings cause chaos and help Gravel escape to Cat Towers (the skyscraper district).
 - A war starts between Cats and Dogs.
 - **Most wanted:** Gravel is the City's most wanted criminal. The dogs blame him, together with the cats, for destroying the Temple. All cats except Agadir's crew (the roof cats) and his family blame him for starting the war (Saba is in both). Neither side will take him in. The war begins.
 
@@ -115,7 +112,7 @@ Chapter title status is tracked in `_data/chapters.yml`. Part names are working 
 - Biscuit arrives; Gravel overhears the pigs say they've seen no dogs, just a cat: meant kindly, but it gives Biscuit what he needs.
 - Gravel may get drunk on spoiled fruit with the adult pigs.
 - **Human survival reveal:** the pigs tell a legend of a Human settlement. Gravel hears it from them.
-- **Biscuit at the pigs (to be made darker; details later):** Biscuit and the Dobermans (Buksi and Bramble) track Gravel into the Wild as far as the pigs. While Gravel is away, the Dobermans hurt or even kill a piglet. The adult pigs tell Gravel to go away. He feels he can't stay while the dogs are on his trail. Biscuit goes back to the City with news: Gravel is in the Wild, and the pigs claim humans are not extinct.
+- **Biscuit at the pigs (to be made darker; details later):** Biscuit and the Dobermans (Buksi and Bramble) track Gravel into the Wild as far as the pigs. While Gravel is away, they torture Acorn, who survives with bruises. The adult pigs tell Gravel to go away. He feels he can't stay while the dogs are on his trail. Biscuit goes back to the City with news: Gravel is in the Wild, and the pigs claim humans are not extinct.
 - **Up the mountains:** the pigs tell Gravel to climb the mountains, where he meets the wolves.
 - Agadir (a spy with his own spy network) learns of Biscuit's news.
 - Off-page, in the City (while Gravel is in the Wild):
@@ -124,7 +121,7 @@ Chapter title status is tracked in `_data/chapters.yml`. Part names are working 
 
 #### Notes
 
-- Acorn survives the dogs' torture with bruises. No pig dies. Biscuit's death is the first friend's death that Gravel blames himself for.
+- Acorn survives the dogs' torture with bruises; no pig dies. Biscuit's death is the first friend's death that Gravel blames himself for.
 - Biscuit is at the torture of Acorn. Later, Gravel is angry at him when they fight, which sets up Biscuit's death.
 - Acorn is less drunk than Gravel. Acorn keeps control; it is Gravel's first time drinking, and he gets very drunk.
 - At the pigs, Gravel passes out from drinking too much.
@@ -216,9 +213,10 @@ Chapter title status is tracked in `_data/chapters.yml`. Part names are working 
 - **The ring:** the Hunter brings Gravel to his first fight, behind a tavern in the Town. Ring rule: the dogs fight until one of them can't continue.
 - **First fight: Biscuit.** Gravel's old comrades are changed: aggressive, hypnotized by the crowd of humans, after fighting each other for a while. It's the first time Gravel faces the dogs who intimidated him in Ch. 1. The human crowd makes him aggressive too. He turns out to be quite a fighter (no surprise by now), thanks to his cat siblings, the piglets and the wolves.
 - **Biscuit breaks a paw.** Gravel is certain that whoever owns Biscuit will nurse him back to health. Biscuit's owner is the Butcher (not yet Gravel's); from then on Biscuit is kept leashed in the pen in the Butcher's back yard, where Gravel sees him.
-- **The Dobermans (Buksi and Bramble):** Gravel's next fights, payback for the piglet they hurt at the pigs' place. From Gravel's point of view he's giving hell to his enemies, and his master is happy (the irony of the chapter title, "Hell"). Open: he fights both, or only the brother and not the sister.
+- **The Dobermans (Buksi and Bramble):** Gravel's next fights, payback for torturing Acorn at the pigs' place. From Gravel's point of view he's giving hell to his enemies, and his master is happy (the irony of the chapter title, "Hell"). Open: he fights both, or only the brother and not the sister.
 - Gravel becomes famous in the Town, and the Hunter makes money from him.
 - **Understanding humans:** in the ring, Gravel gains more understanding of the way humans think and starts to understand some words from context. His faith in their kindness and intelligence is under serious question.
+- At the end of Ch. 11, the Hunter loses Gravel in a rigged bet. Gravel can't follow the game, but senses what's happening through the drink, shouting, and scent of cheating. The Butcher becomes his new owner; their business connection is that he buys meat from the Hunter.
 
 #### Notes
 
@@ -233,8 +231,8 @@ Chapter title status is tracked in `_data/chapters.yml`. Part names are working 
 
 #### Plot
 
-- **Rigged gamble:** an uneven (rigged) gamble; Gravel changes owners. Told from Gravel's point of view: he can't follow the game, but he can sense what's going on (drink, shouting, the scent of cheating). The new owner, the Butcher, is significantly less kind than the Hunter. He and the Hunter do business: the Butcher buys meat from the Hunter. This is how Gravel lands in the cages with the Abbess, who gets him up to speed on what happened to the dogs (how the dogs arrived and were caged).
-- **The Abbess's confession (nearby cages):** on the night of the fire she spread the fire to the library herself, to make sure the old writings were destroyed. (She had read enough to know humans are just creatures, not gods, but refused to accept it.) She is the one who has lost her faith; he is the proud believer.
+- **Arrival at the Butcher's:** Ch. 12 opens with Gravel among the Butcher's caged dogs and the Abbess. She gets him up to speed on what happened to the dogs (how they arrived and were caged).
+- **The Abbess's confession (nearby cages):** she explains what she learned from the library's writings and how it broke her faith. She is the one who has lost her faith; he is the proud believer.
 - **Biscuit's death (turning point):** the Butcher kills Biscuit in the pen for being useless in the ring. From the Abbess's cages, Gravel hears Biscuit's yelp and a BANG. Gravel and the reader are right to assume the blood later found in the pen is Biscuit's. This is when Gravel loses his naivety.
 - After Biscuit's death, Gravel's fights are different, less angry.
 
@@ -371,7 +369,7 @@ These run across the chapters, so they are listed here rather than under one cha
 4. Ch. 8: Stump vs. Rock, a stare fight won by holding ground, not by fighting. Gravel misreads it and tries to step in; Mist stops him.
 5. Ch. 9: the bear (he loses).
 6. Ch. 10: Stump at the rabbit hutch; Gravel releases his pent-up anger, then stops and sends Stump away ("get off my territory and never come back"); Stump looks at him with respect. Seen by the Hunter's neighbors.
-7. Ch. 11: first ring fight, vs. Biscuit. The crowd makes Gravel aggressive; Biscuit breaks a paw. Ring rule: dogs fight until one can't continue. Then the Dobermans, payback for the piglet (open: both, or only the brother). More wins follow; Gravel becomes famous.
+7. Ch. 11: first ring fight, vs. Biscuit. The crowd makes Gravel aggressive; Biscuit breaks a paw. Ring rule: dogs fight until one can't continue. Then the Dobermans, payback for torturing Acorn (open: both, or only the brother). More wins follow; Gravel becomes famous.
 8. Ch. 12–13: after Biscuit is shot, Gravel's fights are different, less angry. (Possibly a fight with the Abbess; under consideration.)
 9. Ch. 13: last ring fight, vs. Sarge. Gravel tells him the Abbess is well and lets him win: losing as rebellion. Beaten and left leashed in the pen, as planned.
 10. Ch. 16: a fight won without fighting (what he saw Stump do to Rock): "STOP" in dog language stops Sarge; "An-na" in human language stops the Hunter.
@@ -379,7 +377,7 @@ These run across the chapters, so they are listed here rather than under one cha
 ### Motifs
 
 - **Two BANGs:** the Hunter's rifle shot that saves Gravel at the midpoint (Ch. 9) and the gunshot that kills Biscuit (Ch. 12). The same sound, first salvation, then the end of his naivety.
-- **Two fires:** in Ch. 2 the Abbess spreads the fire to the library to protect her faith from the truth; in Ch. 16 she starts a fire in rebellion against the same Gods. Bookends her arc (the reader can connect them after her confession in Ch. 12).
+- **Two fires:** the Temple fire and the fire in Ch. 16 bookend the Abbess's arc. The reader can connect them after her confession in Ch. 12.
 - **The grudge:** Gravel and Saba carry an unspoken grudge through Ch. 1–2: they squabble to avoid the topic, and almost reach it on the roof (the author may rewrite that dialogue once their thread is resolved). Ch. 3 opens with them cooperating ("Over-Under", a childhood game) despite the grudge. Mirrors the ending chapters.
 - **The wolves:** they protect Gravel from the dogs at the stand-off (Ch. 7) and protect the dogs from the humans at the escape (Ch. 16).
 - **The cost of the first fight:** Gravel cost the Butcher his dog (and likely money) in the first ring fight; possibly part of why he rigs the gamble (optional).
@@ -403,6 +401,8 @@ These run across the chapters, so they are listed here rather than under one cha
 
 ## Gaps to fill (open)
 
+- Ch. 1: placement of the reading remark.
+- Ch. 8: whether Stump leaves before morning and Mist follows, or they leave together that morning.
 - Ch. 5 (pigs) to be made darker.
 - Ch. 14 is still fuzzy (shape), including the details of the quiet escape plan.
 - Exact timing of Saba's arrival in the pen (before Gravel unclips his leash, for now).
