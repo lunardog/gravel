@@ -20,3 +20,9 @@ Owned by a cruel human; Biscuit is dead; his naivety is gone.
 ## To do
 - [ ] The confession: the Abbess no longer loses her faith. She is convinced the Gods are punishing her. Rework "He is the proud believer, she the one who has lost her faith".
 - [ ] What she confesses: drunk and furious, she poured spirits on the scripture; the lightning's sparks through the window set them on fire; she blamed the cats. She marched to the Town on two hind legs to be absolved, and believes the cage is her penance, and the other dogs' too.
+
+## Notes
+- Gravel believes Gods may use money and alcohol as their right, which is part of why the sale doesn't look bad to him at first.
+- Gravel and the Butcher both hunt, in a sense: the wolves and Gravel hunt for food, the Butcher hunts with money and sells meat. Gravel will always feel closer to the Hunter than to the Butcher.
+- The Butcher also owns the Abbess.
+- After Biscuit's death, Gravel sees humans in general for what they are.

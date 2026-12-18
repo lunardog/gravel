@@ -17,3 +17,7 @@ Has thrown a fight on purpose; beaten and leashed in the pen where Biscuit died.
 ## Setup
 - Narration: Gravel says he knows what he needs to do, but doesn't explain why
 - End of Part 3: Gravel in the pen, Biscuit's blood in the snow. The reader should be asking: why did he forfeit that fight?
+
+## Notes
+- Telling Sarge the Abbess is well plants the hook that gets Sarge to follow Gravel in Ch. 15.
+- Throwing the fight is the first step of Gravel's escape plan: he counts on being left in the pen.

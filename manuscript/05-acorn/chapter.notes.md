@@ -31,3 +31,8 @@ Has heard humans may still exist; his identity is loosening. Biscuit has found h
 
 ## Setup
 - Off-page: Biscuit returns to the City with the news (Gravel is in the Wild; humans aren't extinct); Agadir learns of it
+
+## Notes
+- Off-page: on Biscuit's news, the Abbess leads an expedition to find Gravel and the Humans, hoping for grace from the Gods (Sarge, Biscuit, the Dobermans and others go with her).
+- Off-page: Agadir's crew (Saba, Hamachi, Kanpachi, Uni among them) is expelled from the City for the Temple prank. They head toward the Town behind the dogs, fighting among themselves. Their meetings with Gravel are awkward.
+- Biscuit's death (Ch. 12) is the first friend's death that Gravel blames himself for.

@@ -22,3 +22,6 @@ Living with humans; Saba has accepted him (though he thinks it's heaven); a two-
 
 ## Setup
 - The Hunter's neighbors see the fight and pressure the Hunter to enter Gravel into fights (he wouldn't have thought of it himself)
+
+## Notes
+- An-na is 15 (the author had 10 to 20 in mind).
