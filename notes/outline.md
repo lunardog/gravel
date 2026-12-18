@@ -76,9 +76,9 @@ Titles: working titles, all open to change. Part names are working labels.
 - After Chapter 2 (bridge to this chapter): heavy rain starts falling. Gravel and Saba get away by climbing trees, which the dogs don't expect from Gravel. They avoid the search parties and spend the rest of the night at Momma's place.
 - At Momma's place (exposition scene): Saba and Momma have a heated discussion while Gravel plays with his old toy, a squeaky rubber pig. Comic setup for his first meeting with real pigs later.
 - Dawn at the family bus, where Momma scolds Saba and Gravel for the fire and the whiskers.
-- Biscuit tracks them by scent to Momma's place. Sarge orders "traitor" Gravel to come out. Gravel finds the order hard to resist.
-- Agadir's crew and Gravel's cat siblings cause chaos and help Gravel escape to Cat Towers (the skyscraper district).
-- Hamachi, Kanpachi and Uni warn that Biscuit is sniffing near the park; Saba proposes an underground route east, and the plan to get Gravel away is set.
+- Biscuit tracks them by scent to Momma's place. Saba proposes using the underground entrance east of the car park. Hamachi, Kanpachi and Uni warn that Biscuit is sniffing near the park.
+- Sarge orders "traitor" Gravel to come out. Gravel finds the order hard to resist. The twins create a distraction while Gravel and Saba sneak out of the bus and run to the underground entrance.
+- **Alternate route (unconfirmed):** Agadir's crew and Gravel's cat siblings cause chaos and help Gravel escape to Cat Towers (the skyscraper district).
 - A war starts between Cats and Dogs.
 - **Most wanted:** Gravel is the City's most wanted criminal. The dogs blame him, together with the cats, for destroying the Temple. All cats except Agadir's crew (the roof cats) and his family blame him for starting the war (Saba is in both). Neither side will take him in. The war begins.
 
