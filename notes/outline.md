@@ -25,7 +25,7 @@ Chapter title status is tracked in `_data/chapters.yml`. Part names are working 
 
 - The roof argument ends; Gravel lets Saba go.
 - Lightning strikes the lightning rod and knocks Saba unconscious.
-- Agadir and the other cats escape down the tree.
+- Agadir and the other cats have already escaped down the tree.
 - The Temple catches fire. Patrol dogs raise the alarm; Sarge comes to the scene.
 - Gravel carries Saba back down the air vent to the toy shop.
 - He rolls her up in fabric from a God statue, breaking off its arm, and carries the bundle toward the main entrance.
@@ -67,8 +67,8 @@ Chapter title status is tracked in `_data/chapters.yml`. Part names are working 
 - Gravel jokes that he's a dog, a cat, a human.
 - He playfights with the piglets, climbing trees and jumping on them from above.
 - The pigs tell him a legend of a Human settlement.
-- Gravel gets drunk on spoiled fruit with the adult pigs and passes out.
 - Biscuit and the Dobermans (Buksi and Bramble) track Gravel to the pigs. Gravel overhears the pigs tell them they've seen no dog, just a cat.
+- Gravel gets drunk on spoiled fruit with the adult pigs and passes out.
 - While Gravel is away, the dogs torture Acorn, who survives.
 - The adult pigs tell Gravel to leave and climb the mountains. He goes.
 - Off-page: Biscuit takes the news back to the City. The Abbess sets out with her dogs; Agadir's crew, expelled from the City, follows them.
