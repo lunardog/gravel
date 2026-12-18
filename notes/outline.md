@@ -260,7 +260,7 @@ Titles: working titles, all open to change. Part names are working labels.
 #### Notes
 
 - Where the reader learns why Gravel threw the fight with Sarge: withheld in Ch. 13 (see Gaps).
-- In Ch. 13 Blood, after Biscuit is dead, the Abbess tells Gravel that she learned from the library's writings that the City was where the disease started. The author feels this is owed to the reader. It comes while Gravel is trying to come to terms with losing his faith.
+- In Ch. 13 Blood, after Biscuit is dead, the Abbess tells Gravel what she learned from the library's writings. It comes while Gravel is trying to come to terms with losing his faith.
 - Sarge does not fully understand what is happening around him. He knows only that his Gods are making him fight other dogs. He is enslaved and filled with rage. He recognizes Gravel, who is now a wanted figure in the City. Sarge's main concern is survival.
 
 ## Part 4: The Escape (Ch. 14–17)
