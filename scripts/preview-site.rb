@@ -24,7 +24,7 @@ POLL_SECONDS = 1
 # scripts) do not affect the site, so they are not watched. manuscript/ is the
 # source for every chapter, and _data/ holds chapters.yml, which sets the order.
 WATCHED_DIRS = %w[manuscript _data notes/characters css img _layouts _includes _plugins].freeze
-WATCHED_FILES = %w[_config.yml index.html chapters.html characters.html outline.md license.md].freeze
+WATCHED_FILES = %w[_config.yml index.html chapters.html characters.html notes/outline.md license.md].freeze
 
 # Maps each watched file to its modification time and size.
 def snapshot

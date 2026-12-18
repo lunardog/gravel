@@ -64,7 +64,7 @@ The goal is real because he makes it one on purpose: he leaves the City holding 
 
 1. **Try:** stay with the pig tribe: play with the piglets, joke with Acorn, maybe get drunk on spoiled fruit.
    **Yes, but.** He's happy, with no reverence and no purity rules. But the pigs kindly tell Biscuit they've seen no dogs, "just a cat," and that's all Biscuit needs.
-2. **Consequence:** **No, and.** The Dobermans hurt (or kill) a piglet, and the adult pigs tell Gravel to go. Biscuit takes the news back to the City: Gravel is in the Wild, and humans may be alive.
+2. **Consequence:** **No, and.** The Dobermans torture Acorn, who survives with bruises, and the adult pigs tell Gravel to go. Biscuit takes the news back to the City: Gravel is in the Wild, and humans may be alive.
 
 **Leads to:** goals 5 and 6, up the mountains. Biscuit's news sends the Abbess's expedition out, which pays off in the Town.
 
@@ -119,7 +119,7 @@ The goal is real because he makes it one on purpose: he leaves the City holding 
 
 1. **Try:** win the first fight, against Biscuit.
    **Yes, but.** He wins, and his human cheers. But Biscuit's paw breaks. Gravel believes Biscuit's owner will nurse him back to health.
-2. **Try:** beat the Dobermans who hurt his piglet friends.
+2. **Try:** beat the Dobermans who tortured Acorn.
    **Yes, but.** Payback: he wins, and he's famous in the Town. But he collects scars, the Hunter collects money, and Gravel starts picking up what the humans are really saying. His faith begins to waver.
 3. **Consequence:** **No, and.** The rigged gamble sends him to the Butcher, the Abbess has lost her faith, and he hears the yelp and the BANG. Biscuit is dead.
 4. **Aftermath:** his fights turn less angry. The goal empties out.
