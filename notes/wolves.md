@@ -1,0 +1,174 @@
+# Wolves
+
+Research note on real wolf behavior. Reference only, not canon.
+
+## Sounds
+
+- **Howl:** long, low call made to carry. On open tundra, wolves can hear it from about 11 km (7 miles) away. Each wolf's howl is different enough that packmates know who's calling.
+  - Uses: calling the pack together (often before and after a hunt), raising an alarm near the den, finding each other when split up, and warning other packs off the territory.
+  - It has a cost: rival packs hear it too, so wolves are careful about when and where they howl.
+  - A wolf cut off from its pack howls and keeps howling. One may go back to an old meeting spot and howl for hours.
+  - Pups under about four months howl back at any howl they hear, even a stranger's.
+  - When a pack howls together, each wolf holds a different note, so it sounds like more wolves than there are. They can howl lying down.
+  - Excitement raises the pitch. Howling is more frequent at dusk and dawn, and in winter breeding season and pup season. The moon has nothing to do with it.
+- **Bark / woof:** rare, and quieter than a dog's. A few woofs, then the wolf backs off. Typical case: the pack is surprised at the den, and an adult (usually the mother) gets up and barks a warning. Also used to threaten or challenge an intruder; an alarm bark often comes before a howl.
+- **Growl / snarl:** threat, or claiming something (food, space). Common at a carcass. Pups growl a lot in play. Adults growl at pups who beg too hard.
+- **Whine / whimper:** high, soft, close range. A pup whines to get care from an adult. Mated pairs whimper to each other in breeding season. A wolf whimpers under a hard muzzle grab.
+- Researchers count at least 11 call types: yelp, whimper, whine, whine-moan, moan, growl-moan, growl, snarl, woof, bark, and howl. All but the howl are short-range sounds, aimed mostly at family.
+- Wolves whine, growl, and bark far more often than they howl.
+
+## Pack behavior
+
+### Who's in a pack
+
+- A wild pack is a family: a breeding pair and their offspring from the last few years. "Alpha" comes from studies of unrelated wolves in captivity.
+- Size runs from 2 to about 15; most have 4–10. Yellowstone's Druid Peak pack once had 37.
+- Sometimes an outsider joins, most often when one of the breeders has died and a new mate is needed. New packs can also form when siblings, or a parent and a grown pup of the same sex, leave together and team up with unrelated wolves.
+
+### Territory
+
+- A pack holds a territory and defends it against other wolves. In the Great Lakes states, territories run about 20–120 square miles, depending on prey and habitat.
+- Boundaries are marked with urine and scat, and announced by howling. Packmates probably know each other by the smell of their urine.
+- An outsider caught trespassing risks being killed. Packs pick den sites away from neighbors to avoid fights.
+
+### Raising pups
+
+- When pups are tiny, the others bring food to the mother so she can stay in the den. Later they take turns feeding, playing with, and babysitting the pups.
+- At around 5–10 weeks the pack moves the pups to a **rendezvous site**: an open spot above ground (often a wet meadow or thicket near water) where the pups stay while the adults hunt. Usually one adult stays to watch them. Mothers sometimes carry the pups there in their mouths.
+- Babysitters are often yearlings, older brothers and sisters from the last litter.
+- All pack members spend a big share of their time at the den guarding and playing with pups. Wolves from other packs can kill pups.
+- Pups trained to it don't follow an adult walking off at a normal pace.
+- At about six months, the young wolves are big enough to travel with the pack and help hunt. Yearlings help hunt, guard the territory, and raise the next litter.
+
+### Leaving: dispersal
+
+- Young wolves either stay home and wait to move up (they may never get a turn) or **disperse**: leave alone to find a mate and an empty territory. Both are risky.
+- Dispersal usually happens in fall or winter. One lone wolf traveled 500 miles looking for a home. Some leave, come back, then leave again.
+- Two dispersers who find each other and hold a territory become a new pack.
+
+### Muzzling
+
+#### The basic move
+
+- **Muzzle grab / muzzle bite:** one wolf takes the other's muzzle in its mouth. Ethograms split it by force:
+  - *Soft:* held gently, no pain.
+  - *Hard:* enough pressure to make the held wolf whimper. Often comes with other threat signs (stiff legs, raised hackles, lips pulled back, growl).
+- **Pin:** grabbing the neck or the muzzle and forcing the other wolf to the ground, then holding it there.
+- **Mouthing** (open-mouth contact with the other's muzzle, no clamp) is friendly. **Clamping** the muzzle with teeth bared is a dominance display.
+- **Muzzle licking** goes the other way: the lower-ranking wolf licks the higher one's mouth. It's the main move of active submission and greeting (crouched, ears back, tail low and wagging, whining). Pups lick adults' muzzles to get them to bring up food.
+- Holding back the bite matters. Most contact between packmates is an *inhibited bite*: teeth on, no wound.
+
+#### Where it comes from
+
+- Mothers grab pups' muzzles (sometimes with a growl) to stop them nursing during weaning.
+- Pups muzzle-grab each other in play from about six to nine weeks. That's where they learn it stops the other wolf, and how hard is too hard.
+- A nervous or lower wolf often *invites* the grab: pushes its muzzle under the other's mouth. It reads as reassurance, roughly "I'm still your pup."
+
+#### Hierarchy
+
+- In wild packs, the "hierarchy" is mostly a family: the breeding pair are the parents, the rest are their offspring of different ages. Rank tracks age, sex, and who breeds (Mech). Some researchers say "dominance" fits unrelated captive packs better than families; a 2016 study of a captive Arctic wolf family still found clear dominance ranks.
+- Researchers who track rank count the **no-play muzzle bite** as a dominant behavior, next to standing tall, standing over, and resting the head across the other's shoulders (the "T" shape).
+- **Ritualized dominance:** the higher wolf shows force in a held-back form. The grab stops short of injury, the lower wolf goes still or rolls, and it ends there.
+
+#### Peers vs. seniors and elders
+
+- **Peers (littermates, young wolves):** muzzle grabs are mostly play, and go both ways. Who grabs whom flips back and forth. Play is also how young wolves test each other's strength, so play and rank-testing overlap.
+- **Senior to junior:** a grab outside play runs one way. The older wolf grabs, the younger takes it. A hard grab with growling is a correction.
+- **Junior to senior:** the younger wolf licks and pushes at the elder's muzzle instead of grabbing it. Grabbing up the ladder is a challenge.
+- **Elders/parents:** the breeding pair rarely need to grab; a stare, standing tall, or standing over is usually enough. A breeding male facing a subordinate may just stand still and stare, tail level with his back.
+
+#### Bullying
+
+- Escalation goes: ritualized dominance → aggression (harder bites, chasing, knocking down) → attack. An attack is rare and tends to follow a set order: grab, bite, head shake, pin, drag.
+- Captive packs show steady targeting of one wolf. At the International Wolf Center, two wolves traded scruff grabs and head shakes, and one turned up with a bloody ear.
+- **Case worth knowing:** Mech and Cluff (2010) filmed an adult male in the High Arctic approach a male packmate, probably his maturing son, with tail raised, then pin and straddle him over and over for 6.5 minutes, longer than they had seen in 50+ years of study. They read it as an extreme case of an adult harassing a maturing offspring, maybe pushing him toward leaving the pack.
+- So "bullying" in the wild tends to point at young adults reaching breeding age, and often ends with them dispersing.
+- Toward outsiders, the same moves can end in a killing attack.
+
+#### Mating
+
+- Courtship starts up to about two months before the female's heat (late winter). Pair-bond signs: sleeping close, following, nuzzling, walking side by side, wrestling, sniffing, and one wolf marking over the other's urine.
+- Greeting between mates (tail wagging, muzzle licking, nuzzling) is part of building and keeping the pair bond. Mated pairs usually lie down next to each other when the pack rests.
+- Gentle muzzle contact between mates reads as bonding, not rank. I found no solid source describing hard muzzle grabs as courtship; the "mates hold each other's muzzle" claim shows up only in popular articles.
+- The breeding pair limit courtship among subordinates (seen on Isle Royale), which cuts down mating by lower wolves. Rank enforcement and mating overlap here.
+
+## Diet
+
+### What they eat
+
+- Mostly large hoofed animals (ungulates): over 80% of the diet in studied US wolves. Main prey depends on place:
+  - Arctic: caribou, musk oxen.
+  - Northern Rockies: elk, moose, deer, bighorn sheep, mountain goats.
+  - Great Lakes: white-tailed deer, plus moose, beavers, snowshoe hares.
+  - Spain and Italy: red deer, roe deer, wild boar.
+  - Central Asia: ibex, argali sheep, wild goats.
+- Small game fills gaps: rabbits, hares, voles, beavers, squirrels, mice, birds, snakes. Wolves pounce on rodents like foxes do.
+- Fish: Alaska wolves catch spawning salmon in late summer; Minnesota wolves eat fish in spring.
+- Berries: in Minnesota, an adult wolf was seen bringing up blueberries for pups (2017), the only recorded case of berry-feeding.
+- Where wild prey is scarce (much of Europe), wolves take livestock and even eat garbage. Arctic wolves have hung around a weather-station dump.
+
+### Feast or famine
+
+- Wolves don't eat every day. They go days without food, then gorge on up to about 20% of their body weight. A big gray wolf can eat about 22 pounds at once.
+- An adult can go almost two weeks without food. Yellowstone wolves have lived for weeks on old carcasses that were mostly bone and hide.
+- To live, a wolf needs roughly 2.5–3.7 pounds of meat a day on average; to breed successfully, 5–7 pounds.
+- Yellowstone packs typically kill and eat an elk every 2–3 days.
+
+### Hunting
+
+- Most hunts fail. Wolves tend to take old, weak, or young animals.
+- Bigger packs aren't better hunters per wolf: singles and pairs often have higher success, and lone wolves have killed moose, bison, and musk oxen. About four wolves is best for elk; bison need a big pack.
+- Experience matters: yearlings are much worse at catching fawns than breeding adults.
+- A wolf trots for hours at about 5 mph and sprints at 31–37 mph.
+- Pups that try to join in early get rebuked by older females.
+- Hunting big prey is dangerous; wolves get kicked, gored, and killed.
+
+### Feeding the young
+
+- After weaning, adults feed pups by bringing up (regurgitating) meat. Pups lick the adult's muzzle to trigger it.
+- Adults gorge at a kill, travel back to the rendezvous site, and bring up a meal there. They also carry carcass parts in their mouths.
+- In one Arctic pack studied over six summers, every adult regurgitated, yearlings and an old non-breeding female included. Pups got about 80% of the meals. The breeding male fed mostly the breeding female and the pups; the mother fed mostly pups, harder when the litter was bigger.
+- Adults growl at pups that beg too much, or just walk away.
+
+## Sources
+
+Sounds
+- [Why do wolves howl? (BBC Discover Wildlife)](https://www.discoverwildlife.com/mammals/why-do-wolves-howl)
+- [Wolf howls (NOVA, PBS)](https://www.pbs.org/wgbh/nova/wolves/howl.html)
+- [Not just a howl (Montana Public Radio)](https://www.mtpr.org/post/not-howl-whimper-wolf-calls)
+- [Why wolves howl (NPS)](https://www.nps.gov/articles/why-wolves-howl.htm)
+- [Wolf communication (Wikipedia)](https://en.wikipedia.org/wiki/Wolf_communication)
+
+Pack
+- [Life of a wolf (NPS)](https://www.nps.gov/articles/life-of-a-wolf.htm)
+- [What does it mean to be a lone wolf? (USFWS)](https://www.fws.gov/story/leaving-pack)
+- [Pack structure (Wolf Haven)](https://wolfhaven.org/education/wolves/pack-structure/)
+- [Gray wolf biology (Iowa DNR, PDF)](https://IowaDNR.gov/Portals/idnr/uploads/education/visitors/wolf_biology.pdf)
+- [Wolf families (International Wolf Center)](https://wolf.org/?p=119)
+- [Basics of wolf biology (Idaho Fish and Game)](https://idfg.idaho.gov/press/basics-wolf-biology)
+- [Wolf collar videos (NPS, Yukon-Charley)](https://www.nps.gov/yuch/learn/photosmultimedia/wolf-collar-videos.htm)
+- [A family of wolves (Arctic NWR, archived)](https://webarchive.library.unt.edu/eot2008/20090114015941/http:/arctic.fws.gov/wolfstory.htm)
+- [Growing up wolf (National Geographic, PDF)](https://media.nationalgeographic.org/assets/reference/assets/growing-up-wolf-3.pdf)
+
+Muzzling
+- [Wolf Science Center ethogram, via Cafazzo et al. 2018 (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6058079/table/dtblA1)
+- [Dominance in a captive Arctic wolf family, Cafazzo et al. 2016 (PeerJ)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5126626)
+- [UK Wolf Conservation Trust ethogram (PDF)](https://www.ukwct.org.uk/files/JBEthogram.pdf)
+- [Mech & Cluff 2010, prolonged dominance behavior (USGS)](https://www.usgs.gov/publications/prolonged-intensive-dominance-behavior-between-gray-wolves-canis-lupus)
+- [International Wolf Center behavior dictionary](https://form.jotform.com/211424916295154)
+- [International Wolf Center, "How do wolves say hello?"](https://wolf.org/?p=340)
+- [Why do dogs muzzle grab one another? (Dog Star Daily)](https://www.dogstardaily.com/node/5468)
+- [Isle Royale sexual behavior appendix (NPS)](https://nps.gov/parkhistory/online_books/science/11/appf.htm) and [chapter 2](https://www.nps.gov/parkhistory/online_books/science/11/chap2.htm)
+- [Gray wolf reproduction fact sheet (San Diego Zoo)](https://ielc.libguides.com/sdzg/factsheets/graywolf/reproduction-development)
+
+Diet
+- [Hungry as a wolf: what wolves eat (International Wolf Center)](https://wolf.org/?p=56013)
+- [Hunting and feeding behavior (International Wolf Center)](https://wolf.org/?p=344)
+- [Gray wolf diet fact sheet (San Diego Zoo)](https://ielc.libguides.com/sdzg/factsheets/graywolf/diet-feeding)
+- [Feast or famine (Wolf Conservation Center)](https://nywolf.org/2015/11/when-it-comes-to-wolves-its-feast-or-famine/)
+- [Yellowstone wolves and carcasses (PubMed 16772460)](https://www.pubmed.gov/16772460/)
+- [Hunting behavior of gray wolves (Wikipedia)](https://en.wikipedia.org/wiki/Hunting_behavior_of_gray_wolves)
+- [How do wolves hunt? (Outdoor Life)](https://www.outdoorlife.com/conservation/how-do-wolves-hunt/)
+- [Wolf provisions pups with berries, Homkes et al. 2020](https://doaj.org/article/6ffc16940ce74422b8a6ef29814df372)
+- [Regurgitative food transfer among wild wolves, Mech et al. 1999 (USGS)](https://pubs.usgs.gov/publication/1001657)
+- [Pup licking adult's muzzle for food (USFWS)](https://www.fws.gov/media/149851)
