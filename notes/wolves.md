@@ -46,6 +46,50 @@ Research note on real wolf behavior. Reference only, not canon.
 - Dispersal usually happens in fall or winter. One lone wolf traveled 500 miles looking for a home. Some leave, come back, then leave again.
 - Two dispersers who find each other and hold a territory become a new pack.
 
+### Acceptance and adoption
+
+#### Adult outsiders
+
+- Packs are choosy about adults. In an Idaho study (Ausband 2020), even packs thinned by hunting rarely took in newcomers; when they did, it was because a breeding position was open.
+- Breeding vacancies usually follow a breeder's death and are often filled by unrelated immigrants or relatives of the dead breeder.
+- Other ways in: a relative of one of the breeders, or occasionally an unrelated wolf adopted outright (Mech 1999). Over 21% of dispersers in one hunted population (Alaska, 7 years) joined other packs.
+- A pack meeting a stranger checks it out, led by the breeders. Even a stranger who submits and shows no aggression may get pushed around before being allowed close.
+- Rule of thumb: an adult outsider gets in as a mate or a replacement breeder, not as a spare.
+
+#### Pups
+
+- Wolves take in unrelated pups readily. Biologists "cross-foster" captive-born pups into wild dens (Mexican wolves, red wolves), and wild mothers raise them as their own.
+- In Yellowstone, males who take over a pack usually adopt the existing pups instead of killing them (unlike lions). More wolves helps the whole pack; wolves come into heat once a year regardless.
+- Dogs: a wild wolf pack in northern Greece (Macedonia) took in stray puppies, apparently a first. Drone footage showed wolves bringing a puppy food and leading it to water. The first puppy died in the cold; the second lived with the pack for more than 40 days before dying. Only one of the pack's own six pups that year is known to have survived.
+- Coyotes have taken in stray dogs too (Nevada, New York), for months at a time.
+
+#### What would get a small dog accepted
+
+- Size and behavior that read as "pup": begging, muzzle licking, crouching, whining, letting adults win.
+- A sponsor: an older sibling or helper who babysits and feeds him.
+- Timing: a pack already raising pups (summer, den or rendezvous site) is set up to feed one more.
+- Limit: pup status lasts while he acts like a pup. As an adult male he's back to being an outsider.
+
+#### Caretaking vs. courtship
+
+How the same wolf (here, a young adult female) behaves toward a "little brother" she looks after vs. a mate she's courting:
+
+| Signal | Big sister → "pup" | Mates |
+| --- | --- | --- |
+| Muzzle | He licks her muzzle to beg; she may bring up food, or growl and walk off | Muzzle licking and nuzzling both ways, as greeting |
+| Food | She regurgitates for him | The breeding male regurgitates for the breeding female |
+| Correction | She muzzle-grabs or growls at him (weaning grab) | No correction; equals |
+| Play | Rough; she wins, he lets her | Play bows, chase invitations, wrestling |
+| Walking | He trails behind; trained pups don't follow an adult walking off at normal pace | He follows her closely; they walk side by side |
+| Resting | He's at the den or rendezvous site; someone stays with him | They lie down next to each other |
+| Scent | He doesn't raise-leg mark; she ignores his marks | They mark over each other's urine (double marking); the breeding pair do it most |
+| Sniffing | General checking, as with any pup | He sniffs her genital area; if she's interested, she moves her tail aside |
+| Sound | He whines for care | Pairs whimper to each other in breeding season |
+| Season | Peaks in summer (pup season) | Builds up to two months before her heat (late winter) |
+| Others | The parents expect her to babysit | The breeders suppress courtship among subordinates |
+
+Overlaps worth noting: nuzzling and whining show up in both. The giveaways are direction (who licks, who feeds whom) and scent marking.
+
 ### Muzzling
 
 #### The basic move
@@ -149,6 +193,23 @@ Pack
 - [Wolf collar videos (NPS, Yukon-Charley)](https://www.nps.gov/yuch/learn/photosmultimedia/wolf-collar-videos.htm)
 - [A family of wolves (Arctic NWR, archived)](https://webarchive.library.unt.edu/eot2008/20090114015941/http:/arctic.fws.gov/wolfstory.htm)
 - [Growing up wolf (National Geographic, PDF)](https://media.nationalgeographic.org/assets/reference/assets/growing-up-wolf-3.pdf)
+
+Acceptance and adoption
+- [Depleted packs unlikely to welcome immigrants (Spokesman-Review)](https://spokesman.com/stories/2020/dec/21/study-depleted-wolf-packs-unlikely-to-welcome-immi)
+- [Yellowstone breeding vacancies (PMC9710779)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9710779)
+- [Mech 1999, alpha status and the wolf pack (RZSS copy)](https://learning.rzss.org.uk/mod/resource/view.php?id=1983)
+- [Adoption of strange wolves (core.ac.uk PDF)](https://core.ac.uk/download/188128262.pdf)
+- [When wolves adopt their rival's pups (Discover)](https://www.discovermagazine.com/when-wolves-adopt-their-rivals-pups-42868)
+- [Wolves adopt pups from rival packs (IFLScience)](https://www.iflscience.com/they-usually-arent-second-tier-when-wolves-adopt-pups-from-rival-packs-81801)
+- [Mexican wolf cross-fostering (High Country News)](https://www.hcn.org/?p=98501)
+- [Wolf pack adopts stray puppy in northern Greece (To Vima)](https://www.tovima.com/society/wolf-pack-adopts-stray-puppy-in-northern-greece/) and [the puppy's death](https://www.tovima.com/society/wolf-packs-adopted-puppy-dies-rare-bond-captivated-researchers/amp/)
+- [Lone wolf meets a pack (Whiskey Riff, trail-cam video)](https://www.whiskeyriff.com/2024/05/29/alpha-female-puts-lone-wolf-in-her-place-when-she-tries-to-enter-the-pack/)
+- [Coyotes adopt stray dog in Nevada (Outdoor Life)](https://outdoorlife.com/conservation/coyote-dog-mix-nevada)
+
+Caretaking vs. courtship
+- [Play behavior in wolves, Essler et al. 2016 (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4864279/)
+- [Wolf raised-leg urination and double marking (Zoo Biology 1986)](https://zendy.io/title/10.1002/zoo.1430050103)
+- [Scent-marking in lone wolves and new pairs (USGS)](https://pubs.usgs.gov/publication/5221086)
 
 Muzzling
 - [Wolf Science Center ethogram, via Cafazzo et al. 2018 (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6058079/table/dtblA1)
