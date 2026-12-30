@@ -1,8 +1,3 @@
----
-layout: page
-title: "The Butcher"
-permalink: /characters/the-butcher/
----
 # The Butcher
 - Human; Gravel's new owner. Does business with the Hunter: buys meat from him.
 - Wins Gravel from the Hunter in an uneven (rigged) gamble. Significantly less kind than the Hunter.

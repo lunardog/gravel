@@ -1,8 +1,3 @@
----
-layout: page
-title: "Momma"
-permalink: /characters/momma/
----
 # Momma
 - Gravel's adoptive cat mother. Lived in a neutral zone, where Gravel grew up. Friend and neighbor of Gravel's birth parents; took him in after they died.
 - Her nest ("Momma's place") is an old minibus. She dragged blankets and toys into it, and sometimes invites her cat friends over to the wide, comfy back seat.

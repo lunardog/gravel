@@ -1,8 +1,3 @@
----
-layout: page
-title: "Saba"
-permalink: /characters/saba/
----
 # Saba
 - Gravel's adopted cat sister (older; calls him "little bro"). White-socked gray tabby with a hint of tiger stripes, olive eyes, beige nose.
 - Rebellious; says the Gods were just "humans" who left. Part of the cat pack that defaced the Temple statues.
@@ -13,5 +8,6 @@ permalink: /characters/saba/
 - Ch. 2 opens with them cooperating despite the grudge ("Over-Under", a game they grew up playing). Mirrors the ending chapters.
 - **Backstory under consideration:** as kids, Gravel goes looking for Saba and finds her hiding from a bunch of homeless dogs under an old toppled shopping cart, under a pile of rubble (more like a cage than a hiding spot). The dogs see Gravel as one of their own (a dog pup) and leave him alone, even joking that if he can crawl into that hole, he can have fun with the kitty. For Saba, a traumatizing experience and one of the reasons she hates dogs. For Gravel, an eye-opener: the world sees him differently than it sees his siblings.
 - Very much like Momma in character; their love language is hissy-fights.
+- Resents Momma for favoring Gravel. Resents Gravel for choosing a dog's life, with its hierarchy. Feels the weight of being the eldest of the siblings, so she stays close to Momma while bickering with her.
 - Cares about Gravel, but not enough to stay in touch.
 - In Part 4, she and the siblings are Gravel's helpers (why they help: open).
