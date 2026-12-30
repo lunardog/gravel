@@ -2,21 +2,6 @@
 
 Research note on real wolf behavior. Reference only, not canon.
 
-## Sounds
-
-- **Howl:** long, low call made to carry. On open tundra, wolves can hear it from about 11 km (7 miles) away. Each wolf's howl is different enough that packmates know who's calling.
-  - Uses: calling the pack together (often before and after a hunt), raising an alarm near the den, finding each other when split up, and warning other packs off the territory.
-  - It has a cost: rival packs hear it too, so wolves are careful about when and where they howl.
-  - A wolf cut off from its pack howls and keeps howling. One may go back to an old meeting spot and howl for hours.
-  - Pups under about four months howl back at any howl they hear, even a stranger's.
-  - When a pack howls together, each wolf holds a different note, so it sounds like more wolves than there are. They can howl lying down.
-  - Excitement raises the pitch. Howling is more frequent at dusk and dawn, and in winter breeding season and pup season. The moon has nothing to do with it.
-- **Bark / woof:** rare, and quieter than a dog's. A few woofs, then the wolf backs off. Typical case: the pack is surprised at the den, and an adult (usually the mother) gets up and barks a warning. Also used to threaten or challenge an intruder; an alarm bark often comes before a howl.
-- **Growl / snarl:** threat, or claiming something (food, space). Common at a carcass. Pups growl a lot in play. Adults growl at pups who beg too hard.
-- **Whine / whimper:** high, soft, close range. A pup whines to get care from an adult. Mated pairs whimper to each other in breeding season. A wolf whimpers under a hard muzzle grab.
-- Researchers count at least 11 call types: yelp, whimper, whine, whine-moan, moan, growl-moan, growl, snarl, woof, bark, and howl. All but the howl are short-range sounds, aimed mostly at family.
-- Wolves whine, growl, and bark far more often than they howl.
-
 ## Pack behavior
 
 ### Who's in a pack
@@ -173,6 +158,21 @@ Overlaps worth noting: nuzzling and whining show up in both. The giveaways are d
 - Adults gorge at a kill, travel back to the rendezvous site, and bring up a meal there. They also carry carcass parts in their mouths.
 - In one Arctic pack studied over six summers, every adult regurgitated, yearlings and an old non-breeding female included. Pups got about 80% of the meals. The breeding male fed mostly the breeding female and the pups; the mother fed mostly pups, harder when the litter was bigger.
 - Adults growl at pups that beg too much, or just walk away.
+
+## Sounds
+
+- **Howl:** long, low call made to carry. On open tundra, wolves can hear it from about 11 km (7 miles) away. Each wolf's howl is different enough that packmates know who's calling.
+  - Uses: calling the pack together (often before and after a hunt), raising an alarm near the den, finding each other when split up, and warning other packs off the territory.
+  - It has a cost: rival packs hear it too, so wolves are careful about when and where they howl.
+  - A wolf cut off from its pack howls and keeps howling. One may go back to an old meeting spot and howl for hours.
+  - Pups under about four months howl back at any howl they hear, even a stranger's.
+  - When a pack howls together, each wolf holds a different note, so it sounds like more wolves than there are. They can howl lying down.
+  - Excitement raises the pitch. Howling is more frequent at dusk and dawn, and in winter breeding season and pup season. The moon has nothing to do with it.
+- **Bark / woof:** rare, and quieter than a dog's. A few woofs, then the wolf backs off. Typical case: the pack is surprised at the den, and an adult (usually the mother) gets up and barks a warning. Also used to threaten or challenge an intruder; an alarm bark often comes before a howl.
+- **Growl / snarl:** threat, or claiming something (food, space). Common at a carcass. Pups growl a lot in play. Adults growl at pups who beg too hard.
+- **Whine / whimper:** high, soft, close range. A pup whines to get care from an adult. Mated pairs whimper to each other in breeding season. A wolf whimpers under a hard muzzle grab.
+- Researchers count at least 11 call types: yelp, whimper, whine, whine-moan, moan, growl-moan, growl, snarl, woof, bark, and howl. All but the howl are short-range sounds, aimed mostly at family.
+- Wolves whine, growl, and bark far more often than they howl.
 
 ## Sources
 
